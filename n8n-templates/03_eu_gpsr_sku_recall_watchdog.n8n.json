@@ -1,0 +1,32 @@
+{
+  "name": "EU GPSR, CPSC & openFDA SKU Recall Watchdog",
+  "nodes": [
+    {
+      "parameters": { "rule": { "interval": [{ "field": "days", "daysInterval": 1 }] } },
+      "name": "Schedule Daily",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.1,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/tnha2902~global-product-recall-gpsr-mcp/run-sync-get-dataset-items?token={{$env.APIFY_TOKEN}}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"mode\": \"batch_screen\", \"batchQueries\": [\"baby\", \"battery\", \"toy\"]}",
+        "options": {}
+      },
+      "name": "Screen SKUs vs GPSR/CPSC/FDA",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [480, 300]
+    }
+  ],
+  "connections": {
+    "Schedule Daily": {
+      "main": [[{ "node": "Screen SKUs vs GPSR/CPSC/FDA", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": {}
+}

@@ -1,0 +1,16 @@
+{
+  "name": "autofactory-b2b-mcp-suite",
+  "version": "1.0.0",
+  "description": "Lightweight stdio-to-HTTP MCP bridge for AutoFactory public B2B compliance, cybersecurity, procurement, and financial data APIs.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "autofactory-mcp-bridge": "src/index.mjs"
+  },
+  "scripts": {
+    "start": "node src/index.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

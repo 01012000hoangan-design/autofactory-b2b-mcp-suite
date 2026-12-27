@@ -1,0 +1,18 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      mcpTargetUrl:
+        type: string
+        title: Target MCP HTTP Endpoint
+        description: Choose any AutoFactory public Cloudflare Edge /mcp endpoint.
+        default: https://email-deliverability-dns-mcp.autofactory-radar.workers.dev/mcp
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['src/index.mjs'],
+      env: {
+        MCP_TARGET_URL: config.mcpTargetUrl || 'https://email-deliverability-dns-mcp.autofactory-radar.workers.dev/mcp'
+      }
+    })
