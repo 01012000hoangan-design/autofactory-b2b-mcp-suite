@@ -1,0 +1,32 @@
+{
+  "name": "Weekly Abandoned WordPress & VS Code Plugin M&A Radar",
+  "nodes": [
+    {
+      "parameters": { "rule": { "interval": [{ "field": "weeks", "weeksInterval": 1 }] } },
+      "name": "Schedule Weekly",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.1,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/tnha2902~plugin-extension-ma-velocity-radar/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"minActiveInstalls\": 5000, \"minDaysSinceUpdate\": 365, \"maxItems\": 25}",
+        "options": {}
+      },
+      "name": "Scan Prime M&A Plugin Targets",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [460, 300]
+    }
+  ],
+  "connections": {
+    "Schedule Weekly": {
+      "main": [[{ "node": "Scan Prime M&A Plugin Targets", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": {}
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.tnha2902/autofactory-b2b-mcp-suite",
+  "description": "Zero-AI, publicly sourced B2B compliance, email DNS, DevSecOps KEV/OSV, global tenders, EU GPSR recall, and Vietnam financial MCP servers.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://email-deliverability-dns-mcp.autofactory-radar.workers.dev/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://devsecops-kev-osv-mcp.autofactory-radar.workers.dev/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://global-product-recall-gpsr-mcp.autofactory-radar.workers.dev/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://global-tenders-recompete-mcp.autofactory-radar.workers.dev/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://vn-english-api-mcp.autofactory-radar.workers.dev/mcp"
+    }
+  ],
+  "websiteUrl": "https://apify.com/tnha2902"
+}

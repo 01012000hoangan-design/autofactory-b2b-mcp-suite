@@ -1,0 +1,46 @@
+{
+  "name": "Daily CISA KEV + FIRST EPSS + OSV.dev Security Gate",
+  "nodes": [
+    {
+      "parameters": { "rule": { "interval": [{ "field": "days", "daysInterval": 1 }] } },
+      "name": "Schedule Daily",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.1,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "https://devsecops-kev-osv-mcp.autofactory-radar.workers.dev/openapi.json",
+        "options": {}
+      },
+      "name": "Fetch DevSecOps Risk API Spec",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://devsecops-kev-osv-mcp.autofactory-radar.workers.dev/mcp",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"tools/list\"}",
+        "options": {}
+      },
+      "name": "List KEV/EPSS/OSV MCP Tools",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [700, 300]
+    }
+  ],
+  "connections": {
+    "Schedule Daily": {
+      "main": [[{ "node": "Fetch DevSecOps Risk API Spec", "type": "main", "index": 0 }]]
+    },
+    "Fetch DevSecOps Risk API Spec": {
+      "main": [[{ "node": "List KEV/EPSS/OSV MCP Tools", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": {}
+}

@@ -1,0 +1,124 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Global Tenders & USASpending Recompete Radar API",
+    "version": "1.0.0",
+    "description": "Zero-AI deterministic procurement intelligence API aggregating official World Bank procurement notices and USASpending.gov federal contract recompetes."
+  },
+  "servers": [
+    {
+      "url": "https://global-tenders-recompete-mcp.autofactory-radar.workers.dev"
+    }
+  ],
+  "paths": {
+    "/health": {
+      "get": {
+        "summary": "Service health and dataset freshness",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/v1/worldbank/tenders": {
+      "get": {
+        "summary": "Search World Bank procurement notices",
+        "parameters": [
+          {
+            "name": "sector",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "IT_Software",
+                "Infrastructure",
+                "Healthcare",
+                "Energy_Climate",
+                "Consulting_Finance",
+                "Defense_Logistics",
+                "General"
+              ]
+            }
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 25,
+              "maximum": 100
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Filtered World Bank procurement notices"
+          }
+        }
+      }
+    },
+    "/v1/usaspending/recompetes": {
+      "get": {
+        "summary": "Find USASpending federal contracts approaching recompete or recently awarded",
+        "parameters": [
+          {
+            "name": "sector",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "IT_Software",
+                "Infrastructure",
+                "Healthcare",
+                "Energy_Climate",
+                "Consulting_Finance",
+                "Defense_Logistics",
+                "General"
+              ]
+            }
+          },
+          {
+            "name": "min_amount",
+            "in": "query",
+            "schema": {
+              "type": "number",
+              "default": 0
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 25,
+              "maximum": 100
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Filtered USASpending contract awards"
+          }
+        }
+      }
+    },
+    "/mcp": {
+      "post": {
+        "summary": "JSON-RPC 2.0 Model Context Protocol (MCP) endpoint",
+        "responses": {
+          "200": {
+            "description": "JSON-RPC 2.0 response"
+          }
+        }
+      }
+    }
+  }
+}

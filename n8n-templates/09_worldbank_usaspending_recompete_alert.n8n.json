@@ -1,0 +1,32 @@
+{
+  "name": "Daily World Bank & USASpending Federal Recompete Radar",
+  "nodes": [
+    {
+      "parameters": { "rule": { "interval": [{ "field": "days", "daysInterval": 1 }] } },
+      "name": "Schedule Daily",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.1,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://global-tenders-recompete-mcp.autofactory-radar.workers.dev/mcp",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"tools/list\"}",
+        "options": {}
+      },
+      "name": "Query Global Tenders MCP Tools",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [460, 300]
+    }
+  ],
+  "connections": {
+    "Schedule Daily": {
+      "main": [[{ "node": "Query Global Tenders MCP Tools", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": {}
+}

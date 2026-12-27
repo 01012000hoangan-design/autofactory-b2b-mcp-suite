@@ -1,0 +1,98 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Email Deliverability, SPF 10-Lookup, DMARC, MTA-STS & BIMI API",
+    "version": "1.0.0",
+    "description": "Zero-AI public DNS-over-HTTPS and TLS technical posture auditor checking RFC 7208 SPF 10-lookup limits, 12-selector DKIM, DMARC, MTA-STS, TLS-RPT, CAA, and BIMI records."
+  },
+  "servers": [
+    {
+      "url": "https://email-deliverability-dns-mcp.autofactory-radar.workers.dev",
+      "description": "Cloudflare Edge Global Production"
+    }
+  ],
+  "paths": {
+    "/health": {
+      "get": {
+        "operationId": "getHealth",
+        "summary": "Health check and tool listing",
+        "responses": {
+          "200": {
+            "description": "Service healthy"
+          }
+        }
+      }
+    },
+    "/v1/audit": {
+      "get": {
+        "operationId": "auditEmailDomain",
+        "summary": "Audit a single B2B domain's email authentication & deliverability DNS posture",
+        "parameters": [
+          {
+            "name": "domain",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "cloudflare.com",
+            "description": "Domain hostname to inspect via public DNS-over-HTTPS"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Structured SPF/DKIM/DMARC/MTA-STS/BIMI audit report"
+          },
+          "400": {
+            "description": "Invalid domain input"
+          }
+        }
+      }
+    },
+    "/mcp": {
+      "post": {
+        "operationId": "mcpJsonRpc",
+        "summary": "Model Context Protocol (JSON-RPC 2.0) endpoint",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "jsonrpc": {
+                    "type": "string",
+                    "const": "2.0"
+                  },
+                  "id": {
+                    "type": [
+                      "integer",
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "method": {
+                    "type": "string",
+                    "example": "tools/list"
+                  },
+                  "params": {
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "jsonrpc",
+                  "method"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "MCP JSON-RPC 2.0 response"
+          }
+        }
+      }
+    }
+  }
+}

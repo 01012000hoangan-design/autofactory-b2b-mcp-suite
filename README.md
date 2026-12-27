@@ -49,12 +49,30 @@ This repository contains **only** the lightweight public MCP bridge (`src/index.
 
 Swap `MCP_TARGET_URL` to any of the 5 Cloudflare Edge `/mcp` endpoints above (`#02`, `#06`, `#08`, `#09`, `#10`).
 
+## OpenAPI 3.1.0 Specs (RapidAPI / Custom GPT / Postman / LangChain)
+
+Exported under [`openapi-specs/`](./openapi-specs/) and served live on each Cloudflare Worker at `/openapi.json`:
+1. `email-deliverability-dns-mcp.openapi.json` (`#02`)
+2. `vn-english-api-mcp.openapi.json` (`#06`)
+3. `devsecops-kev-osv-mcp.openapi.json` (`#08`)
+4. `global-tenders-recompete-mcp.openapi.json` (`#09`)
+5. `global-product-recall-gpsr-mcp.openapi.json` (`#10`)
+
 ## Importable n8n Workflow Templates
 
-Located under [`n8n-templates/`](./n8n-templates/):
-1. `01_daily_domain_dmarc_spf_alert.n8n.json` — Daily DMARC/SPF 10-lookup check.
-2. `02_eu_eaa_wcag_agency_lead_enricher.n8n.json` — Scheduled EU EAA / WCAG 2.2 DOM audit.
-3. `03_eu_gpsr_sku_recall_watchdog.n8n.json` — Automated EU GPSR / CPSC / openFDA SKU screening.
+Located under [`n8n-templates/`](./n8n-templates/) (replace `<YOUR_APIFY_TOKEN>` where needed):
+1. `01_daily_domain_dmarc_spf_alert.n8n.json` — Daily DMARC/SPF 10-lookup check (`#02`).
+2. `02_eu_eaa_wcag_agency_lead_enricher.n8n.json` — Scheduled EU EAA / WCAG 2.2 DOM audit (`#03`).
+3. `03_eu_gpsr_sku_recall_watchdog.n8n.json` — Automated EU GPSR / CPSC / openFDA SKU screening (`#10`).
+4. `04_newly_launched_b2b_domains_daily_feed.n8n.json` — Daily newly launched B2B websites from CT logs (`#04`).
+5. `05_abandoned_plugin_ma_radar_weekly.n8n.json` — Weekly abandoned WordPress/VS Code plugin M&A scan (`#05`).
+6. `06_vietnam_fx_gold_vn100_morning_brief.n8n.json` — Daily Vietnam macro & VN100 MCP brief (`#06`).
+7. `07_competitor_saas_pricing_change_alert.n8n.json` — Daily SaaS pricing diff tracker (`#07`).
+8. `08_cisa_kev_osv_manifest_security_gate.n8n.json` — Daily CISA KEV/EPSS/OSV.dev check (`#08`).
+9. `09_worldbank_usaspending_recompete_alert.n8n.json` — Daily World Bank & USASpending recompete radar (`#09`).
+
+## Official MCP Registry Descriptor
+See [`server.json`](./server.json) for `streamable-http` remote endpoints.
 
 ## Legal & Data Notice
 All data originates strictly from official public government, DNS, RFC 6962 CT-log, or open marketplace APIs. Zero personal PII is collected; outputs are automated technical screening signals only.

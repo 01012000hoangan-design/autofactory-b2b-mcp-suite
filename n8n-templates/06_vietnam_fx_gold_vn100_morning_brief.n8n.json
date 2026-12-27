@@ -1,0 +1,46 @@
+{
+  "name": "Daily Vietnam FX, Gold, Fuel & VN100 Morning Brief",
+  "nodes": [
+    {
+      "parameters": { "rule": { "interval": [{ "field": "days", "daysInterval": 1 }] } },
+      "name": "Schedule Daily",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.1,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "https://vn-english-api-mcp.autofactory-radar.workers.dev/health",
+        "options": {}
+      },
+      "name": "Check Vietnam Financial API",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://vn-english-api-mcp.autofactory-radar.workers.dev/mcp",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"tools/list\"}",
+        "options": {}
+      },
+      "name": "Query VN Market MCP Tools",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [700, 300]
+    }
+  ],
+  "connections": {
+    "Schedule Daily": {
+      "main": [[{ "node": "Check Vietnam Financial API", "type": "main", "index": 0 }]]
+    },
+    "Check Vietnam Financial API": {
+      "main": [[{ "node": "Query VN Market MCP Tools", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": {}
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Daily Newly Launched B2B Domains Lead Feed (CT Logs)",
+  "nodes": [
+    {
+      "parameters": { "rule": { "interval": [{ "field": "days", "daysInterval": 1 }] } },
+      "name": "Schedule Daily",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.1,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/tnha2902~b2b-fresh-ssl-tech-intent-feed/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"maxItems\": 25}",
+        "options": {}
+      },
+      "name": "Fetch Fresh B2B Websites",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "number": [{ "value1": "={{ $json.outreach_priority_score }}", "operation": "largerEqual", "value2": 60 }]
+        }
+      },
+      "name": "Filter High-Priority Leads",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [700, 300]
+    }
+  ],
+  "connections": {
+    "Schedule Daily": {
+      "main": [[{ "node": "Fetch Fresh B2B Websites", "type": "main", "index": 0 }]]
+    },
+    "Fetch Fresh B2B Websites": {
+      "main": [[{ "node": "Filter High-Priority Leads", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": {}
+}

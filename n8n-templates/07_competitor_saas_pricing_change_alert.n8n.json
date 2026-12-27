@@ -1,0 +1,32 @@
+{
+  "name": "Daily B2B SaaS Pricing Change & Stealth Hike Alert",
+  "nodes": [
+    {
+      "parameters": { "rule": { "interval": [{ "field": "days", "daysInterval": 1 }] } },
+      "name": "Schedule Daily",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.1,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/tnha2902~b2b-saas-pricing-diff-monitor/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"liveUrls\": [\"https://linear.app/pricing\", \"https://www.notion.so/pricing\"]}",
+        "options": {}
+      },
+      "name": "Fetch Competitor Pricing Signals",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [460, 300]
+    }
+  ],
+  "connections": {
+    "Schedule Daily": {
+      "main": [[{ "node": "Fetch Competitor Pricing Signals", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": {}
+}
