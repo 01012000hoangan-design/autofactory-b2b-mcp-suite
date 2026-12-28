@@ -14,7 +14,7 @@
         "url": "https://api.apify.com/v2/acts/tnha2902~plugin-extension-ma-velocity-radar/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\"minActiveInstalls\": 5000, \"minDaysSinceUpdate\": 365, \"maxItems\": 25}",
+        "jsonBody": "{\"ecosystem\": \"all\", \"minInstalls\": 5000, \"minDaysStale\": 365, \"limit\": 25}",
         "options": {}
       },
       "name": "Scan Prime M&A Plugin Targets",
