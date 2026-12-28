@@ -1,0 +1,11 @@
+.wrangler/
+node_modules/
+.env
+.env.*
+*.sqlite
+*.sqlite3
+*.db
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db
