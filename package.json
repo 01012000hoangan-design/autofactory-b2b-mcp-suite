@@ -4,6 +4,14 @@
   "description": "Lightweight stdio-to-HTTP MCP bridge for AutoFactory public B2B compliance, cybersecurity, procurement, and financial data APIs.",
   "type": "module",
   "license": "MIT",
+  "homepage": "https://af-b2b-funding-tenders-geo.pages.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite.git"
+  },
+  "bugs": {
+    "url": "https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/issues"
+  },
   "bin": {
     "autofactory-mcp-bridge": "src/index.mjs"
   },

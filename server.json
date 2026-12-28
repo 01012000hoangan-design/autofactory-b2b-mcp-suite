@@ -1,8 +1,12 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
-  "name": "io.github.tnha2902/autofactory-b2b-mcp-suite",
+  "name": "io.github.01012000hoangan-design/autofactory-b2b-mcp-suite",
   "description": "Zero-AI, publicly sourced B2B compliance, email DNS, DevSecOps KEV/OSV, global tenders, EU GPSR recall, and Vietnam financial MCP servers.",
   "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
