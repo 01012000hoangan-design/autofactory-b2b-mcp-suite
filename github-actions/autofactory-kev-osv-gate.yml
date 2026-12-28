@@ -1,0 +1,244 @@
+# AutoFactory DevSecOps Gate: CISA KEV + FIRST EPSS + OSV.dev + SPDX License Check
+#
+# Place in your repository at: .github/workflows/autofactory-kev-osv-gate.yml
+#
+# Mode 1 (Default / Free, Zero Secrets):
+#   Queries AutoFactory #08 Cloudflare Edge API:
+#   https://devsecops-kev-osv-mcp.autofactory-radar.workers.dev/v1/audit/packages
+#
+# Mode 2 (Optional Paid / Full Batch via Apify Store):
+#   Add repository secret APIFY_TOKEN to run tnha2902~cisa-kev-epss-osv-risk-mcp
+#   via run-sync-get-dataset-items.
+#
+# Optional Repository Variables:
+#   FAIL_ON_CRITICAL: "true" (default) | "false"
+#   FAIL_ON_COPYLEFT: "false" (default) | "true"
+
+name: AutoFactory KEV & OSV Security Gate
+
+on:
+  pull_request:
+    paths:
+      - '**/package.json'
+      - '**/requirements.txt'
+      - '**/go.mod'
+      - 'package.json'
+      - 'requirements.txt'
+      - 'go.mod'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  kev-osv-audit:
+    name: Audit Dependencies (KEV / EPSS / OSV / License)
+    runs-on: ubuntu-latest
+    env:
+      EDGE_API_URL: https://devsecops-kev-osv-mcp.autofactory-radar.workers.dev/v1/audit/packages
+      APIFY_ACTOR_URL: https://api.apify.com/v2/acts/tnha2902~cisa-kev-epss-osv-risk-mcp/run-sync-get-dataset-items
+      APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+      FAIL_ON_CRITICAL: ${{ vars.FAIL_ON_CRITICAL || 'true' }}
+      FAIL_ON_COPYLEFT: ${{ vars.FAIL_ON_COPYLEFT || 'false' }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Scan manifests & write GitHub Step Summary
+        run: |
+          python3 - <<'PYEOF'
+          import json
+          import os
+          import pathlib
+          import re
+          import sys
+          import urllib.error
+          import urllib.request
+
+          MAX_PACKAGES = 100
+          SKIP_DIRS = {".git", "node_modules", ".venv", "venv", "dist", "build", "vendor"}
+
+          def iter_manifests(root: pathlib.Path, filename: str):
+              for p in root.rglob(filename):
+                  if any(part in SKIP_DIRS for part in p.parts):
+                      continue
+                  yield p
+
+          def parse_package_json(path: pathlib.Path):
+              pkgs = []
+              try:
+                  data = json.loads(path.read_text(encoding="utf-8", errors="replace"))
+              except Exception:
+                  return pkgs
+              for section in ("dependencies", "devDependencies", "peerDependencies", "optionalDependencies"):
+                  deps = data.get(section)
+                  if isinstance(deps, dict):
+                      for name in deps.keys():
+                          clean = str(name).strip()
+                          if clean:
+                              pkgs.append(("npm", clean))
+              return pkgs
+
+          def parse_requirements_txt(path: pathlib.Path):
+              pkgs = []
+              for raw in path.read_text(encoding="utf-8", errors="replace").splitlines():
+                  line = raw.split("#", 1)[0].strip()
+                  if not line or line.startswith(("-", "git+", "http://", "https://")):
+                      continue
+                  m = re.match(r"^([A-Za-z0-9][A-Za-z0-9._-]*)", line)
+                  if m:
+                      pkgs.append(("PyPI", m.group(1)))
+              return pkgs
+
+          def parse_go_mod(path: pathlib.Path):
+              pkgs = []
+              in_block = False
+              for raw in path.read_text(encoding="utf-8", errors="replace").splitlines():
+                  line = raw.split("//", 1)[0].strip()
+                  if not line:
+                      continue
+                  if line.startswith("require ("):
+                      in_block = True
+                      continue
+                  if in_block and line == ")":
+                      in_block = False
+                      continue
+                  if line.startswith("require "):
+                      parts = line[len("require "):].strip().split()
+                      if parts:
+                          pkgs.append(("Go", parts[0]))
+                  elif in_block:
+                      parts = line.split()
+                      if parts:
+                          pkgs.append(("Go", parts[0]))
+              return pkgs
+
+          root = pathlib.Path(".")
+          seen = set()
+          packages = []
+          for p in iter_manifests(root, "package.json"):
+              for eco, name in parse_package_json(p):
+                  if (eco, name) not in seen:
+                      seen.add((eco, name))
+                      packages.append({"ecosystem": eco, "name": name})
+          for p in iter_manifests(root, "requirements.txt"):
+              for eco, name in parse_requirements_txt(p):
+                  if (eco, name) not in seen:
+                      seen.add((eco, name))
+                      packages.append({"ecosystem": eco, "name": name})
+          for p in iter_manifests(root, "go.mod"):
+              for eco, name in parse_go_mod(p):
+                  if (eco, name) not in seen:
+                      seen.add((eco, name))
+                      packages.append({"ecosystem": eco, "name": name})
+
+          summary_path = os.environ.get("GITHUB_STEP_SUMMARY", "")
+          def write_summary(text: str):
+              print(text)
+              if summary_path:
+                  with open(summary_path, "a", encoding="utf-8") as fh:
+                      fh.write(text + "\n")
+
+          if not packages:
+              write_summary("### AutoFactory KEV/OSV Gate\nNo dependencies found in `package.json`, `requirements.txt`, or `go.mod`.")
+              sys.exit(0)
+
+          packages = packages[:MAX_PACKAGES]
+          apify_token = os.environ.get("APIFY_TOKEN", "").strip()
+          fail_on_critical = os.environ.get("FAIL_ON_CRITICAL", "true").lower() == "true"
+          fail_on_copyleft = os.environ.get("FAIL_ON_COPYLEFT", "false").lower() == "true"
+
+          results = []
+          mode = "edge-free"
+          if apify_token:
+              mode = "apify-store-ppe"
+              req = urllib.request.Request(
+                  os.environ["APIFY_ACTOR_URL"],
+                  data=json.dumps({"packages": packages}).encode("utf-8"),
+                  headers={
+                      "Content-Type": "application/json",
+                      "Authorization": f"Bearer {apify_token}",
+                      "User-Agent": "AutoFactory-GH-Actions/1.0",
+                  },
+                  method="POST",
+              )
+              try:
+                  with urllib.request.urlopen(req, timeout=180) as resp:
+                      raw = json.loads(resp.read().decode("utf-8", errors="replace"))
+                      if isinstance(raw, list):
+                          results = raw
+                      elif isinstance(raw, dict):
+                          results = raw.get("results", [])
+              except Exception as exc:
+                  print(f"::warning::Apify run failed ({type(exc).__name__}); falling back to #08 Edge API.")
+                  mode = "edge-free-fallback"
+
+          if not results and mode.startswith("edge-free"):
+              req = urllib.request.Request(
+                  os.environ["EDGE_API_URL"],
+                  data=json.dumps({"packages": packages}).encode("utf-8"),
+                  headers={
+                      "Content-Type": "application/json",
+                      "User-Agent": "AutoFactory-GH-Actions/1.0",
+                  },
+                  method="POST",
+              )
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as resp:
+                      data = json.loads(resp.read().decode("utf-8", errors="replace"))
+                      results = data.get("results", []) if isinstance(data, dict) else []
+              except urllib.error.HTTPError as exc:
+                  write_summary(f"### AutoFactory KEV/OSV Gate\nAPI returned HTTP {exc.code}.")
+                  sys.exit(1)
+
+          lines = [
+              "### AutoFactory DevSecOps Gate (CISA KEV + EPSS + OSV.dev + SPDX)",
+              f"- **Mode**: `{mode}` | **Packages scanned**: `{len(packages)}` | **Results**: `{len(results)}`",
+              "",
+              "| Ecosystem | Package | Latest | Severity | Vulns | License Risk | Copyleft | Fixed Hints |",
+              "| :--- | :--- | :--- | :--- | ---: | :--- | :--- | :--- |",
+          ]
+
+          critical_hits = []
+          copyleft_hits = []
+
+          for r in results:
+              eco = str(r.get("ecosystem", ""))
+              name = str(r.get("name", r.get("package", "")))
+              latest = str(r.get("latest_version", "-"))
+              sev = str(r.get("top_severity", r.get("severity", "UNKNOWN"))).upper()
+              vulns = int(r.get("osv_vuln_count", r.get("vuln_count", 0)) or 0)
+              crit_cnt = int(r.get("critical_count", 0) or 0)
+              lic_risk = str(r.get("license_risk", "-"))
+              licenses = ",".join(r.get("licenses", []) or [])
+              copyleft = bool(r.get("copyleft_flag", False)) or ("GPL" in licenses.upper())
+              hints = ", ".join(str(h) for h in (r.get("fixed_version_hints") or [])[:3]) or "-"
+
+              if sev == "CRITICAL" or crit_cnt > 0:
+                  critical_hits.append(f"{eco}:{name}")
+              if copyleft:
+                  copyleft_hits.append(f"{eco}:{name} ({licenses or lic_risk})")
+
+              lines.append(
+                  f"| {eco} | `{name}` | `{latest}` | **{sev}** | {vulns} | `{lic_risk}` | {'YES' if copyleft else 'NO'} | `{hints}` |"
+              )
+
+          lines.append("")
+          lines.append("_Automated triage from public CISA KEV, FIRST EPSS, Google OSV.dev, and deps.dev feeds; not a formal security audit certification._")
+          write_summary("\n".join(lines))
+
+          failed = False
+          if fail_on_critical and critical_hits:
+              print(f"::error::CRITICAL vulnerabilities detected in: {', '.join(critical_hits[:10])}")
+              failed = True
+          if fail_on_copyleft and copyleft_hits:
+              print(f"::error::Copyleft (GPL) licenses detected in: {', '.join(copyleft_hits[:10])}")
+              failed = True
+
+          sys.exit(1 if failed else 0)
+          PYEOF

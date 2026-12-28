@@ -1,38 +1,76 @@
 # AutoFactory B2B MCP & Automation Suite (Public Connector)
 
-> Zero-AI, deterministic, publicly sourced B2B compliance, cybersecurity, procurement, and financial data **MCP servers**, **Apify Store Actors**, and **n8n workflow templates** — published by [`tnha2902`](https://apify.com/tnha2902).
+> Zero-AI, deterministic, publicly sourced B2B compliance, cybersecurity, procurement, and financial data **MCP servers**, **15 Apify Store Actors** (`12` Core + `3` High-Ticket Bundles), **10 live interactive web portals**, **12 n8n workflow templates**, **Google Sheets custom functions**, **GitHub Actions CI/CD gate**, and **Python/Node.js quickstarts** — published by [`tnha2902`](https://apify.com/tnha2902).
 
-This repository contains **only** the lightweight public MCP bridge (`src/index.mjs`), directory metadata (`glama.json`, `smithery.yaml`), and importable `n8n` workflow templates. All data processing runs server-side on Cloudflare Workers and Apify Store.
+This repository contains **only** the lightweight public MCP bridge (`src/index.mjs`), directory metadata (`glama.json`, `smithery.yaml`, `server.json`), importable automation kits, and OpenAPI 3.1.0 specs. All data processing runs server-side on Cloudflare Workers and Apify Store.
 
-## Live Cloudflare Edge MCP Endpoints (24/7)
+## Live Cloudflare Edge MCP & API Playgrounds (24/7)
 
-| ID | Service | Health URL | MCP Endpoint |
-| :--- | :--- | :--- | :--- |
-| `#02` | Email Deliverability, SPF 10-Lookup, DKIM, DMARC, MTA-STS & BIMI | `https://email-deliverability-dns-mcp.autofactory-radar.workers.dev/health` | `.../mcp` |
-| `#06` | Vietnam Financial, Macro & Resolution 202/2025/QH15 (63→34) | `https://vn-english-api-mcp.autofactory-radar.workers.dev/health` | `.../mcp` |
-| `#08` | CISA KEV + FIRST EPSS + OSV.dev Risk & License | `https://devsecops-kev-osv-mcp.autofactory-radar.workers.dev/health` | `.../mcp` |
-| `#09` | World Bank Tenders & USASpending Recompete Radar | `https://global-tenders-recompete-mcp.autofactory-radar.workers.dev/health` | `.../mcp` |
-| `#10` | EU GPSR, US CPSC & openFDA Product Recall Screener | `https://global-product-recall-gpsr-mcp.autofactory-radar.workers.dev/health` | `.../mcp` |
+| ID | Service | Health | Interactive `/docs` Playground | MCP Endpoint | OpenAPI 3.1.0 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `#02` | Email Deliverability, SPF 10-Lookup, DKIM, DMARC, MTA-STS & BIMI | [`/health`](https://email-deliverability-dns-mcp.autofactory-radar.workers.dev/health) | [`/docs`](https://email-deliverability-dns-mcp.autofactory-radar.workers.dev/docs) | `.../mcp` | [`/openapi.json`](https://email-deliverability-dns-mcp.autofactory-radar.workers.dev/openapi.json) |
+| `#06` | Vietnam Financial, Macro & Resolution 202/2025/QH15 (63→34) | [`/health`](https://vn-english-api-mcp.autofactory-radar.workers.dev/health) | [`/docs`](https://vn-english-api-mcp.autofactory-radar.workers.dev/docs) | `.../mcp` | [`/openapi.json`](https://vn-english-api-mcp.autofactory-radar.workers.dev/openapi.json) |
+| `#08` | CISA KEV + FIRST EPSS + OSV.dev Risk & License | [`/health`](https://devsecops-kev-osv-mcp.autofactory-radar.workers.dev/health) | [`/docs`](https://devsecops-kev-osv-mcp.autofactory-radar.workers.dev/docs) | `.../mcp` | [`/openapi.json`](https://devsecops-kev-osv-mcp.autofactory-radar.workers.dev/openapi.json) |
+| `#09` | World Bank Tenders & USASpending Recompete Radar | [`/health`](https://global-tenders-recompete-mcp.autofactory-radar.workers.dev/health) | [`/docs`](https://global-tenders-recompete-mcp.autofactory-radar.workers.dev/docs) | `.../mcp` | [`/openapi.json`](https://global-tenders-recompete-mcp.autofactory-radar.workers.dev/openapi.json) |
+| `#10` | EU GPSR, US CPSC & openFDA Product Recall Screener | [`/health`](https://global-product-recall-gpsr-mcp.autofactory-radar.workers.dev/health) | [`/docs`](https://global-product-recall-gpsr-mcp.autofactory-radar.workers.dev/docs) | `.../mcp` | [`/openapi.json`](https://global-product-recall-gpsr-mcp.autofactory-radar.workers.dev/openapi.json) |
 
-## Apify Store Actors (`tnha2902`)
+See [`RAPIDAPI_5_APIS_SETUP.md`](./RAPIDAPI_5_APIS_SETUP.md) for 1-click RapidAPI Hub OpenAPI import URLs, categories, SEO copy, and pricing tiers (`Basic $0`, `Pro $19`, `Ultra $49`, `Mega $149`).
 
+## 10 Cloudflare Pages Live Interactive Portals
+
+| ID | Portal | URL |
+| :--- | :--- | :--- |
+| `#01` | B2B Funding, EU TED Tenders & GEO Auditor (+ Bundles) | https://af-b2b-funding-tenders-geo.pages.dev |
+| `#02` | Email Deliverability & DMARC/SPF Monitor | https://af-email-deliverability.pages.dev |
+| `#03` | EU Accessibility Act (EAA) & WCAG 2.2 Auditor | https://af-eu-eaa-wcag.pages.dev |
+| `#04` | Newly Launched B2B Website Leads (CT Logs) | https://af-b2b-newsite-feed.pages.dev |
+| `#05` | WordPress & VS Code Plugin M&A Radar | https://af-plugin-ma-radar.pages.dev |
+| `#06` | Vietnam English Financial, Macro & Admin 2025 | https://af-vn-english-finance.pages.dev |
+| `#07` | B2B SaaS Pricing Diff Monitor | https://af-saas-pricing-diff.pages.dev |
+| `#08` | DevSecOps CISA KEV / EPSS / OSV Risk Radar | https://af-devsecops-kev-osv.pages.dev |
+| `#09` | Global Tenders & USASpending Recompete Radar | https://af-global-tenders.pages.dev |
+| `#10` | EU GPSR, US CPSC & openFDA Product Recalls | https://af-global-recalls-gpsr.pages.dev |
+
+## 15 Apify Store Actors (`tnha2902` — 12 Core + 3 High-Ticket Bundles)
+
+### 12 Core Actors
 | Factory | Actor | Store URL |
 | :--- | :--- | :--- |
-| `#02` | Bulk Email Auth, SPF 10-Lookup, DMARC, MTA-STS & BIMI MCP | https://apify.com/tnha2902/bulk-email-deliverability-mta-bimi-mcp |
-| `#03` | EU Accessibility Act (EAA) & BFSG WCAG 2.2 Bulk Auditor | https://apify.com/tnha2902/eu-eaa-wcag-bulk-auditor |
-| `#10` | EU GPSR, US CPSC & openFDA Product Recall SKU Screener | https://apify.com/tnha2902/global-product-recall-gpsr-mcp |
-| `#08` | CISA KEV, FIRST EPSS & OSV.dev Manifest Risk Auditor MCP | https://apify.com/tnha2902/cisa-kev-epss-osv-risk-mcp |
 | `#01a` | SEC Form D Startup Funding Tracker | https://apify.com/tnha2902/sec-form-d-funding-tracker |
 | `#01b` | EU TED Public Procurement Monitor | https://apify.com/tnha2902/eu-ted-tenders-monitor |
 | `#01c` | B2B Domain AI Readiness, llms.txt & GEO Security Auditor | https://apify.com/tnha2902/b2b-domain-ai-security-auditor |
+| `#02` | Bulk Email Auth, SPF 10-Lookup, DMARC, MTA-STS & BIMI MCP | https://apify.com/tnha2902/bulk-email-deliverability-mta-bimi-mcp |
+| `#03` | EU Accessibility Act (EAA) & BFSG WCAG 2.2 Bulk Auditor | https://apify.com/tnha2902/eu-eaa-wcag-bulk-auditor |
 | `#04` | 24h Newly Launched B2B Website Leads (CT Logs) | https://apify.com/tnha2902/b2b-fresh-ssl-tech-intent-feed |
 | `#05` | WordPress & VS Code Plugin M&A Acquisition Radar | https://apify.com/tnha2902/plugin-extension-ma-velocity-radar |
 | `#06` | Vietnam Financial, Macro & Admin MCP | https://apify.com/tnha2902/vietnam-english-financial-macro-admin-mcp |
 | `#07` | B2B SaaS Pricing Change & Stealth Hike Diff Monitor | https://apify.com/tnha2902/b2b-saas-pricing-diff-monitor |
+| `#08` | CISA KEV, FIRST EPSS & OSV.dev Manifest Risk Auditor MCP | https://apify.com/tnha2902/cisa-kev-epss-osv-risk-mcp |
 | `#09` | World Bank Tenders & USASpending Recompete Radar | https://apify.com/tnha2902/worldbank-usaspending-recompete-radar |
+| `#10` | EU GPSR, US CPSC & openFDA Product Recall SKU Screener | https://apify.com/tnha2902/global-product-recall-gpsr-mcp |
+
+### 3 High-Ticket Bundles
+| Bundle | Actor | Store URL |
+| :--- | :--- | :--- |
 | `#11` | B2B Agency 360° Compliance & Pitch Bundle (DNS + EAA + GEO) | https://apify.com/tnha2902/b2b-agency-360-compliance-pitch-bundle |
 | `#12` | Global Gov Procurement & Recompete Bundle (TED + WB + USA) | https://apify.com/tnha2902/global-government-procurement-recompete-bundle |
 | `#13` | US Funded Startup Tech & Security Lead Bundle (SEC + DNS) | https://apify.com/tnha2902/us-funded-startup-tech-security-lead-bundle |
+
+## Zero-Friction B2B Adoption Accelerators
+
+| Kit | Path | Purpose |
+| :--- | :--- | :--- |
+| **Google Sheets Custom Functions** | [`google-sheets/autofactory_b2b_sheets.gs`](./google-sheets/autofactory_b2b_sheets.gs) ([docs](./google-sheets/README.md)) | 5 zero-dependency formulas: `AUTOFACTORY_EMAIL_DNS`, `AUTOFACTORY_RECALL_SCREEN`, `AUTOFACTORY_CVE_CHECK`, `AUTOFACTORY_VN_PROVINCE_2025`, and `AUTOFACTORY_APIFY_BATCH` (with 6h caching). |
+| **GitHub Actions CI/CD Security Gate** | [`github-actions/autofactory-kev-osv-gate.yml`](./github-actions/autofactory-kev-osv-gate.yml) ([docs](./github-actions/README.md)) | Scans `package.json`, `requirements.txt`, and `go.mod` on PRs via `#08` Edge API (or paid Apify Actor with `APIFY_TOKEN`), prints Markdown summary table, optional fail on `CRITICAL` / `GPL` copyleft. |
+| **Python Quickstart (stdlib)** | [`examples/quickstart_python.py`](./examples/quickstart_python.py) | Zero-dependency `urllib.request` demo covering `#02, #08, #09, #10` (+ `#06` health check), `POST /mcp` (`tools/list`), and optional `APIFY_TOKEN` run. |
+| **Node.js Quickstart (native fetch)** | [`examples/quickstart_node.mjs`](./examples/quickstart_node.mjs) | Zero-dependency Node 18+ `fetch` demo covering `#02, #08, #09, #10` (+ `#06` health check), `POST /mcp` (`tools/list`), and optional `APIFY_TOKEN` run. |
+| **RapidAPI 5-API Import Kit** | [`RAPIDAPI_5_APIS_SETUP.md`](./RAPIDAPI_5_APIS_SETUP.md) | 1-click OpenAPI 3.1.0 URLs, categories, SEO descriptions, `/docs`, `/.well-known/mcp.json`, and 4-tier pricing setup. |
+
+### Run SDK Quickstarts Locally
+```bash
+python examples/quickstart_python.py
+node examples/quickstart_node.mjs
+```
 
 ## Quickstart: Claude Desktop / Cursor / Windsurf (Stdio Bridge)
 
@@ -61,7 +99,7 @@ Exported under [`openapi-specs/`](./openapi-specs/) and served live on each Clou
 4. `global-tenders-recompete-mcp.openapi.json` (`#09`)
 5. `global-product-recall-gpsr-mcp.openapi.json` (`#10`)
 
-## Importable n8n Workflow Templates
+## 12 Importable n8n Workflow Templates
 
 Located under [`n8n-templates/`](./n8n-templates/) (replace `<YOUR_APIFY_TOKEN>` where needed):
 1. `01_daily_domain_dmarc_spf_alert.n8n.json` — Daily DMARC/SPF 10-lookup check (`#02`).
