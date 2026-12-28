@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.01012000hoangan-design/email-deliverability-dns-mcp",
+  "title": "Email Deliverability & DNS MCP",
+  "description": "Audit SPF 10-lookup, 12-selector DKIM, DMARC, MTA-STS, TLS-RPT, CAA & BIMI via Cloudflare DoH.",
+  "version": "1.1.0",
+  "repository": {
+    "url": "https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite",
+    "source": "github"
+  },
+  "websiteUrl": "https://af-email-deliverability.pages.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://email-deliverability-dns-mcp.autofactory-radar.workers.dev/mcp"
+    }
+  ]
+}

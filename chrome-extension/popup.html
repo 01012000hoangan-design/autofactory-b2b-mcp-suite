@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoFactory B2B DNS X-Ray</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="hdr">
+    <div class="brand">
+      <img src="icons/icon48.png" alt="AF" class="brand-icon" width="24" height="24">
+      <div>
+        <div class="brand-name">AutoFactory B2B X-Ray</div>
+        <div class="brand-sub">Public DNS &amp; Email Compliance</div>
+      </div>
+    </div>
+    <span class="pill-zero">0% AI</span>
+  </header>
+
+  <main class="main">
+    <form id="audit-form" class="domain-bar">
+      <input
+        type="text"
+        id="domain-input"
+        class="domain-input"
+        placeholder="example.com"
+        spellcheck="false"
+        autocomplete="off"
+        aria-label="Domain to audit"
+      >
+      <button type="submit" id="scan-btn" class="btn-primary">Scan</button>
+    </form>
+
+    <details class="license-box" id="license-details">
+      <summary>
+        <span>Pro License Key (12-selector DKIM)</span>
+        <span id="license-status" class="lic-badge">Free</span>
+      </summary>
+      <div class="license-body">
+        <input
+          type="password"
+          id="license-input"
+          class="domain-input"
+          placeholder="Optional X-License-Key"
+          autocomplete="off"
+          aria-label="Pro License Key"
+        >
+        <div class="license-actions">
+          <button type="button" id="save-license-btn" class="btn-secondary">Save Key</button>
+          <button type="button" id="clear-license-btn" class="btn-ghost">Clear</button>
+        </div>
+      </div>
+    </details>
+
+    <div id="status-banner" class="status-banner hidden" role="status"></div>
+
+    <section id="results" class="results hidden" aria-live="polite">
+      <div class="score-card">
+        <div class="grade-circle" id="grade-badge">-</div>
+        <div class="score-meta">
+          <div class="score-title">
+            <span id="res-domain" class="res-domain"></span>
+            <span id="bulk-badge" class="bulk-badge">-</span>
+          </div>
+          <div class="score-sub">
+            Score: <strong id="score-val">0</strong>/100 &middot;
+            Provider: <span id="provider-val">-</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="checks-grid">
+        <div class="check-tile" id="tile-spf">
+          <div class="tile-head"><span>SPF (10-Lookup)</span><span class="dot" id="dot-spf"></span></div>
+          <div class="tile-val" id="val-spf">-</div>
+          <div class="tile-note" id="note-spf"></div>
+        </div>
+        <div class="check-tile" id="tile-dkim">
+          <div class="tile-head"><span>DKIM Selectors</span><span class="dot" id="dot-dkim"></span></div>
+          <div class="tile-val" id="val-dkim">-</div>
+          <div class="tile-note" id="note-dkim"></div>
+        </div>
+        <div class="check-tile" id="tile-dmarc">
+          <div class="tile-head"><span>DMARC Policy</span><span class="dot" id="dot-dmarc"></span></div>
+          <div class="tile-val" id="val-dmarc">-</div>
+          <div class="tile-note" id="note-dmarc"></div>
+        </div>
+        <div class="check-tile" id="tile-mtasts">
+          <div class="tile-head"><span>MTA-STS &amp; TLS-RPT</span><span class="dot" id="dot-mtasts"></span></div>
+          <div class="tile-val" id="val-mtasts">-</div>
+          <div class="tile-note" id="note-mtasts"></div>
+        </div>
+        <div class="check-tile" id="tile-bimi">
+          <div class="tile-head"><span>BIMI / VMC</span><span class="dot" id="dot-bimi"></span></div>
+          <div class="tile-val" id="val-bimi">-</div>
+          <div class="tile-note" id="note-bimi"></div>
+        </div>
+        <div class="check-tile" id="tile-caa">
+          <div class="tile-head"><span>CAA &amp; MX</span><span class="dot" id="dot-caa"></span></div>
+          <div class="tile-val" id="val-caa">-</div>
+          <div class="tile-note" id="note-caa"></div>
+        </div>
+      </div>
+
+      <div id="remediation-wrap" class="remediation hidden">
+        <div class="rem-title">Remediation Actions</div>
+        <ul id="remediation-list" class="rem-list"></ul>
+      </div>
+    </section>
+
+    <div class="footer-links">
+      <a href="https://af-email-deliverability.pages.dev/changes" target="_blank" rel="noopener noreferrer">/changes Feed</a>
+      <a href="https://apify.com/tnha2902" target="_blank" rel="noopener noreferrer">Apify Store</a>
+      <a href="https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing" target="_blank" rel="noopener noreferrer">Pro Pricing</a>
+    </div>
+
+    <p class="disclaimer">
+      Automated public DNS &amp; TLS technical posture screening only (no emails sent, zero PII collected); not a legal or compliance certification.
+    </p>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>

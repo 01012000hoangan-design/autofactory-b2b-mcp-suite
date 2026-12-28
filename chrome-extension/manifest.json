@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "AutoFactory B2B Compliance & DNS X-Ray",
+  "version": "1.1.0",
+  "description": "Zero-AI, read-only public DNS & Email Deliverability X-Ray (SPF 10-lookup, DKIM, DMARC, MTA-STS, BIMI, Bulk-Sender 2025).",
+  "permissions": ["activeTab", "storage"],
+  "host_permissions": ["https://*.autofactory-radar.workers.dev/*"],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "AutoFactory B2B DNS X-Ray",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "homepage_url": "https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/"
+}

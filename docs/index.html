@@ -31,7 +31,7 @@
         "name": "autofactory-b2b-mcp-suite",
         "codeRepository": "https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite",
         "url": "https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "license": "https://opensource.org/licenses/MIT",
         "programmingLanguage": ["JavaScript", "Python", "Google Apps Script", "YAML", "JSON"],
         "runtimePlatform": ["Cloudflare Workers", "Node.js 18+", "Python 3.12", "Model Context Protocol (MCP)"],
@@ -521,6 +521,93 @@
       flex-shrink: 0;
     }
 
+    /* Pricing & Extension Additions */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 14px;
+    }
+
+    .price-card {
+      display: flex;
+      flex-direction: column;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    .price-card.featured {
+      border-color: rgba(56, 189, 248, 0.55);
+      background: linear-gradient(180deg, rgba(14, 165, 233, 0.08), var(--bg-elev) 42%);
+    }
+
+    .price-tier {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--cyan);
+      margin-bottom: 6px;
+    }
+
+    .price-amount {
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: #f8fafc;
+      letter-spacing: -0.02em;
+      margin-bottom: 4px;
+    }
+
+    .price-sub {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .price-features {
+      margin: 0 0 18px;
+      padding-left: 18px;
+      font-size: 0.84rem;
+      color: #cbd5e1;
+      flex: 1;
+    }
+
+    .price-features li {
+      margin-bottom: 6px;
+    }
+
+    .tool-split {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .changes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 10px;
+    }
+
+    .changes-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 11px 14px;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 0.83rem;
+      color: var(--text);
+    }
+
+    .changes-item:hover {
+      border-color: var(--cyan);
+      text-decoration: none;
+    }
+
     /* Disclaimer & Footer */
     .disclaimer {
       background: rgba(15, 23, 42, 0.9);
@@ -574,9 +661,10 @@
         <a href="#mcp-config">MCP Setup</a>
         <a href="#edge-apis">Edge APIs</a>
         <a href="#portals">10 Portals</a>
+        <a href="#changes-feeds">/changes</a>
         <a href="#integrations">Integrations</a>
+        <a href="#pricing">Pricing</a>
         <a href="#apify">Apify Store</a>
-        <a href="#disclaimer">Disclaimer</a>
       </nav>
     </div>
   </header>
@@ -598,9 +686,10 @@
       </p>
       <div class="cta-row">
         <a class="btn primary" href="#mcp-config">Connect Claude / Cursor / Windsurf</a>
+        <a class="btn" href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/releases/download/v1.1.0/autofactory-b2b-xray-mv3.zip" rel="noopener">Download MV3 Extension (.zip)</a>
         <a class="btn" href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite" rel="noopener">GitHub Repository</a>
-        <a class="btn" href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/releases/tag/v1.0.0" rel="noopener">Release v1.0.0</a>
-        <a class="btn" href="https://apify.com/tnha2902" rel="noopener">Apify Storefront</a>
+        <a class="btn" href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/releases/tag/v1.1.0" rel="noopener">Release v1.1.0</a>
+        <a class="btn" href="#pricing">Pricing</a>
       </div>
 
       <div class="stats-grid" aria-label="Suite overview">
@@ -933,6 +1022,25 @@
       </div>
     </section>
 
+    <section id="changes-feeds">
+      <h2>Live <code>/changes</code> Intelligence Feeds (All 10 Portals)</h2>
+      <p class="section-sub">
+        Track nightly delta updates across every public AutoFactory portal. All 10 <code>/changes</code> endpoints return live HTTP 200 status.
+      </p>
+      <div class="changes-grid">
+        <a class="changes-item" href="https://af-b2b-funding-tenders-geo.pages.dev/changes" rel="noopener"><span><span class="mono-id">#01</span> &nbsp;B2B Funding, EU TED &amp; GEO</span><span class="pill live">/changes</span></a>
+        <a class="changes-item" href="https://af-email-deliverability.pages.dev/changes" rel="noopener"><span><span class="mono-id">#02</span> &nbsp;Email Deliverability &amp; DMARC</span><span class="pill live">/changes</span></a>
+        <a class="changes-item" href="https://af-eu-eaa-wcag.pages.dev/changes" rel="noopener"><span><span class="mono-id">#03</span> &nbsp;EU EAA &amp; WCAG 2.2</span><span class="pill live">/changes</span></a>
+        <a class="changes-item" href="https://af-b2b-newsite-feed.pages.dev/changes" rel="noopener"><span><span class="mono-id">#04</span> &nbsp;New B2B Domains (CT Logs)</span><span class="pill live">/changes</span></a>
+        <a class="changes-item" href="https://af-plugin-ma-radar.pages.dev/changes" rel="noopener"><span><span class="mono-id">#05</span> &nbsp;Plugin M&amp;A Radar</span><span class="pill live">/changes</span></a>
+        <a class="changes-item" href="https://af-vn-english-finance.pages.dev/changes" rel="noopener"><span><span class="mono-id">#06</span> &nbsp;Vietnam Finance &amp; Admin 2025</span><span class="pill live">/changes</span></a>
+        <a class="changes-item" href="https://af-saas-pricing-diff.pages.dev/changes" rel="noopener"><span><span class="mono-id">#07</span> &nbsp;B2B SaaS Pricing Diff</span><span class="pill live">/changes</span></a>
+        <a class="changes-item" href="https://af-devsecops-kev-osv.pages.dev/changes" rel="noopener"><span><span class="mono-id">#08</span> &nbsp;DevSecOps KEV / EPSS / OSV</span><span class="pill live">/changes</span></a>
+        <a class="changes-item" href="https://af-global-tenders.pages.dev/changes" rel="noopener"><span><span class="mono-id">#09</span> &nbsp;Global Tenders &amp; Recompetes</span><span class="pill live">/changes</span></a>
+        <a class="changes-item" href="https://af-global-recalls-gpsr.pages.dev/changes" rel="noopener"><span><span class="mono-id">#10</span> &nbsp;EU GPSR, CPSC &amp; FDA Recalls</span><span class="pill live">/changes</span></a>
+      </div>
+    </section>
+
     <section id="integrations">
       <h2>Zero-Friction Automation Kits, SDKs &amp; 12 Free n8n Templates</h2>
       <p class="section-sub">
@@ -969,15 +1077,53 @@
 
         <article class="card">
           <div class="card-top">
-            <span class="pill cyan">SDK Quickstarts</span>
+            <span class="pill cyan">SDK &amp; CLI</span>
             <span class="pill">Zero Deps</span>
           </div>
-          <h3><a href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/tree/main/examples" rel="noopener">Python &amp; Node.js Quickstarts</a></h3>
-          <p>Runnable demos using Python <code>urllib.request</code> and Node 18+ native <code>fetch</code> covering <code>#02</code>, <code>#08</code>, <code>#09</code>, <code>#10</code>, <code>#06</code> health, <code>POST /mcp</code> (<code>tools/list</code>), and optional Apify runs.</p>
+          <h3><a href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/tree/main/python-sdk" rel="noopener">Node.js CLI &amp; Python SDK</a></h3>
+          <p>Zero-dependency <code>bin/autofactory-mcp.mjs</code> (<code>autofactory-b2b-mcp</code>) and <code>python-sdk/</code> (<code>autofactory-b2b</code>) plus quickstart demos covering all 5 Edge MCP workers.</p>
           <div class="card-links">
-            <a class="chip" href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/blob/main/examples/quickstart_python.py" rel="noopener">quickstart_python.py</a>
-            <a class="chip" href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/blob/main/examples/quickstart_node.mjs" rel="noopener">quickstart_node.mjs</a>
-            <a class="chip muted" href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/releases/tag/v1.0.0" rel="noopener">Release v1.0.0</a>
+            <a class="chip" href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/blob/main/bin/autofactory-mcp.mjs" rel="noopener">Node CLI</a>
+            <a class="chip" href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/tree/main/python-sdk" rel="noopener">python-sdk/</a>
+            <a class="chip muted" href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/releases/tag/v1.1.0" rel="noopener">Release v1.1.0</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="tool-split" id="extension">
+        <article class="card">
+          <div class="card-top">
+            <span class="pill live">Manifest V3</span>
+            <span class="pill cyan">Chrome &amp; Edge</span>
+          </div>
+          <h3>AutoFactory B2B Compliance &amp; DNS X-Ray Extension</h3>
+          <p>
+            One-click dark-mode popup that audits the active tab domain against <code>#02</code> Edge DoH:
+            SPF 10-lookup, 12-selector Pro DKIM (via optional <code>X-License-Key</code> in <code>chrome.storage.local</code>),
+            DMARC, MTA-STS, TLS-RPT, BIMI, CAA, and Bulk-Sender 2025 status.
+            Minimal permissions (<code>activeTab</code>, <code>storage</code>), zero external CDN scripts, zero PII.
+          </p>
+          <div class="card-links">
+            <a class="btn primary" style="padding:8px 14px;font-size:0.84rem;" href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/releases/download/v1.1.0/autofactory-b2b-xray-mv3.zip" rel="noopener">Download autofactory-b2b-xray-mv3.zip</a>
+            <a class="chip muted" href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/tree/main/chrome-extension" rel="noopener">Source &amp; README</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="pill cyan">GitHub Marketplace Action</span>
+            <span class="pill">action.yml</span>
+          </div>
+          <h3>3-Line CI/CD CISA KEV &amp; OSV Gate</h3>
+          <p>Add the composite Action to any workflow to screen <code>package.json</code> and <code>requirements.txt</code> automatically on pull requests:</p>
+          <div class="code-wrap" style="margin-bottom:12px;">
+            <pre class="code-body" style="padding:12px;font-size:0.78rem;">- uses: 01012000hoangan-design/autofactory-b2b-mcp-suite@v1.1.0
+  with:
+    fail-on-kev: "true"</pre>
+          </div>
+          <div class="card-links">
+            <a class="chip" href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/blob/main/action.yml" rel="noopener">View action.yml</a>
+            <a class="chip muted" href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/blob/main/github-actions/autofactory-kev-osv-gate.yml" rel="noopener">Full PR Workflow</a>
           </div>
         </article>
       </div>
@@ -1000,6 +1146,59 @@
         <a class="wf-item" href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/blob/main/n8n-templates/10_sec_form_d_funded_startup_tech_enricher.n8n.json" rel="noopener"><span class="wf-num">10</span><span>US Funded Startups (SEC Form D) + Tech/DNS Bundle (<code>#13</code>)</span></a>
         <a class="wf-item" href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/blob/main/n8n-templates/11_b2b_agency_360_compliance_pitch_generator.n8n.json" rel="noopener"><span class="wf-num">11</span><span>B2B Agency 360&deg; Compliance &amp; Pitch Bundle (<code>#11</code>)</span></a>
         <a class="wf-item" href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/blob/main/n8n-templates/12_global_eu_wb_usa_procurement_radar.n8n.json" rel="noopener"><span class="wf-num">12</span><span>Global Procurement Radar: EU TED + WB + USA (<code>#12</code>)</span></a>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Pricing &amp; Commercial Access</h2>
+      <p class="section-sub">
+        Start free on public Cloudflare Edge endpoints with zero registration, or unlock higher-quota Pro API keys, full nightly datasets, and Pay-Per-Event Apify Actors.
+      </p>
+      <div class="pricing-grid">
+        <article class="price-card">
+          <div class="price-tier">Free Edge Preview</div>
+          <div class="price-amount">$0</div>
+          <div class="price-sub">Public, deterministic, zero-AI access</div>
+          <ul class="price-features">
+            <li>All 5 live Cloudflare Edge MCP &amp; OpenAPI 3.1.0 servers</li>
+            <li>10 public Cloudflare Pages portals &amp; <code>/changes</code> feeds</li>
+            <li>Chrome &amp; Microsoft Edge MV3 DNS X-Ray Extension</li>
+            <li>12 free n8n workflow templates &amp; Google Sheets formulas</li>
+            <li>GitHub Actions KEV/OSV gate (public Edge mode)</li>
+            <li>Node CLI &amp; zero-dependency Python SDK</li>
+          </ul>
+          <a class="btn" href="#mcp-config">Start Free</a>
+        </article>
+
+        <article class="price-card featured">
+          <div class="price-tier">Pro API &amp; Full Nightly Datasets</div>
+          <div class="price-amount">Direct / PPE</div>
+          <div class="price-sub">Polar.sh Direct Checkout &middot; Apify Store PPE</div>
+          <ul class="price-features">
+            <li>Pro <code>X-License-Key</code> across Edge APIs, Extension &amp; CI Action</li>
+            <li>12-selector Pro DKIM auditing &amp; expanded batch limits</li>
+            <li>Full nightly structured datasets &amp; delta archives</li>
+            <li>Pay-Per-Event execution on Apify Store (<code>tnha2902</code>)</li>
+            <li>Direct merchant-of-record invoicing via Polar.sh (coming live once configured)</li>
+          </ul>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <a class="btn primary" href="https://apify.com/tnha2902" rel="noopener">Apify Store (PPE)</a>
+            <a class="btn" href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/issues/new?title=Pro%20API%20%2F%20Polar.sh%20Checkout%20Access" rel="noopener">Request Polar Link</a>
+          </div>
+        </article>
+
+        <article class="price-card">
+          <div class="price-tier">Enterprise Custom Feeds</div>
+          <div class="price-amount">Custom</div>
+          <div class="price-sub">Dedicated pipelines &amp; compliance schemas</div>
+          <ul class="price-features">
+            <li>Custom public registry watchlists &amp; historical backfills</li>
+            <li>Private Cloudflare Workers / webhook delivery</li>
+            <li>Bulk SKU recall, domain DNS &amp; dependency monitoring</li>
+            <li>Priority onboarding &amp; tailored SLA terms</li>
+          </ul>
+          <a class="btn" href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/issues/new?title=Enterprise%20Custom%20Feed%20Inquiry" rel="noopener">Contact via GitHub</a>
+        </article>
       </div>
     </section>
 
@@ -1075,7 +1274,7 @@
       <div>&copy; 2026 AutoFactory B2B MCP Suite (<code>01012000hoangan-design</code>) &middot; MIT License</div>
       <div class="footer-links">
         <a href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite" rel="noopener">GitHub</a>
-        <a href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/releases/tag/v1.0.0" rel="noopener">Release v1.0.0</a>
+        <a href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/releases/tag/v1.1.0" rel="noopener">Release v1.1.0</a>
         <a href="https://apify.com/tnha2902" rel="noopener">Apify Store</a>
         <a href="https://af-b2b-funding-tenders-geo.pages.dev/.well-known/ai-catalog.json" rel="noopener">ai-catalog.json</a>
         <a href="./robots.txt">robots.txt</a>

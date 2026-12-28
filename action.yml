@@ -1,0 +1,189 @@
+name: "AutoFactory CISA KEV & OSV Security Gate"
+description: "Zero-AI dependency scanner checking package.json & requirements.txt against CISA KEV, FIRST EPSS, OSV.dev & SPDX license flags."
+author: "01012000hoangan-design"
+branding:
+  icon: "shield"
+  color: "blue"
+
+inputs:
+  license-key:
+    description: "Optional AutoFactory Pro X-License-Key for expanded batch quotas."
+    required: false
+    default: ""
+  fail-on-kev:
+    description: "Fail the workflow if a CISA KEV or CRITICAL vulnerability is reported ('true' or 'false')."
+    required: false
+    default: "true"
+  max-packages:
+    description: "Maximum unique packages to scan per run."
+    required: false
+    default: "50"
+  scan-path:
+    description: "Directory to scan recursively for package.json and requirements.txt."
+    required: false
+    default: "."
+
+outputs:
+  scanned-count:
+    description: "Number of unique packages sent to the AutoFactory #08 Edge API."
+    value: ${{ steps.scan.outputs.scanned_count }}
+  flagged-count:
+    description: "Number of packages flagged with CRITICAL or CISA KEV risk."
+    value: ${{ steps.scan.outputs.flagged_count }}
+
+runs:
+  using: "composite"
+  steps:
+    - name: Set up Python 3.12
+      uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+
+    - name: Scan package.json & requirements.txt via AutoFactory #08 Edge API
+      id: scan
+      shell: bash
+      env:
+        AF_LICENSE_KEY: ${{ inputs.license-key }}
+        AF_FAIL_ON_KEV: ${{ inputs.fail-on-kev }}
+        AF_MAX_PACKAGES: ${{ inputs.max-packages }}
+        AF_SCAN_PATH: ${{ inputs.scan-path }}
+        AF_API_URL: "https://devsecops-kev-osv-mcp.autofactory-radar.workers.dev/v1/audit/packages"
+      run: |
+        python3 - <<'PYEOF'
+        import json
+        import os
+        import pathlib
+        import re
+        import sys
+        import urllib.error
+        import urllib.request
+
+        SKIP_DIRS = {".git", "node_modules", ".venv", "venv", "dist", "build", "vendor", "__pycache__"}
+
+        def iter_manifests(root: pathlib.Path, filename: str):
+            for p in root.rglob(filename):
+                if any(part in SKIP_DIRS for part in p.parts):
+                    continue
+                if p.is_file():
+                    yield p
+
+        def parse_package_json(path: pathlib.Path):
+            items = []
+            try:
+                data = json.loads(path.read_text(encoding="utf-8", errors="replace"))
+            except Exception:
+                return items
+            for section in ("dependencies", "devDependencies", "peerDependencies", "optionalDependencies"):
+                deps = data.get(section)
+                if isinstance(deps, dict):
+                    for name in deps.keys():
+                        clean = str(name).strip()
+                        if clean:
+                            items.append(("npm", clean))
+            return items
+
+        def parse_requirements_txt(path: pathlib.Path):
+            items = []
+            for raw in path.read_text(encoding="utf-8", errors="replace").splitlines():
+                line = raw.split("#", 1)[0].strip()
+                if not line or line.startswith(("-", "git+", "http://", "https://")):
+                    continue
+                m = re.match(r"^([A-Za-z0-9][A-Za-z0-9._-]*)", line)
+                if m:
+                    items.append(("PyPI", m.group(1)))
+            return items
+
+        def set_output(name: str, value: str):
+            out_path = os.environ.get("GITHUB_OUTPUT", "")
+            if out_path:
+                with open(out_path, "a", encoding="utf-8") as fh:
+                    fh.write(f"{name}={value}\n")
+
+        def write_summary(text: str):
+            print(text)
+            sum_path = os.environ.get("GITHUB_STEP_SUMMARY", "")
+            if sum_path:
+                with open(sum_path, "a", encoding="utf-8") as fh:
+                    fh.write(text + "\n")
+
+        root = pathlib.Path(os.environ.get("AF_SCAN_PATH", "."))
+        max_pkgs = max(1, int(os.environ.get("AF_MAX_PACKAGES", "50") or "50"))
+        fail_on_kev = os.environ.get("AF_FAIL_ON_KEV", "true").strip().lower() == "true"
+        license_key = os.environ.get("AF_LICENSE_KEY", "").strip()
+        api_url = os.environ.get("AF_API_URL", "https://devsecops-kev-osv-mcp.autofactory-radar.workers.dev/v1/audit/packages")
+
+        seen = set()
+        packages = []
+        for mf in iter_manifests(root, "package.json"):
+            for eco, name in parse_package_json(mf):
+                if (eco, name) not in seen:
+                    seen.add((eco, name))
+                    packages.append({"ecosystem": eco, "name": name})
+        for mf in iter_manifests(root, "requirements.txt"):
+            for eco, name in parse_requirements_txt(mf):
+                if (eco, name) not in seen:
+                    seen.add((eco, name))
+                    packages.append({"ecosystem": eco, "name": name})
+
+        packages = packages[:max_pkgs]
+        set_output("scanned_count", str(len(packages)))
+
+        if not packages:
+            set_output("flagged_count", "0")
+            write_summary("### AutoFactory KEV/OSV Gate\nNo dependencies found in `package.json` or `requirements.txt`.")
+            sys.exit(0)
+
+        headers = {
+            "Content-Type": "application/json",
+            "User-Agent": "AutoFactory-Marketplace-Action/1.1.0",
+        }
+        if license_key:
+            headers["X-License-Key"] = license_key
+
+        req = urllib.request.Request(
+            api_url,
+            data=json.dumps({"packages": packages}).encode("utf-8"),
+            headers=headers,
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                payload = json.loads(resp.read().decode("utf-8", errors="replace"))
+        except urllib.error.HTTPError as exc:
+            set_output("flagged_count", "0")
+            write_summary(f"### AutoFactory KEV/OSV Gate\nAPI returned HTTP {exc.code}.")
+            sys.exit(1)
+
+        results = payload.get("results", []) if isinstance(payload, dict) else []
+        flagged = []
+        lines = [
+            "### AutoFactory DevSecOps Gate (CISA KEV + FIRST EPSS + OSV.dev + SPDX)",
+            f"- **Packages scanned**: `{len(packages)}` | **Results**: `{len(results)}`",
+            "",
+            "| Ecosystem | Package | Latest | Severity | Vulns | License Risk | Fixed Hints |",
+            "| :--- | :--- | :--- | :--- | ---: | :--- | :--- |",
+        ]
+        for r in results:
+            eco = str(r.get("ecosystem", ""))
+            name = str(r.get("name", ""))
+            latest = str(r.get("latest_version", "-"))
+            sev = str(r.get("top_severity", "UNKNOWN")).upper()
+            vulns = int(r.get("osv_vuln_count", 0) or 0)
+            crit_cnt = int(r.get("critical_count", 0) or 0)
+            in_kev = bool(r.get("in_kev", False) or r.get("kev_flag", False) or r.get("cisa_kev", False))
+            lic_risk = str(r.get("license_risk", "-"))
+            hints = ", ".join(str(h) for h in (r.get("fixed_version_hints") or [])[:3]) or "-"
+            if in_kev or sev == "CRITICAL" or crit_cnt > 0:
+                flagged.append(f"{eco}:{name}")
+            lines.append(f"| {eco} | `{name}` | `{latest}` | **{sev}** | {vulns} | `{lic_risk}` | `{hints}` |")
+
+        lines.append("")
+        lines.append("_Automated triage from public CISA KEV, FIRST EPSS, OSV.dev & deps.dev feeds; not formal security certification._")
+        write_summary("\n".join(lines))
+        set_output("flagged_count", str(len(flagged)))
+
+        if fail_on_kev and flagged:
+            print(f"::error::KEV/CRITICAL risk detected in: {', '.join(flagged[:10])}")
+            sys.exit(1)
+        sys.exit(0)
+        PYEOF

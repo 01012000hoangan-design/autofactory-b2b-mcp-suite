@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autofactory-b2b"
+version = "1.1.0"
+description = "Zero-dependency Python client & CLI for AutoFactory B2B MCP & Edge Compliance APIs."
+readme = "../README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+authors = [{ name = "01012000hoangan-design" }]
+
+[project.urls]
+Homepage = "https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/"
+Repository = "https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite"
+
+[project.scripts]
+autofactory-b2b = "autofactory_b2b.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["autofactory_b2b*"]

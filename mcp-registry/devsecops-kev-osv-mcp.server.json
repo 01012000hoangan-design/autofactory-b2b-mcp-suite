@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.01012000hoangan-design/devsecops-kev-osv-mcp",
+  "title": "DevSecOps KEV, EPSS & OSV MCP",
+  "description": "Screen npm, PyPI & Go manifests with CISA KEV, FIRST EPSS, OSV.dev & SPDX license flags.",
+  "version": "1.1.0",
+  "repository": {
+    "url": "https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite",
+    "source": "github"
+  },
+  "websiteUrl": "https://af-devsecops-kev-osv.pages.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://devsecops-kev-osv-mcp.autofactory-radar.workers.dev/mcp"
+    }
+  ]
+}
