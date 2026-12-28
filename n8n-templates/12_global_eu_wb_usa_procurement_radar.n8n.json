@@ -1,0 +1,50 @@
+{
+  "name": "Daily Global Procurement Radar (EU TED + World Bank + USASpending)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [{ "field": "days", "daysInterval": 1 }]
+        }
+      },
+      "name": "Schedule Daily",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.1,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/tnha2902~global-government-procurement-recompete-bundle/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"keywords\":[\"software\",\"cloud\",\"cybersecurity\"],\"days_back\":30,\"max_items\":30,\"sources\":[\"eu_ted\",\"worldbank\",\"usaspending\"]}",
+        "options": {}
+      },
+      "name": "Run Global Gov Procurement Bundle",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [480, 300]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "https://global-tenders-recompete-mcp.autofactory-radar.workers.dev/health",
+        "options": {}
+      },
+      "name": "Check Recompete Radar Edge Health",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [740, 300]
+    }
+  ],
+  "connections": {
+    "Schedule Daily": {
+      "main": [[{ "node": "Run Global Gov Procurement Bundle", "type": "main", "index": 0 }]]
+    },
+    "Run Global Gov Procurement Bundle": {
+      "main": [[{ "node": "Check Recompete Radar Edge Health", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": {}
+}

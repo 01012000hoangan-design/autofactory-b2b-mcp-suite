@@ -30,6 +30,9 @@ This repository contains **only** the lightweight public MCP bridge (`src/index.
 | `#06` | Vietnam Financial, Macro & Admin MCP | https://apify.com/tnha2902/vietnam-english-financial-macro-admin-mcp |
 | `#07` | B2B SaaS Pricing Change & Stealth Hike Diff Monitor | https://apify.com/tnha2902/b2b-saas-pricing-diff-monitor |
 | `#09` | World Bank Tenders & USASpending Recompete Radar | https://apify.com/tnha2902/worldbank-usaspending-recompete-radar |
+| `#11` | B2B Agency 360° Compliance & Pitch Bundle (DNS + EAA + GEO) | https://apify.com/tnha2902/b2b-agency-360-compliance-pitch-bundle |
+| `#12` | Global Gov Procurement & Recompete Bundle (TED + WB + USA) | https://apify.com/tnha2902/global-government-procurement-recompete-bundle |
+| `#13` | US Funded Startup Tech & Security Lead Bundle (SEC + DNS) | https://apify.com/tnha2902/us-funded-startup-tech-security-lead-bundle |
 
 ## Quickstart: Claude Desktop / Cursor / Windsurf (Stdio Bridge)
 
@@ -70,6 +73,9 @@ Located under [`n8n-templates/`](./n8n-templates/) (replace `<YOUR_APIFY_TOKEN>`
 7. `07_competitor_saas_pricing_change_alert.n8n.json` — Daily SaaS pricing diff tracker (`#07`).
 8. `08_cisa_kev_osv_manifest_security_gate.n8n.json` — Daily CISA KEV/EPSS/OSV.dev check (`#08`).
 9. `09_worldbank_usaspending_recompete_alert.n8n.json` — Daily World Bank & USASpending recompete radar (`#09`).
+10. `10_sec_form_d_funded_startup_tech_enricher.n8n.json` — Daily US SEC Form D funded startup + DNS/AI enrichment bundle (`#13`).
+11. `11_b2b_agency_360_compliance_pitch_generator.n8n.json` — Weekly B2B Agency 360° compliance audit (Email DNS + EAA + AI/GEO) bundle (`#11`).
+12. `12_global_eu_wb_usa_procurement_radar.n8n.json` — Daily EU TED + World Bank + USASpending unified procurement radar (`#12`).
 
 ## Official MCP Registry Descriptor
 See [`server.json`](./server.json) for `streamable-http` remote endpoints.

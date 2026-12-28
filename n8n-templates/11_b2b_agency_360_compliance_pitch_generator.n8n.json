@@ -1,0 +1,50 @@
+{
+  "name": "B2B Agency 360 Compliance & Pitch Generator (Email DNS + EAA + AI/GEO)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [{ "field": "weeks", "weeksInterval": 1 }]
+        }
+      },
+      "name": "Schedule Weekly",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.1,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/tnha2902~b2b-agency-360-compliance-pitch-bundle/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"domains\":[\"cloudflare.com\",\"linear.app\"],\"max_items\":10}",
+        "options": {}
+      },
+      "name": "Run Agency 360 Compliance Audit Bundle",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [480, 300]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "=https://email-deliverability-dns-mcp.autofactory-radar.workers.dev/v1/audit?domain={{ $json.domain || 'cloudflare.com' }}",
+        "options": {}
+      },
+      "name": "Verify Live DNS Snapshot (Edge)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [740, 300]
+    }
+  ],
+  "connections": {
+    "Schedule Weekly": {
+      "main": [[{ "node": "Run Agency 360 Compliance Audit Bundle", "type": "main", "index": 0 }]]
+    },
+    "Run Agency 360 Compliance Audit Bundle": {
+      "main": [[{ "node": "Verify Live DNS Snapshot (Edge)", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": {}
+}

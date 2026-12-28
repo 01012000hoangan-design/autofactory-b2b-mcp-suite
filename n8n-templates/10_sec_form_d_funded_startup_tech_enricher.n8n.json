@@ -1,0 +1,56 @@
+{
+  "name": "Daily US Funded Startups (SEC Form D) + Tech & DNS Security Enricher",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [{ "field": "days", "daysInterval": 1 }]
+        }
+      },
+      "name": "Schedule Daily",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.1,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/tnha2902~us-funded-startup-tech-security-lead-bundle/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"days_back\":7,\"min_amount_sold_usd\":250000,\"states\":[\"CA\",\"NY\",\"TX\",\"DE\"],\"exclude_amendments\":false,\"max_items\":25,\"company_domains\":{}}",
+        "options": {}
+      },
+      "name": "Run SEC Form D + DNS Security Bundle",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [480, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "number": [
+            {
+              "value1": "={{ $json.total_amount_sold_usd || 0 }}",
+              "operation": "largerEqual",
+              "value2": 250000
+            }
+          ]
+        }
+      },
+      "name": "Filter High-Signal Funded Startups",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [740, 300]
+    }
+  ],
+  "connections": {
+    "Schedule Daily": {
+      "main": [[{ "node": "Run SEC Form D + DNS Security Bundle", "type": "main", "index": 0 }]]
+    },
+    "Run SEC Form D + DNS Security Bundle": {
+      "main": [[{ "node": "Filter High-Signal Funded Startups", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": {}
+}
