@@ -1,0 +1,29 @@
+{
+  "title": "AutoFactory DevSecOps CISA KEV + EPSS Risk Sample (20 Rows)",
+  "id": "YOUR_KAGGLE_USERNAME/08-devsecops-cisa-kev-epss-osv",
+  "licenses": [
+    {
+      "name": "other"
+    }
+  ],
+  "subtitle": "PII-scrubbed 20-row factual sample (cybersecurity / open data)",
+  "description": "Top 20 CISA Known Exploited Vulnerabilities joined with FIRST.org EPSS exploitation probabilities and due dates.\n\nFull automated dataset & Pro API pricing: https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing\nApify Storefront: https://apify.com/tnha2902\nLive Portal: https://af-devsecops-kev-osv.pages.dev/\n\nDisclaimer: Automated technical screening & public registry aggregation only (0% AI runtime; zero legal, medical, financial, or security certification advice). Always verify critical records directly on the authoritative source portal. No personal emails, phone numbers, or individual profile links are included.",
+  "keywords": [
+    "cybersecurity",
+    "cve",
+    "cisa-kev",
+    "epss",
+    "devsecops",
+    "vulnerability-management"
+  ],
+  "resources": [
+    {
+      "path": "sample_20_rows.csv",
+      "description": "20-row PII-scrubbed CSV sample"
+    },
+    {
+      "path": "sample_20_rows.jsonl",
+      "description": "20-row PII-scrubbed JSONL sample"
+    }
+  ]
+}

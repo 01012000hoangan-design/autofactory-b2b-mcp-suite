@@ -1,0 +1,29 @@
+{
+  "title": "AutoFactory Global Tenders & US Federal Recompetes Sample (20 Rows)",
+  "id": "YOUR_KAGGLE_USERNAME/09-global-tenders-us-recompetes",
+  "licenses": [
+    {
+      "name": "other"
+    }
+  ],
+  "subtitle": "PII-scrubbed 20-row factual sample (procurement / open data)",
+  "description": "Combined 20-row sample of expiring USASpending federal contract recompetes and World Bank public procurement notices.\n\nFull automated dataset & Pro API pricing: https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing\nApify Storefront: https://apify.com/tnha2902\nLive Portal: https://af-global-tenders.pages.dev/\n\nDisclaimer: Automated technical screening & public registry aggregation only (0% AI runtime; zero legal, medical, financial, or security certification advice). Always verify critical records directly on the authoritative source portal. No personal emails, phone numbers, or individual profile links are included.",
+  "keywords": [
+    "procurement",
+    "tenders",
+    "world-bank",
+    "usaspending",
+    "government-contracts",
+    "open-data"
+  ],
+  "resources": [
+    {
+      "path": "sample_20_rows.csv",
+      "description": "20-row PII-scrubbed CSV sample"
+    },
+    {
+      "path": "sample_20_rows.jsonl",
+      "description": "20-row PII-scrubbed JSONL sample"
+    }
+  ]
+}

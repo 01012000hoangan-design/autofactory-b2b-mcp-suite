@@ -1,0 +1,208 @@
+{
+  "generated_at_utc": "2026-12-28T23:26:09.602669+00:00",
+  "packs_count": 10,
+  "all_exact_20_rows": true,
+  "total_pii_hits": 0,
+  "packs": [
+    {
+      "site": "#01",
+      "folder": "01_b2b_funding_eu_ted_samples",
+      "csv_rows": 20,
+      "jsonl_rows": 20,
+      "columns": 9,
+      "pii_csv": {
+        "personal_emails": 0,
+        "phones": 0,
+        "linkedin_in": 0,
+        "total": 0
+      },
+      "pii_jsonl": {
+        "personal_emails": 0,
+        "phones": 0,
+        "linkedin_in": 0,
+        "total": 0
+      },
+      "pii_total": 0
+    },
+    {
+      "site": "#02",
+      "folder": "02_email_deliverability_dns_auth",
+      "csv_rows": 20,
+      "jsonl_rows": 20,
+      "columns": 11,
+      "pii_csv": {
+        "personal_emails": 0,
+        "phones": 0,
+        "linkedin_in": 0,
+        "total": 0
+      },
+      "pii_jsonl": {
+        "personal_emails": 0,
+        "phones": 0,
+        "linkedin_in": 0,
+        "total": 0
+      },
+      "pii_total": 0
+    },
+    {
+      "site": "#03",
+      "folder": "03_eu_eaa_wcag22_audits",
+      "csv_rows": 20,
+      "jsonl_rows": 20,
+      "columns": 12,
+      "pii_csv": {
+        "personal_emails": 0,
+        "phones": 0,
+        "linkedin_in": 0,
+        "total": 0
+      },
+      "pii_jsonl": {
+        "personal_emails": 0,
+        "phones": 0,
+        "linkedin_in": 0,
+        "total": 0
+      },
+      "pii_total": 0
+    },
+    {
+      "site": "#04",
+      "folder": "04_fresh_ssl_b2b_launches",
+      "csv_rows": 20,
+      "jsonl_rows": 20,
+      "columns": 15,
+      "pii_csv": {
+        "personal_emails": 0,
+        "phones": 0,
+        "linkedin_in": 0,
+        "total": 0
+      },
+      "pii_jsonl": {
+        "personal_emails": 0,
+        "phones": 0,
+        "linkedin_in": 0,
+        "total": 0
+      },
+      "pii_total": 0
+    },
+    {
+      "site": "#05",
+      "folder": "05_plugin_extension_ma_radar",
+      "csv_rows": 20,
+      "jsonl_rows": 20,
+      "columns": 14,
+      "pii_csv": {
+        "personal_emails": 0,
+        "phones": 0,
+        "linkedin_in": 0,
+        "total": 0
+      },
+      "pii_jsonl": {
+        "personal_emails": 0,
+        "phones": 0,
+        "linkedin_in": 0,
+        "total": 0
+      },
+      "pii_total": 0
+    },
+    {
+      "site": "#06",
+      "folder": "06_vietnam_english_macro_equities",
+      "csv_rows": 20,
+      "jsonl_rows": 20,
+      "columns": 17,
+      "pii_csv": {
+        "personal_emails": 0,
+        "phones": 0,
+        "linkedin_in": 0,
+        "total": 0
+      },
+      "pii_jsonl": {
+        "personal_emails": 0,
+        "phones": 0,
+        "linkedin_in": 0,
+        "total": 0
+      },
+      "pii_total": 0
+    },
+    {
+      "site": "#07",
+      "folder": "07_saas_pricing_diff_tracker",
+      "csv_rows": 20,
+      "jsonl_rows": 20,
+      "columns": 12,
+      "pii_csv": {
+        "personal_emails": 0,
+        "phones": 0,
+        "linkedin_in": 0,
+        "total": 0
+      },
+      "pii_jsonl": {
+        "personal_emails": 0,
+        "phones": 0,
+        "linkedin_in": 0,
+        "total": 0
+      },
+      "pii_total": 0
+    },
+    {
+      "site": "#08",
+      "folder": "08_devsecops_cisa_kev_epss_osv",
+      "csv_rows": 20,
+      "jsonl_rows": 20,
+      "columns": 11,
+      "pii_csv": {
+        "personal_emails": 0,
+        "phones": 0,
+        "linkedin_in": 0,
+        "total": 0
+      },
+      "pii_jsonl": {
+        "personal_emails": 0,
+        "phones": 0,
+        "linkedin_in": 0,
+        "total": 0
+      },
+      "pii_total": 0
+    },
+    {
+      "site": "#09",
+      "folder": "09_global_tenders_us_recompetes",
+      "csv_rows": 20,
+      "jsonl_rows": 20,
+      "columns": 10,
+      "pii_csv": {
+        "personal_emails": 0,
+        "phones": 0,
+        "linkedin_in": 0,
+        "total": 0
+      },
+      "pii_jsonl": {
+        "personal_emails": 0,
+        "phones": 0,
+        "linkedin_in": 0,
+        "total": 0
+      },
+      "pii_total": 0
+    },
+    {
+      "site": "#10",
+      "folder": "10_global_product_recalls_gpsr",
+      "csv_rows": 20,
+      "jsonl_rows": 20,
+      "columns": 10,
+      "pii_csv": {
+        "personal_emails": 0,
+        "phones": 0,
+        "linkedin_in": 0,
+        "total": 0
+      },
+      "pii_jsonl": {
+        "personal_emails": 0,
+        "phones": 0,
+        "linkedin_in": 0,
+        "total": 0
+      },
+      "pii_total": 0
+    }
+  ]
+}

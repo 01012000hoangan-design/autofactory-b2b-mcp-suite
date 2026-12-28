@@ -1,0 +1,21 @@
+run_date,domain,organization,country,sector,wcag_risk_score,eaa_priority_tier,violations_count,images_missing_alt_count,unlabeled_form_controls_count,has_accessibility_statement,overlay_widget_detected
+2026-12-26,heise.de,Heise Medien,DE,Tech Media / SaaS,74,Critical,7,23,2,0,0
+2026-12-26,empik.pl,Empik,PL,Retail / E-commerce,72,Critical,6,23,3,0,0
+2026-12-26,enel.it,Enel Italia,IT,Energy / Utilities,66,High,6,35,3,0,0
+2026-12-26,corriere.it,Corriere della Sera,IT,Media,60,High,6,0,1,0,0
+2026-12-26,italia.it,Italia.it,IT,Tourism / Public,56,High,5,17,0,0,0
+2026-12-26,correos.es,Correos,ES,Logistics,48,High,5,0,0,0,0
+2026-12-26,wp.pl,Wirtualna Polska,PL,Media,44,Medium,5,16,0,0,0
+2026-12-26,onet.pl,Onet,PL,Media,38,Medium,4,0,0,0,0
+2026-12-26,anwb.nl,ANWB,NL,Mobility / Insurance,38,Medium,6,0,2,0,0
+2026-12-26,eur-lex.europa.eu,EUR-Lex,EU,Legal / Public,36,Medium,4,0,0,0,0
+2026-12-26,dhl.de,DHL Paket Germany,DE,Logistics,35,Medium,4,0,2,1,0
+2026-12-26,poste.it,Poste Italiane,IT,Logistics / Finance,34,Medium,5,1,3,0,0
+2026-12-26,otto.de,Otto GmbH,DE,Retail / E-commerce,34,Medium,4,19,1,1,0
+2026-12-26,zalando.de,Zalando SE,DE,Retail / E-commerce,30,Medium,4,0,1,0,0
+2026-12-26,ecb.europa.eu,European Central Bank,EU,Finance,30,Medium,4,5,2,1,0
+2026-12-26,skatteverket.se,Swedish Tax Agency,SE,Public Service,29,Medium,4,0,0,0,0
+2026-12-26,spiegel.de,DER SPIEGEL,DE,Media,28,Medium,3,0,1,0,0
+2026-12-26,mercadona.es,Mercadona,ES,Retail / Grocery,26,Medium,3,0,0,0,0
+2026-12-26,laposte.fr,La Poste,FR,Logistics / Banking,26,Medium,3,0,0,1,0
+2026-12-26,rtve.es,RTVE,ES,Public Media,24,Medium,2,0,0,0,0
