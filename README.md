@@ -5,6 +5,7 @@
 This repository contains **only** the lightweight public MCP bridge (`src/index.mjs`), directory metadata (`glama.json`, `smithery.yaml`, `server.json`), importable automation kits, and OpenAPI 3.1.0 specs. All data processing runs server-side on Cloudflare Workers and Apify Store.
 
 **Canonical Repo:** `https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite`  
+**Docs & Discovery Hub:** https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/  
 **Quick Clone:** `git clone https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite.git`
 
 ## Live Cloudflare Edge MCP & API Playgrounds (24/7)
