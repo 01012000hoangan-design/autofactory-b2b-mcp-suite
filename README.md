@@ -20,6 +20,34 @@ This repository contains **only** the lightweight public MCP bridge (`src/index.
 
 See [`RAPIDAPI_5_APIS_SETUP.md`](./RAPIDAPI_5_APIS_SETUP.md) for 1-click RapidAPI Hub OpenAPI import URLs, categories, SEO copy, and pricing tiers (`Basic $0`, `Pro $19`, `Ultra $49`, `Mega $149`).
 
+## Live Embeddable Compliance & Risk SVG Badges (Free Public Residue)
+
+Embed live, zero-AI, zero-PII status badges in READMEs, trust pages, wikis, or client pitch decks via each Worker's `/v1/badge.svg` endpoint (live across all 5 Workers):
+
+| ID | Service | SVG Badge Endpoint | Copyable Markdown |
+| :--- | :--- | :--- | :--- |
+| `#02` | Email DNS (SPF/DKIM/DMARC) | `.../v1/badge.svg?domain=example.com` | `[![Email DNS Status](https://email-deliverability-dns-mcp.autofactory-radar.workers.dev/v1/badge.svg?domain=example.com)](https://af-email-deliverability.pages.dev/)` |
+| `#06` | Vietnam Equity & Admin 2025 | `.../v1/badge.svg?symbol=FPT` | `[![VN Equity FPT](https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/badge.svg?symbol=FPT)](https://af-vn-english-finance.pages.dev/)` |
+| `#08` | DevSecOps CISA KEV / EPSS / OSV | `.../v1/badge.svg?cve=CVE-2024-3094` | `[![CVE Risk](https://devsecops-kev-osv-mcp.autofactory-radar.workers.dev/v1/badge.svg?cve=CVE-2024-3094)](https://af-devsecops-kev-osv.pages.dev/)` |
+| `#09` | Global Tenders & Recompetes | `.../v1/badge.svg?sector=IT` | `[![Global Tenders IT](https://global-tenders-recompete-mcp.autofactory-radar.workers.dev/v1/badge.svg?sector=IT)](https://af-global-tenders.pages.dev/)` |
+| `#10` | EU GPSR / CPSC / openFDA Recalls | `.../v1/badge.svg?q=charger` | `[![Recall Screen charger](https://global-product-recall-gpsr-mcp.autofactory-radar.workers.dev/v1/badge.svg?q=charger)](https://af-global-recalls-gpsr.pages.dev/)` |
+
+## Value Stack & Pricing Comparison (`$100M Offers`)
+
+| Option | Effort / Cost | Time to Value | Data & PII Posture |
+| :--- | :--- | :--- | :--- |
+| **DIY Scrapers** | `6+ hrs/wk` maintenance when layouts/schemas change | Days to build & normalize | Easy to collect PII accidentally |
+| **Enterprise Suites** | `$1,500+/mo` annual contracts & seat locks | Sales calls + multi-week onboarding | Often mixes personal emails / opaque scoring |
+| **AutoFactory Zero-AI** | **`$0` Free Preview** · **`$0.003–$0.015`/record** PPE · **Pro License Key** | **< 2 minutes** (no signup for Edge APIs) | **100% Official Public Registries · 0% Personal PII · Deterministic OpenAPI 3.1** |
+
+**4 Included Zero-Effort Integration Bonuses (Free):**
+1. **Google Sheets Functions** — [`google-sheets/autofactory_b2b_sheets.gs`](./google-sheets/autofactory_b2b_sheets.gs) (5 formulas, 6h cache).
+2. **n8n Cloud / Self-Hosted JSON** — [`n8n-templates/`](./n8n-templates/) (12 importable workflows).
+3. **GitHub Marketplace Action + CLI/SDK** — [`action.yml`](./action.yml), [`bin/autofactory-mcp.mjs`](./bin/autofactory-mcp.mjs), [`python-sdk/`](./python-sdk/).
+4. **Chrome & Edge X-Ray Extension `v1.1.0`** — [Download MV3 `.zip`](https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/releases/download/v1.1.0/autofactory-b2b-xray-mv3.zip).
+
+**Transparent Technical Guarantee:** `100% Official Public Registries` • `0% Personal PII` • `Test Live Free Before Paying` • `Deterministic OpenAPI 3.1`.
+
 ## 10 Cloudflare Pages Live Interactive Portals
 
 | ID | Portal | URL |
