@@ -677,6 +677,111 @@
       margin-top: 10px;
     }
 
+    /* Interactive ROI Calculator */
+    .roi-box {
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.96), rgba(10, 16, 31, 0.96));
+      border: 1px solid var(--border-hi);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin: 18px 0;
+    }
+
+    .roi-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .roi-head h3 {
+      margin: 0;
+      font-size: 1.06rem;
+      color: #f8fafc;
+    }
+
+    .roi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+      align-items: start;
+    }
+
+    .roi-control label {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: #cbd5e1;
+      margin-bottom: 6px;
+    }
+
+    .roi-control label span.roi-val {
+      font-family: var(--mono);
+      color: var(--cyan);
+      font-size: 0.9rem;
+    }
+
+    .roi-slider {
+      width: 100%;
+      accent-color: #38bdf8;
+      cursor: pointer;
+    }
+
+    .roi-ticks {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.72rem;
+      color: var(--text-dim);
+      margin-top: 2px;
+      font-family: var(--mono);
+    }
+
+    .roi-results {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .roi-metric {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+    }
+
+    .roi-metric.highlight {
+      border-color: rgba(16, 185, 129, 0.45);
+      background: rgba(16, 185, 129, 0.08);
+    }
+
+    .roi-metric-label {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .roi-metric-num {
+      font-family: var(--mono);
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #f8fafc;
+      line-height: 1.2;
+    }
+
+    .roi-metric.highlight .roi-metric-num {
+      color: #6ee7b7;
+    }
+
+    .roi-note {
+      font-size: 0.76rem;
+      color: var(--text-dim);
+      margin: 12px 0 0;
+    }
+
     .badges-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
@@ -1500,6 +1605,55 @@
         </article>
       </div>
 
+      <div class="roi-box" id="roi-calculator" aria-label="Interactive Transparent ROI Calculator">
+        <div class="roi-head">
+          <h3>Interactive Transparent ROI Calculator</h3>
+          <div class="mode-tabs" role="tablist" aria-label="AutoFactory pricing tier">
+            <button type="button" class="tab-btn active" id="roi-tier-core" role="tab" aria-selected="true">Core ($3 / 1k)</button>
+            <button type="button" class="tab-btn" id="roi-tier-bundle" role="tab" aria-selected="false">360&deg; Bundle ($15 / 1k)</button>
+          </div>
+        </div>
+        <div class="roi-grid">
+          <div class="roi-control">
+            <label for="roi-records">
+              <span>Records / Month</span>
+              <span class="roi-val" id="roi-records-val">2,000</span>
+            </label>
+            <input type="range" id="roi-records" class="roi-slider" min="100" max="20000" step="100" value="2000">
+            <div class="roi-ticks"><span>100</span><span>10,000</span><span>20,000</span></div>
+          </div>
+          <div class="roi-control">
+            <label for="roi-rate">
+              <span>Engineer / Analyst Rate ($/hr)</span>
+              <span class="roi-val" id="roi-rate-val">$45/hr</span>
+            </label>
+            <input type="range" id="roi-rate" class="roi-slider" min="15" max="100" step="5" value="45">
+            <div class="roi-ticks"><span>$15/hr</span><span>$55/hr</span><span>$100/hr</span></div>
+          </div>
+        </div>
+        <div class="roi-results">
+          <div class="roi-metric">
+            <div class="roi-metric-label">AutoFactory Monthly Cost</div>
+            <div class="roi-metric-num" id="roi-af-cost">$6.00</div>
+          </div>
+          <div class="roi-metric">
+            <div class="roi-metric-label">DIY Maintenance (24 hrs/mo est.)</div>
+            <div class="roi-metric-num" id="roi-diy-cost">$1,080</div>
+          </div>
+          <div class="roi-metric highlight">
+            <div class="roi-metric-label">Est. Monthly Savings vs. DIY</div>
+            <div class="roi-metric-num" id="roi-savings-diy">$1,074</div>
+          </div>
+          <div class="roi-metric">
+            <div class="roi-metric-label">Est. Savings vs. $1,500 Suite</div>
+            <div class="roi-metric-num" id="roi-savings-ent">$1,494</div>
+          </div>
+        </div>
+        <p class="roi-note" id="roi-formula-note">
+          Formula: <code>AutoFactory = (2,000 / 1,000) &times; $3 = $6.00/mo</code> (excludes small $0.005&ndash;$0.01 run-start fee) vs. DIY scraper maintenance baseline of 6 hrs/wk &times; 4 wks = 24 hrs/mo &times; $45/hr. Illustrative estimate only; actual savings depend on your team's real workflow.
+        </p>
+      </div>
+
       <div class="guarantee-box">
         <strong>Transparent Technical Guarantee:</strong>
         Evaluate every endpoint against real public records before paying a cent. Every output follows a deterministic schema with zero AI guesswork and zero personal PII collection.
@@ -1732,6 +1886,64 @@
             copyText(btn.getAttribute("data-md") || "", btn, "Copy Markdown");
           });
         })(mdBtns[i]);
+      }
+
+      // Interactive Transparent ROI Calculator
+      var roiRecords = document.getElementById("roi-records");
+      var roiRate = document.getElementById("roi-rate");
+      var roiTierCore = document.getElementById("roi-tier-core");
+      var roiTierBundle = document.getElementById("roi-tier-bundle");
+      var roiPer1k = 3;
+
+      function fmtUsd(n, decimals) {
+        return "$" + n.toLocaleString("en-US", {
+          minimumFractionDigits: decimals,
+          maximumFractionDigits: decimals
+        });
+      }
+
+      function updateRoi() {
+        if (!roiRecords || !roiRate) return;
+        var records = parseInt(roiRecords.value, 10) || 100;
+        var rate = parseInt(roiRate.value, 10) || 15;
+        var afCost = (records / 1000) * roiPer1k;
+        var diyCost = 24 * rate; // 6 hrs/wk * 4 wks maintenance baseline
+        var savDiy = Math.max(0, diyCost - afCost);
+        var savEnt = Math.max(0, 1500 - afCost);
+
+        document.getElementById("roi-records-val").textContent = records.toLocaleString("en-US");
+        document.getElementById("roi-rate-val").textContent = "$" + rate + "/hr";
+        document.getElementById("roi-af-cost").textContent = fmtUsd(afCost, 2);
+        document.getElementById("roi-diy-cost").textContent = fmtUsd(diyCost, 0);
+        document.getElementById("roi-savings-diy").textContent = fmtUsd(savDiy, 0);
+        document.getElementById("roi-savings-ent").textContent = fmtUsd(savEnt, 0);
+        document.getElementById("roi-formula-note").innerHTML =
+          "Formula: <code>AutoFactory = (" + records.toLocaleString("en-US") + " / 1,000) &times; $" + roiPer1k +
+          " = " + fmtUsd(afCost, 2) + "/mo</code> (excludes small $0.005&ndash;$0.01 run-start fee) vs. " +
+          "DIY scraper maintenance baseline of 6 hrs/wk &times; 4 wks = 24 hrs/mo &times; $" + rate +
+          "/hr = " + fmtUsd(diyCost, 0) + "/mo. Illustrative estimate only; actual savings depend on your team's real workflow.";
+      }
+
+      if (roiTierCore && roiTierBundle && roiRecords && roiRate) {
+        roiTierCore.addEventListener("click", function () {
+          roiPer1k = 3;
+          roiTierCore.classList.add("active");
+          roiTierCore.setAttribute("aria-selected", "true");
+          roiTierBundle.classList.remove("active");
+          roiTierBundle.setAttribute("aria-selected", "false");
+          updateRoi();
+        });
+        roiTierBundle.addEventListener("click", function () {
+          roiPer1k = 15;
+          roiTierBundle.classList.add("active");
+          roiTierBundle.setAttribute("aria-selected", "true");
+          roiTierCore.classList.remove("active");
+          roiTierCore.setAttribute("aria-selected", "false");
+          updateRoi();
+        });
+        roiRecords.addEventListener("input", updateRoi);
+        roiRate.addEventListener("input", updateRoi);
+        updateRoi();
       }
     })();
   </script>
