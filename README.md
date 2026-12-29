@@ -8,6 +8,27 @@ This repository contains **only** the lightweight public MCP bridge (`src/index.
 **Docs & Discovery Hub:** https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/  
 **Quick Clone:** `git clone https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite.git`
 
+## 📥 No-Code Self-Serve B2B Excel / CSV Downloads (10 Live Portals — Free Sample + $19/mo Pro Key)
+
+No Apify account, CLI, or coding required — open any portal below to download a **free 5-row Excel-ready `.CSV` sample** (UTF-8 BOM) or filter and export the **full nightly Excel/CSV dataset directly in your browser**.
+
+> **Unlock All 10 Nightly Full Excel/CSV Packs + Bulk API & MCP Limits (`$19/month` via Polar.sh):**  
+> **[Get Instant Pro `X-License-Key` ($19/mo) →](https://buy.polar.sh/polar_cl_nyWuV41GgVujCiKq6FncxJXaJaLvDRM8f29p51y6Lli)**  
+> *(One key unlocks all 10 web CSV workbenches, up to 200-domain MSP bulk DNS scanning on `#02`, and Pro limits across all 5 Edge APIs & MCP servers.)*
+
+| ID | Dataset / Workbench | Live Web Workbench (Filter & Export) | 1-Click Free 5-Row Excel `.CSV` | 20-Row GitHub Sample |
+| :--- | :--- | :--- | :--- | :--- |
+| `#01` | SEC Form D Operating Startups (Funds Excluded), EU TED & AI/GEO | [Open Workbench →](https://af-b2b-funding-tenders-geo.pages.dev/) | [Download `.CSV`](https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=01&mode=free) | [`sample_20_rows.csv`](./sample-datasets/01_b2b_funding_eu_ted_samples/sample_20_rows.csv) |
+| `#02` | Email Deliverability (SPF 10-Lookup, DMARC, MTA-STS, BIMI) + **200-Domain MSP Bulk Scanner** | [Open Workbench →](https://af-email-deliverability.pages.dev/) | [Download `.CSV`](https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=02&mode=free) | [`sample_20_rows.csv`](./sample-datasets/02_email_deliverability_dns_auth/sample_20_rows.csv) |
+| `#03` | EU EAA & WCAG 2.2 AA DOM Accessibility Screening | [Open Workbench →](https://af-eu-eaa-wcag.pages.dev/) | [Download `.CSV`](https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=03&mode=free) | [`sample_20_rows.csv`](./sample-datasets/03_eu_eaa_wcag22_audits/sample_20_rows.csv) |
+| `#04` | Newly-Launched SSL B2B Domains, CMS & Tech Stack (0% PII) | [Open Workbench →](https://af-b2b-newsite-feed.pages.dev/) | [Download `.CSV`](https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=04&mode=free) | [`sample_20_rows.csv`](./sample-datasets/04_fresh_ssl_b2b_launches/sample_20_rows.csv) |
+| `#05` | High-Install Abandoned WordPress / VS Code / OpenVSX M&A Radar | [Open Workbench →](https://af-plugin-ma-radar.pages.dev/) | [Download `.CSV`](https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=05&mode=free) | [`sample_20_rows.csv`](./sample-datasets/05_plugin_extension_ma_radar/sample_20_rows.csv) |
+| `#06` | Vietnam Listed Equities English Valuation & Foreign Room (Top 250) | [Open Workbench →](https://af-vn-english-finance.pages.dev/) | [Download `.CSV`](https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=06&mode=free) | [`sample_20_rows.csv`](./sample-datasets/06_vietnam_english_macro_equities/sample_20_rows.csv) |
+| `#07` | B2B SaaS Pricing Snapshots, Value Metrics & Diff Monitor | [Open Workbench →](https://af-saas-pricing-diff.pages.dev/) | [Download `.CSV`](https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=07&mode=free) | [`sample_20_rows.csv`](./sample-datasets/07_saas_pricing_diff_tracker/sample_20_rows.csv) |
+| `#08` | DevSecOps CISA KEV + FIRST.org EPSS Vulnerability Priority | [Open Workbench →](https://af-devsecops-kev-osv.pages.dev/) | [Download `.CSV`](https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=08&mode=free) | [`sample_20_rows.csv`](./sample-datasets/08_devsecops_cisa_kev_epss_osv/sample_20_rows.csv) |
+| `#09` | Expiring US Federal Recompetes (USASpending) & World Bank Tenders | [Open Workbench →](https://af-global-tenders.pages.dev/) | [Download `.CSV`](https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=09&mode=free) | [`sample_20_rows.csv`](./sample-datasets/09_global_tenders_us_recompetes/sample_20_rows.csv) |
+| `#10` | Global Critical & High Product Recalls (US CPSC, EU GPSR, openFDA) | [Open Workbench →](https://af-global-recalls-gpsr.pages.dev/) | [Download `.CSV`](https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=10&mode=free) | [`sample_20_rows.csv`](./sample-datasets/10_global_product_recalls_gpsr/sample_20_rows.csv) |
+
 ## Live Cloudflare Edge MCP & API Playgrounds (24/7)
 
 | ID | Service | Health | Interactive `/docs` Playground | MCP Endpoint | OpenAPI 3.1.0 |
