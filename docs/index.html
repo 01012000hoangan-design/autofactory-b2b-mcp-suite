@@ -951,6 +951,48 @@
       </div>
     </section>
 
+    <section id="start-here">
+      <h2>Start Here — Top 3 Immediate-ROI Production Workflows (60-Second Quickstart)</h2>
+      <p class="section-sub">
+        Following our <strong>focus-first</strong> rollout principle, all 10 pipelines run autonomously every night at <code>0đ</code> fixed cost—but teams seeing the fastest ROI start with these <strong>3 battle-tested workflows</strong> that require zero historical warm-up.
+      </p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:14px;">
+        <div class="card" style="background:var(--bg-card);border:1px solid var(--border-hi);border-radius:var(--radius);padding:16px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+            <strong style="color:#f8fafc;">#02 Email Auth &amp; SPF 10-Lookup</strong>
+            <span class="pill cyan">Spearhead 1</span>
+          </div>
+          <p style="font-size:0.86rem;color:var(--text-muted);margin:0 0 10px;">
+            Catch broken SPF 10-lookup chains, missing DMARC, MTA-STS &amp; BIMI in 3s. Free single lookup; bulk MSP audits via Pro key or Apify.
+          </p>
+          <pre class="code-body" style="padding:10px;border-radius:8px;font-size:0.75rem;margin:0 0 8px;">curl -sS "https://email-deliverability-dns-mcp.autofactory-radar.workers.dev/v1/audit?domain=cloudflare.com"</pre>
+          <div style="font-size:0.8rem;"><a href="https://email-deliverability-dns-mcp.autofactory-radar.workers.dev/docs" rel="noopener">Open /docs →</a> &nbsp;·&nbsp; <a href="https://apify.com/tnha2902/bulk-email-deliverability-mta-bimi-mcp" rel="noopener">Apify Bulk →</a></div>
+        </div>
+        <div class="card" style="background:var(--bg-card);border:1px solid var(--border-hi);border-radius:var(--radius);padding:16px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+            <strong style="color:#f8fafc;">#08 CISA KEV + EPSS PR Gate</strong>
+            <span class="pill cyan">Spearhead 2</span>
+          </div>
+          <p style="font-size:0.86rem;color:var(--text-muted);margin:0 0 10px;">
+            Prioritize actively exploited CVEs (<code>CISA KEV</code> + <code>FIRST EPSS</code>) over noisy CVSS, plus our 3-line GitHub PR Action.
+          </p>
+          <pre class="code-body" style="padding:10px;border-radius:8px;font-size:0.75rem;margin:0 0 8px;">curl -sS "https://devsecops-kev-osv-mcp.autofactory-radar.workers.dev/v1/cve/CVE-2021-44228"</pre>
+          <div style="font-size:0.8rem;"><a href="https://devsecops-kev-osv-mcp.autofactory-radar.workers.dev/docs" rel="noopener">Open /docs →</a> &nbsp;·&nbsp; <a href="https://apify.com/tnha2902/cisa-kev-epss-osv-risk-mcp" rel="noopener">Apify Bulk →</a></div>
+        </div>
+        <div class="card" style="background:var(--bg-card);border:1px solid var(--border-hi);border-radius:var(--radius);padding:16px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+            <strong style="color:#f8fafc;">#01a/#13 Operating Startup Form D</strong>
+            <span class="pill cyan">Spearhead 3</span>
+          </div>
+          <p style="font-size:0.86rem;color:var(--text-muted);margin:0 0 10px;">
+            Fresh US SEC Form D rounds with <code>exclude_pooled_investment_funds: true</code> by default (~50% hedge/PE/SPV noise removed).
+          </p>
+          <pre class="code-body" style="padding:10px;border-radius:8px;font-size:0.75rem;margin:0 0 8px;">{"days_back":7,"exclude_pooled_investment_funds":true,"max_items":25}</pre>
+          <div style="font-size:0.8rem;"><a href="https://af-b2b-funding-tenders-geo.pages.dev/" rel="noopener">Live Portal →</a> &nbsp;·&nbsp; <a href="https://apify.com/tnha2902/sec-form-d-funding-tracker" rel="noopener">Apify Actor →</a></div>
+        </div>
+      </div>
+    </section>
+
     <section id="mcp-config">
       <h2>Quickstart: <code>mcpServers</code> Configuration</h2>
       <p class="section-sub">
