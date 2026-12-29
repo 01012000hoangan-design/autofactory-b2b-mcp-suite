@@ -29,7 +29,7 @@ Embed live, zero-AI, zero-PII status badges in READMEs, trust pages, wikis, or c
 | `#02` | Email DNS (SPF/DKIM/DMARC) | `.../v1/badge.svg?domain=example.com` | `[![Email DNS Status](https://email-deliverability-dns-mcp.autofactory-radar.workers.dev/v1/badge.svg?domain=example.com)](https://af-email-deliverability.pages.dev/)` |
 | `#06` | Vietnam Equity & Admin 2025 | `.../v1/badge.svg?symbol=FPT` | `[![VN Equity FPT](https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/badge.svg?symbol=FPT)](https://af-vn-english-finance.pages.dev/)` |
 | `#08` | DevSecOps CISA KEV / EPSS / OSV | `.../v1/badge.svg?cve=CVE-2024-3094` | `[![CVE Risk](https://devsecops-kev-osv-mcp.autofactory-radar.workers.dev/v1/badge.svg?cve=CVE-2024-3094)](https://af-devsecops-kev-osv.pages.dev/)` |
-| `#09` | Global Tenders & Recompetes | `.../v1/badge.svg?sector=IT` | `[![Global Tenders IT](https://global-tenders-recompete-mcp.autofactory-radar.workers.dev/v1/badge.svg?sector=IT)](https://af-global-tenders.pages.dev/)` |
+| `#09` | Global Tenders & Recompetes | `.../v1/badge.svg?sector=IT_Software` | `[![Global Tenders IT](https://global-tenders-recompete-mcp.autofactory-radar.workers.dev/v1/badge.svg?sector=IT_Software)](https://af-global-tenders.pages.dev/)` |
 | `#10` | EU GPSR / CPSC / openFDA Recalls | `.../v1/badge.svg?q=charger` | `[![Recall Screen charger](https://global-product-recall-gpsr-mcp.autofactory-radar.workers.dev/v1/badge.svg?q=charger)](https://af-global-recalls-gpsr.pages.dev/)` |
 
 ## Value Stack & Pricing Comparison (`$100M Offers`)
