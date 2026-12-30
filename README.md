@@ -12,9 +12,9 @@ This repository contains **only** the lightweight public MCP bridge (`src/index.
 
 No Apify account, CLI, or coding required — open any portal below to download a **free 5-row Excel-ready `.CSV` sample** (UTF-8 BOM) or filter and export the **full nightly Excel/CSV dataset directly in your browser**.
 
-> **Unlock All 10 Nightly Full Excel/CSV Packs + Bulk API & MCP Limits (`$19/month` via Polar.sh):**  
-> **[Get Instant Pro `X-License-Key` ($19/mo) →](https://buy.polar.sh/polar_cl_nyWuV41GgVujCiKq6FncxJXaJaLvDRM8f29p51y6Lli)**  
-> *(One key unlocks all 10 web CSV workbenches, up to 200-domain MSP bulk DNS scanning on `#02`, and Pro limits across all 5 Edge APIs & MCP servers.)*
+> **Unlock All 10 Nightly Full Excel/CSV Packs + Bulk API & MCP Limits:**  
+> **[⚡ Try $9 One-Time Starter Pass (No Auto-Renew) →](https://buy.polar.sh/polar_cl_rQImyPeaS9CceFjGwR7A2sxceInkj5x5bl31o0mfstM)** · **[💳 Subscribe $19/mo Pro All-Access →](https://buy.polar.sh/polar_cl_nyWuV41GgVujCiKq6FncxJXaJaLvDRM8f29p51y6Lli)** · [Full Pricing Table](./docs/PRICING.md)  
+> *(One `AFPRO-...` key unlocks all 10 web CSV workbenches, up to 200-domain MSP bulk DNS scanning on `#02`, and Pro limits across all 5 Edge APIs & MCP servers.)*
 
 | ID | Dataset / Workbench | Live Web Workbench (Filter & Export) | 1-Click Free 5-Row Excel `.CSV` | 20-Row GitHub Sample |
 | :--- | :--- | :--- | :--- | :--- |
