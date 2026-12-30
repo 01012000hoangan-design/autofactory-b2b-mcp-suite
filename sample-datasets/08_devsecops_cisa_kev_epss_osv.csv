@@ -1,0 +1,21 @@
+cve_id,vendor_project,product,vulnerability_name,date_added,due_date,known_ransomware_use,cwes,epss_score,epss_percentile,score_date
+CVE-2026-139968,Six Apart,Movable Type,Six Apart Movable Type Code Injection Vulnerability,2026-12-28,2026-12-31,Unknown,CWE-94,0.08812,0.95464,2026-12-29
+CVE-2026-152654,SonicWall,SMA1000 Appliances,SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability,2026-12-28,2026-12-31,Unknown,CWE-288,0.02665,0.86638,2026-12-29
+CVE-2026-155261,Rocket Software,Rocket Terminal Emulator,Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability,2026-12-28,2026-12-31,Unknown,"CWE-306,CWE-441",0.01396,0.74061,2026-12-29
+CVE-2026-125615,Six Apart,Movable Type,Six Apart Movable Type OS Command Injection Vulnerability,2026-12-23,2026-12-26,Unknown,CWE-78,0.8246,0.99675,2026-12-29
+CVE-2026-156441,Quantum,CatDV,Quantum CatDV Server Missing Authentication for Critical Function Vulnerability,2026-12-23,2026-12-26,Unknown,CWE-306,0.03033,0.88287,2026-12-29
+CVE-2026-156442,Quantum,CatDV,Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability,2026-12-23,2026-12-26,Unknown,CWE-89,0.02174,0.83412,2026-12-29
+CVE-2026-144980,Six Apart,Movable Type,Six Apart Movable Type Observable Discrepancy Vulnerability,2026-12-23,2026-12-26,Unknown,CWE-203,0.01298,0.72126,2026-12-29
+CVE-2026-138442,ServiceNow,ServiceNow AI Platform,ServiceNow AI Platform Unsafe Reflection Vulnerability,2026-12-22,2026-12-25,Unknown,CWE-470,0.03327,0.89325,2026-12-29
+CVE-2026-145459,Apple,iOS and iPadOS,Apple iOS and iPadOS SQL Injection Vulnerability,2026-12-22,2026-12-25,Unknown,CWE-89,0.01835,0.80235,2026-12-29
+CVE-2026-146859,Mitel,MiCollab,Mitel MiCollab OS Command Injection Vulnerability,2026-12-18,2026-12-21,Unknown,CWE-78,0.0556,0.93289,2026-12-29
+CVE-2026-146888,Mitel,MiCollab,Mitel MiCollab OS Command Injection Vulnerability,2026-12-18,2026-12-21,Unknown,CWE-78,0.03843,0.9074,2026-12-29
+CVE-2026-152079,Acronis,Acronis Backup,Acronis Backup OS Command Injection Vulnerability,2026-12-18,2027-01-01,Unknown,CWE-78,0.03171,0.88791,2026-12-29
+CVE-2026-155112,Mitel,MiCollab,Mitel MiCollab OS Command Injection Vulnerability,2026-12-18,2026-12-21,Unknown,CWE-78,0.03128,0.88632,2026-12-29
+CVE-2026-146868,Mitel,MiCollab and MiVoice,Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability,2026-12-18,2026-12-21,Unknown,CWE-434,0.02451,0.85355,2026-12-29
+CVE-2026-155111,Mitel,MiCollab,Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability,2026-12-18,2026-12-21,Unknown,CWE-1188,0.01739,0.79109,2026-12-29
+CVE-2026-146857,Mitel,MiCollab,Mitel MiCollab SQL Injection Vulnerability,2026-12-18,2026-12-21,Unknown,CWE-89,0.01634,0.77781,2026-12-29
+CVE-2026-146879,Mitel,MiCollab,Mitel MiCollab Use of Hard-coded Credentials Vulnerability,2026-12-18,2026-12-21,Unknown,CWE-798,0.01376,0.73711,2026-12-29
+CVE-2026-152070,Acronis,Acronis Backup,Acronis Backup Improper Authorization Vulnerability,2026-12-18,2027-01-01,Unknown,CWE-863,0.00916,0.62082,2026-12-29
+CVE-2026-155117,Mitel,MiCollab,Mitel MiCollab Untrusted Search Path Vulnerability,2026-12-18,2026-12-21,Unknown,CWE-426,0.0057,0.48439,2026-12-29
+CVE-2026-154269,Drupal,Core,Drupal Core Missing Authorization Vulnerability,2026-12-17,2026-12-20,Unknown,CWE-862,0.23955,0.97956,2026-12-29
