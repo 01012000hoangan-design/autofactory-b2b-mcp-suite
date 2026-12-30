@@ -1,0 +1,115 @@
+{
+  "profile": "tabular-data-package",
+  "name": "03-eu-eaa-wcag22-audits",
+  "title": "AutoFactory EU EAA & WCAG 2.2 DOM Screening Sample (20 Rows)",
+  "description": "Automated DOM accessibility risk screening indicators for 20 European domains under WCAG 2.2 / EN 301 549 / EAA. 0% personal PII; refreshed 2026-12-30.",
+  "homepage": "https://af-eu-eaa-wcag.pages.dev/",
+  "created": "2026-12-30",
+  "keywords": [
+    "accessibility",
+    "wcag",
+    "eu-eaa",
+    "compliance",
+    "dom-audit",
+    "open-data"
+  ],
+  "licenses": [
+    {
+      "name": "other-public-sample",
+      "title": "Free 20-Row Evaluation Sample (Full Nightly Pack via Polar $9/$19)",
+      "path": "https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AutoFactory EU EAA & WCAG 2.2 DOM Screening Sample (20 Rows)",
+      "path": "https://af-eu-eaa-wcag.pages.dev/"
+    },
+    {
+      "title": "GitHub CLI & Action (eu-eaa-wcag-22-compliance-scanner)",
+      "path": "https://github.com/01012000hoangan-design/eu-eaa-wcag-22-compliance-scanner"
+    },
+    {
+      "title": "Free 5-Row Live CSV Endpoint",
+      "path": "https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=03&mode=free"
+    }
+  ],
+  "privacy": {
+    "pii_status": "0% PII",
+    "pii_audit_hits": 0
+  },
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "03_eu_eaa_wcag22_audits_sample_20_rows",
+      "path": "sample_20_rows.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "run_date",
+            "type": "string",
+            "description": "Public non-PII field `run_date` for 03_eu_eaa_wcag22_audits"
+          },
+          {
+            "name": "domain",
+            "type": "string",
+            "description": "Public non-PII field `domain` for 03_eu_eaa_wcag22_audits"
+          },
+          {
+            "name": "organization",
+            "type": "string",
+            "description": "Public non-PII field `organization` for 03_eu_eaa_wcag22_audits"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Public non-PII field `country` for 03_eu_eaa_wcag22_audits"
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "Public non-PII field `sector` for 03_eu_eaa_wcag22_audits"
+          },
+          {
+            "name": "wcag_risk_score",
+            "type": "integer",
+            "description": "Public non-PII field `wcag_risk_score` for 03_eu_eaa_wcag22_audits"
+          },
+          {
+            "name": "eaa_priority_tier",
+            "type": "string",
+            "description": "Public non-PII field `eaa_priority_tier` for 03_eu_eaa_wcag22_audits"
+          },
+          {
+            "name": "violations_count",
+            "type": "integer",
+            "description": "Public non-PII field `violations_count` for 03_eu_eaa_wcag22_audits"
+          },
+          {
+            "name": "images_missing_alt_count",
+            "type": "integer",
+            "description": "Public non-PII field `images_missing_alt_count` for 03_eu_eaa_wcag22_audits"
+          },
+          {
+            "name": "unlabeled_form_controls_count",
+            "type": "integer",
+            "description": "Public non-PII field `unlabeled_form_controls_count` for 03_eu_eaa_wcag22_audits"
+          },
+          {
+            "name": "has_accessibility_statement",
+            "type": "integer",
+            "description": "Public non-PII field `has_accessibility_statement` for 03_eu_eaa_wcag22_audits"
+          },
+          {
+            "name": "overlay_widget_detected",
+            "type": "integer",
+            "description": "Public non-PII field `overlay_widget_detected` for 03_eu_eaa_wcag22_audits"
+          }
+        ]
+      }
+    }
+  ]
+}

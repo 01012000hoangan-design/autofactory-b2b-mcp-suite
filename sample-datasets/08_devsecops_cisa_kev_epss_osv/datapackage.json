@@ -1,0 +1,110 @@
+{
+  "profile": "tabular-data-package",
+  "name": "08-devsecops-cisa-kev-epss-osv",
+  "title": "AutoFactory DevSecOps CISA KEV + EPSS Risk Sample (20 Rows)",
+  "description": "Top 20 CISA Known Exploited Vulnerabilities joined with FIRST.org EPSS exploitation probabilities and due dates. 0% personal PII; refreshed 2026-12-30.",
+  "homepage": "https://af-devsecops-kev-osv.pages.dev/",
+  "created": "2026-12-30",
+  "keywords": [
+    "cybersecurity",
+    "cve",
+    "cisa-kev",
+    "epss",
+    "devsecops",
+    "vulnerability-management"
+  ],
+  "licenses": [
+    {
+      "name": "other-public-sample",
+      "title": "Free 20-Row Evaluation Sample (Full Nightly Pack via Polar $9/$19)",
+      "path": "https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AutoFactory DevSecOps CISA KEV + EPSS Risk Sample (20 Rows)",
+      "path": "https://af-devsecops-kev-osv.pages.dev/"
+    },
+    {
+      "title": "GitHub CLI & Action (cisa-kev-epss-vulnerability-gate)",
+      "path": "https://github.com/01012000hoangan-design/cisa-kev-epss-vulnerability-gate"
+    },
+    {
+      "title": "Free 5-Row Live CSV Endpoint",
+      "path": "https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=08&mode=free"
+    }
+  ],
+  "privacy": {
+    "pii_status": "0% PII",
+    "pii_audit_hits": 0
+  },
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "08_devsecops_cisa_kev_epss_osv_sample_20_rows",
+      "path": "sample_20_rows.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "cve_id",
+            "type": "string",
+            "description": "Public non-PII field `cve_id` for 08_devsecops_cisa_kev_epss_osv"
+          },
+          {
+            "name": "vendor_project",
+            "type": "string",
+            "description": "Public non-PII field `vendor_project` for 08_devsecops_cisa_kev_epss_osv"
+          },
+          {
+            "name": "product",
+            "type": "string",
+            "description": "Public non-PII field `product` for 08_devsecops_cisa_kev_epss_osv"
+          },
+          {
+            "name": "vulnerability_name",
+            "type": "string",
+            "description": "Public non-PII field `vulnerability_name` for 08_devsecops_cisa_kev_epss_osv"
+          },
+          {
+            "name": "date_added",
+            "type": "string",
+            "description": "Public non-PII field `date_added` for 08_devsecops_cisa_kev_epss_osv"
+          },
+          {
+            "name": "due_date",
+            "type": "string",
+            "description": "Public non-PII field `due_date` for 08_devsecops_cisa_kev_epss_osv"
+          },
+          {
+            "name": "known_ransomware_use",
+            "type": "string",
+            "description": "Public non-PII field `known_ransomware_use` for 08_devsecops_cisa_kev_epss_osv"
+          },
+          {
+            "name": "cwes",
+            "type": "string",
+            "description": "Public non-PII field `cwes` for 08_devsecops_cisa_kev_epss_osv"
+          },
+          {
+            "name": "epss_score",
+            "type": "number",
+            "description": "Public non-PII field `epss_score` for 08_devsecops_cisa_kev_epss_osv"
+          },
+          {
+            "name": "epss_percentile",
+            "type": "number",
+            "description": "Public non-PII field `epss_percentile` for 08_devsecops_cisa_kev_epss_osv"
+          },
+          {
+            "name": "score_date",
+            "type": "string",
+            "description": "Public non-PII field `score_date` for 08_devsecops_cisa_kev_epss_osv"
+          }
+        ]
+      }
+    }
+  ]
+}

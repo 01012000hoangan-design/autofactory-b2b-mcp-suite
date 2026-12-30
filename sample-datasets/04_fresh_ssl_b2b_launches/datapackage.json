@@ -1,0 +1,130 @@
+{
+  "profile": "tabular-data-package",
+  "name": "04-fresh-ssl-b2b-launches",
+  "title": "AutoFactory Fresh SSL B2B Tech Launches Sample (20 Rows)",
+  "description": "Newly observed B2B domains from public Certificate Transparency logs with CMS/platform, SSL issuer, intent score, and missing growth signals (zero PII). 0% personal PII; refreshed 2026-12-30.",
+  "homepage": "https://af-b2b-newsite-feed.pages.dev/",
+  "created": "2026-12-30",
+  "keywords": [
+    "b2b",
+    "ssl",
+    "certificate-transparency",
+    "tech-stack",
+    "cms",
+    "open-data"
+  ],
+  "licenses": [
+    {
+      "name": "other-public-sample",
+      "title": "Free 20-Row Evaluation Sample (Full Nightly Pack via Polar $9/$19)",
+      "path": "https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AutoFactory Fresh SSL B2B Tech Launches Sample (20 Rows)",
+      "path": "https://af-b2b-newsite-feed.pages.dev/"
+    },
+    {
+      "title": "GitHub CLI & Action (fresh-ssl-b2b-tech-leads)",
+      "path": "https://github.com/01012000hoangan-design/fresh-ssl-b2b-tech-leads"
+    },
+    {
+      "title": "Free 5-Row Live CSV Endpoint",
+      "path": "https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=04&mode=free"
+    }
+  ],
+  "privacy": {
+    "pii_status": "0% PII",
+    "pii_audit_hits": 0
+  },
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "04_fresh_ssl_b2b_launches_sample_20_rows",
+      "path": "sample_20_rows.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "domain",
+            "type": "string",
+            "description": "Public non-PII field `domain` for 04_fresh_ssl_b2b_launches"
+          },
+          {
+            "name": "cert_not_before_utc",
+            "type": "string",
+            "description": "Public non-PII field `cert_not_before_utc` for 04_fresh_ssl_b2b_launches"
+          },
+          {
+            "name": "niche_bucket",
+            "type": "string",
+            "description": "Public non-PII field `niche_bucket` for 04_fresh_ssl_b2b_launches"
+          },
+          {
+            "name": "sub_industry",
+            "type": "string",
+            "description": "Public non-PII field `sub_industry` for 04_fresh_ssl_b2b_launches"
+          },
+          {
+            "name": "intent_score",
+            "type": "string",
+            "description": "Public non-PII field `intent_score` for 04_fresh_ssl_b2b_launches"
+          },
+          {
+            "name": "cms_or_platform",
+            "type": "string",
+            "description": "Public non-PII field `cms_or_platform` for 04_fresh_ssl_b2b_launches"
+          },
+          {
+            "name": "missing_signals",
+            "type": "string",
+            "description": "Public non-PII field `missing_signals` for 04_fresh_ssl_b2b_launches"
+          },
+          {
+            "name": "tech_stack",
+            "type": "string",
+            "description": "Public non-PII field `tech_stack` for 04_fresh_ssl_b2b_launches"
+          },
+          {
+            "name": "country_hint",
+            "type": "string",
+            "description": "Public non-PII field `country_hint` for 04_fresh_ssl_b2b_launches"
+          },
+          {
+            "name": "currency_hint",
+            "type": "string",
+            "description": "Public non-PII field `currency_hint` for 04_fresh_ssl_b2b_launches"
+          },
+          {
+            "name": "ssl_issuer",
+            "type": "string",
+            "description": "Public non-PII field `ssl_issuer` for 04_fresh_ssl_b2b_launches"
+          },
+          {
+            "name": "ttfb_ms",
+            "type": "string",
+            "description": "Public non-PII field `ttfb_ms` for 04_fresh_ssl_b2b_launches"
+          },
+          {
+            "name": "has_meta_description",
+            "type": "string",
+            "description": "Public non-PII field `has_meta_description` for 04_fresh_ssl_b2b_launches"
+          },
+          {
+            "name": "has_h1",
+            "type": "string",
+            "description": "Public non-PII field `has_h1` for 04_fresh_ssl_b2b_launches"
+          },
+          {
+            "name": "has_json_ld",
+            "type": "string",
+            "description": "Public non-PII field `has_json_ld` for 04_fresh_ssl_b2b_launches"
+          }
+        ]
+      }
+    }
+  ]
+}

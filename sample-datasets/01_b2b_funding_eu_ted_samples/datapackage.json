@@ -1,0 +1,100 @@
+{
+  "profile": "tabular-data-package",
+  "name": "01-b2b-funding-eu-ted-samples",
+  "title": "AutoFactory B2B SEC Form D & EU TED Tenders Sample (20 Rows)",
+  "description": "Non-PII corporate SEC EDGAR Form D funding filings and EU TED public procurement tender notices (20-row sample). 0% personal PII; refreshed 2026-12-30.",
+  "homepage": "https://af-b2b-funding-tenders-geo.pages.dev/",
+  "created": "2026-12-30",
+  "keywords": [
+    "b2b",
+    "sec-form-d",
+    "eu-ted",
+    "procurement",
+    "funding",
+    "open-data"
+  ],
+  "licenses": [
+    {
+      "name": "other-public-sample",
+      "title": "Free 20-Row Evaluation Sample (Full Nightly Pack via Polar $9/$19)",
+      "path": "https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AutoFactory B2B SEC Form D & EU TED Tenders Sample (20 Rows)",
+      "path": "https://af-b2b-funding-tenders-geo.pages.dev/"
+    },
+    {
+      "title": "GitHub CLI & Action (sec-form-d-startup-leads-feed)",
+      "path": "https://github.com/01012000hoangan-design/sec-form-d-startup-leads-feed"
+    },
+    {
+      "title": "Free 5-Row Live CSV Endpoint",
+      "path": "https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=01&mode=free"
+    }
+  ],
+  "privacy": {
+    "pii_status": "0% PII",
+    "pii_audit_hits": 0
+  },
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "01_b2b_funding_eu_ted_samples_sample_20_rows",
+      "path": "sample_20_rows.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "record_type",
+            "type": "string",
+            "description": "Public non-PII field `record_type` for 01_b2b_funding_eu_ted_samples"
+          },
+          {
+            "name": "record_id",
+            "type": "string",
+            "description": "Public non-PII field `record_id` for 01_b2b_funding_eu_ted_samples"
+          },
+          {
+            "name": "published_date",
+            "type": "string",
+            "description": "Public non-PII field `published_date` for 01_b2b_funding_eu_ted_samples"
+          },
+          {
+            "name": "entity_or_buyer",
+            "type": "string",
+            "description": "Public non-PII field `entity_or_buyer` for 01_b2b_funding_eu_ted_samples"
+          },
+          {
+            "name": "region_or_state",
+            "type": "string",
+            "description": "Public non-PII field `region_or_state` for 01_b2b_funding_eu_ted_samples"
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "Public non-PII field `sector` for 01_b2b_funding_eu_ted_samples"
+          },
+          {
+            "name": "amount_usd_or_deadline",
+            "type": "string",
+            "description": "Public non-PII field `amount_usd_or_deadline` for 01_b2b_funding_eu_ted_samples"
+          },
+          {
+            "name": "score_or_tier",
+            "type": "string",
+            "description": "Public non-PII field `score_or_tier` for 01_b2b_funding_eu_ted_samples"
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "Public non-PII field `source_url` for 01_b2b_funding_eu_ted_samples"
+          }
+        ]
+      }
+    }
+  ]
+}

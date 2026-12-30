@@ -1,0 +1,105 @@
+{
+  "profile": "tabular-data-package",
+  "name": "10-global-product-recalls-gpsr",
+  "title": "AutoFactory Global Product Recalls (CPSC / FDA / EU GPSR) Sample (20 Rows)",
+  "description": "Normalized Critical/High product recall records across US CPSC, EU Safety Gate (GPSR), and openFDA (20-row sample). 0% personal PII; refreshed 2026-12-30.",
+  "homepage": "https://af-global-recalls-gpsr.pages.dev/",
+  "created": "2026-12-30",
+  "keywords": [
+    "product-safety",
+    "recalls",
+    "gpsr",
+    "cpsc",
+    "openfda",
+    "ecommerce-compliance"
+  ],
+  "licenses": [
+    {
+      "name": "other-public-sample",
+      "title": "Free 20-Row Evaluation Sample (Full Nightly Pack via Polar $9/$19)",
+      "path": "https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AutoFactory Global Product Recalls (CPSC / FDA / EU GPSR) Sample (20 Rows)",
+      "path": "https://af-global-recalls-gpsr.pages.dev/"
+    },
+    {
+      "title": "GitHub CLI & Action (global-product-recalls-gpsr-feed)",
+      "path": "https://github.com/01012000hoangan-design/global-product-recalls-gpsr-feed"
+    },
+    {
+      "title": "Free 5-Row Live CSV Endpoint",
+      "path": "https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=10&mode=free"
+    }
+  ],
+  "privacy": {
+    "pii_status": "0% PII",
+    "pii_audit_hits": 0
+  },
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "10_global_product_recalls_gpsr_sample_20_rows",
+      "path": "sample_20_rows.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "recall_id",
+            "type": "string",
+            "description": "Public non-PII field `recall_id` for 10_global_product_recalls_gpsr"
+          },
+          {
+            "name": "jurisdiction",
+            "type": "string",
+            "description": "Public non-PII field `jurisdiction` for 10_global_product_recalls_gpsr"
+          },
+          {
+            "name": "recall_date",
+            "type": "string",
+            "description": "Public non-PII field `recall_date` for 10_global_product_recalls_gpsr"
+          },
+          {
+            "name": "severity",
+            "type": "string",
+            "description": "Public non-PII field `severity` for 10_global_product_recalls_gpsr"
+          },
+          {
+            "name": "product_name",
+            "type": "string",
+            "description": "Public non-PII field `product_name` for 10_global_product_recalls_gpsr"
+          },
+          {
+            "name": "brand_or_firm",
+            "type": "string",
+            "description": "Public non-PII field `brand_or_firm` for 10_global_product_recalls_gpsr"
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Public non-PII field `category` for 10_global_product_recalls_gpsr"
+          },
+          {
+            "name": "origin_country",
+            "type": "string",
+            "description": "Public non-PII field `origin_country` for 10_global_product_recalls_gpsr"
+          },
+          {
+            "name": "hazard_summary",
+            "type": "string",
+            "description": "Public non-PII field `hazard_summary` for 10_global_product_recalls_gpsr"
+          },
+          {
+            "name": "official_url",
+            "type": "string",
+            "description": "Public non-PII field `official_url` for 10_global_product_recalls_gpsr"
+          }
+        ]
+      }
+    }
+  ]
+}

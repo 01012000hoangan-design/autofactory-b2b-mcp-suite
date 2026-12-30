@@ -1,0 +1,111 @@
+{
+  "profile": "tabular-data-package",
+  "name": "02-email-deliverability-dns-auth",
+  "title": "AutoFactory Email Deliverability & DNS Auth Audit Sample (20 Rows)",
+  "description": "Public DNS authentication posture snapshots (SPF lookups, DMARC policy, MTA-STS mode, BIMI, bulk-sender status) across 20 corporate domains. 0% personal PII; refreshed 2026-12-30.",
+  "homepage": "https://af-email-deliverability.pages.dev/",
+  "created": "2026-12-30",
+  "keywords": [
+    "email-deliverability",
+    "dns",
+    "dmarc",
+    "spf",
+    "mta-sts",
+    "bimi",
+    "cybersecurity"
+  ],
+  "licenses": [
+    {
+      "name": "other-public-sample",
+      "title": "Free 20-Row Evaluation Sample (Full Nightly Pack via Polar $9/$19)",
+      "path": "https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AutoFactory Email Deliverability & DNS Auth Audit Sample (20 Rows)",
+      "path": "https://af-email-deliverability.pages.dev/"
+    },
+    {
+      "title": "GitHub CLI & Action (spf-dmarc-bimi-bulk-auditor)",
+      "path": "https://github.com/01012000hoangan-design/spf-dmarc-bimi-bulk-auditor"
+    },
+    {
+      "title": "Free 5-Row Live CSV Endpoint",
+      "path": "https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=02&mode=free"
+    }
+  ],
+  "privacy": {
+    "pii_status": "0% PII",
+    "pii_audit_hits": 0
+  },
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "02_email_deliverability_dns_auth_sample_20_rows",
+      "path": "sample_20_rows.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "domain",
+            "type": "string",
+            "description": "Public non-PII field `domain` for 02_email_deliverability_dns_auth"
+          },
+          {
+            "name": "run_date",
+            "type": "string",
+            "description": "Public non-PII field `run_date` for 02_email_deliverability_dns_auth"
+          },
+          {
+            "name": "deliverability_score",
+            "type": "integer",
+            "description": "Public non-PII field `deliverability_score` for 02_email_deliverability_dns_auth"
+          },
+          {
+            "name": "grade",
+            "type": "string",
+            "description": "Public non-PII field `grade` for 02_email_deliverability_dns_auth"
+          },
+          {
+            "name": "bulk_sender_2025_status",
+            "type": "string",
+            "description": "Public non-PII field `bulk_sender_2025_status` for 02_email_deliverability_dns_auth"
+          },
+          {
+            "name": "spf_lookups",
+            "type": "integer",
+            "description": "Public non-PII field `spf_lookups` for 02_email_deliverability_dns_auth"
+          },
+          {
+            "name": "spf_all_policy",
+            "type": "string",
+            "description": "Public non-PII field `spf_all_policy` for 02_email_deliverability_dns_auth"
+          },
+          {
+            "name": "dmarc_policy",
+            "type": "string",
+            "description": "Public non-PII field `dmarc_policy` for 02_email_deliverability_dns_auth"
+          },
+          {
+            "name": "mta_sts_mode",
+            "type": "string",
+            "description": "Public non-PII field `mta_sts_mode` for 02_email_deliverability_dns_auth"
+          },
+          {
+            "name": "bimi_present",
+            "type": "integer",
+            "description": "Public non-PII field `bimi_present` for 02_email_deliverability_dns_auth"
+          },
+          {
+            "name": "tls_days_until_expiry",
+            "type": "integer",
+            "description": "Public non-PII field `tls_days_until_expiry` for 02_email_deliverability_dns_auth"
+          }
+        ]
+      }
+    }
+  ]
+}

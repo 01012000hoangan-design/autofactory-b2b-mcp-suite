@@ -17,18 +17,20 @@ task_categories:
 
 # AutoFactory Email Deliverability & DNS Auth Audit Sample (20 Rows)
 
-> **Snapshot date:** `2026-12-29` | **Sample size:** `20 rows` (`.csv` & `.jsonl`) | **Runtime:** `0% AI` deterministic public registry aggregation
+> **Snapshot date:** `2026-12-30` | **Sample size:** `20 rows` (`.csv` & `.jsonl`) | **Runtime:** `0% AI` deterministic public registry aggregation | **Privacy:** `0% PII` (public corporate/registry records only)
 
 ## Summary
 
 Public DNS authentication posture snapshots (SPF lookups, DMARC policy, MTA-STS mode, BIMI, bulk-sender status) across 20 corporate domains.
 
-This mirror contains a strictly **PII-scrubbed 20-row public sample** suitable for schema evaluation, data-pipeline testing, and AI agent integration demos.
+This mirror contains a strictly **PII-scrubbed 20-row public sample** suitable for schema evaluation, data-pipeline testing, and AI agent integration demos. Zero personal emails, phone numbers, or individual social profile links are included.
 
 ## Files
 
 - `sample_20_rows.csv` — UTF-8 CSV (header + 20 rows)
 - `sample_20_rows.jsonl` — UTF-8 JSON Lines (20 objects)
+- `DATASET_CARD.md` — Hugging Face / Kaggle compatible dataset card
+- `datapackage.json` — Frictionless Data Tabular Data Package descriptor
 - `dataset-metadata.json` — Ready-to-upload Kaggle dataset metadata template
 
 ## Schema Columns (11)
@@ -45,10 +47,14 @@ This mirror contains a strictly **PII-scrubbed 20-row public sample** suitable f
 - `bimi_present`
 - `tls_days_until_expiry`
 
-## Full Dataset, Live API & Automation
+## Full Dataset, Live API & Pricing
 
 - **Live Portal & Change Feed:** https://af-email-deliverability.pages.dev/ ([/changes](https://af-email-deliverability.pages.dev/changes))
-- **Pro API & Full Dataset Pricing:** https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing
+- **Free 5-Row Live Sample CSV:** https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=02&mode=free
+- **$9 7-Day Starter Pass (50 uses, no auto-renew, all 10 packs):** https://buy.polar.sh/polar_cl_rQImyPeaS9CceFjGwR7A2sxceInkj5x5bl31o0mfstM
+- **$19/mo Unlimited Pro (live Excel/Sheets sync, all 10 packs):** https://buy.polar.sh/polar_cl_nyWuV41GgVujCiKq6FncxJXaJaLvDRM8f29p51y6Lli
+- **Pro API & Pricing Overview:** https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing
+- **Dedicated Niche GitHub Repo & CLI:** https://github.com/01012000hoangan-design/spf-dmarc-bimi-bulk-auditor
 - **Apify Actor / Live Endpoint:** https://apify.com/tnha2902/bulk-email-deliverability-mta-bimi-mcp
 - **Apify Storefront:** https://apify.com/tnha2902
 - **Documentation & Quickstarts:** https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/

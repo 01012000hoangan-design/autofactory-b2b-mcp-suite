@@ -1,0 +1,140 @@
+{
+  "profile": "tabular-data-package",
+  "name": "06-vietnam-english-macro-equities",
+  "title": "AutoFactory Vietnam English Equities & Province Merger Sample (20 Rows)",
+  "description": "English-standardized Vietnam equity snapshots (price USD/VND, market cap, valuation, foreign ownership room) and post-merger context (20-row sample). 0% personal PII; refreshed 2026-12-30.",
+  "homepage": "https://af-vn-english-finance.pages.dev/",
+  "created": "2026-12-30",
+  "keywords": [
+    "vietnam",
+    "finance",
+    "equities",
+    "macroeconomics",
+    "administrative-divisions",
+    "open-data"
+  ],
+  "licenses": [
+    {
+      "name": "other-public-sample",
+      "title": "Free 20-Row Evaluation Sample (Full Nightly Pack via Polar $9/$19)",
+      "path": "https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AutoFactory Vietnam English Equities & Province Merger Sample (20 Rows)",
+      "path": "https://af-vn-english-finance.pages.dev/"
+    },
+    {
+      "title": "GitHub CLI & Action (vietnam-stock-english-api-mcp)",
+      "path": "https://github.com/01012000hoangan-design/vietnam-stock-english-api-mcp"
+    },
+    {
+      "title": "Free 5-Row Live CSV Endpoint",
+      "path": "https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=06&mode=free"
+    }
+  ],
+  "privacy": {
+    "pii_status": "0% PII",
+    "pii_audit_hits": 0
+  },
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "06_vietnam_english_macro_equities_sample_20_rows",
+      "path": "sample_20_rows.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "symbol",
+            "type": "string",
+            "description": "Public non-PII field `symbol` for 06_vietnam_english_macro_equities"
+          },
+          {
+            "name": "exchange",
+            "type": "string",
+            "description": "Public non-PII field `exchange` for 06_vietnam_english_macro_equities"
+          },
+          {
+            "name": "isin",
+            "type": "string",
+            "description": "Public non-PII field `isin` for 06_vietnam_english_macro_equities"
+          },
+          {
+            "name": "company_name_en",
+            "type": "string",
+            "description": "Public non-PII field `company_name_en` for 06_vietnam_english_macro_equities"
+          },
+          {
+            "name": "icb_sector_en",
+            "type": "string",
+            "description": "Public non-PII field `icb_sector_en` for 06_vietnam_english_macro_equities"
+          },
+          {
+            "name": "is_vn100",
+            "type": "integer",
+            "description": "Public non-PII field `is_vn100` for 06_vietnam_english_macro_equities"
+          },
+          {
+            "name": "trading_date",
+            "type": "string",
+            "description": "Public non-PII field `trading_date` for 06_vietnam_english_macro_equities"
+          },
+          {
+            "name": "close_vnd",
+            "type": "number",
+            "description": "Public non-PII field `close_vnd` for 06_vietnam_english_macro_equities"
+          },
+          {
+            "name": "close_usd",
+            "type": "number",
+            "description": "Public non-PII field `close_usd` for 06_vietnam_english_macro_equities"
+          },
+          {
+            "name": "change_pct",
+            "type": "number",
+            "description": "Public non-PII field `change_pct` for 06_vietnam_english_macro_equities"
+          },
+          {
+            "name": "market_cap_usd",
+            "type": "string",
+            "description": "Public non-PII field `market_cap_usd` for 06_vietnam_english_macro_equities"
+          },
+          {
+            "name": "pe_ttm",
+            "type": "string",
+            "description": "Public non-PII field `pe_ttm` for 06_vietnam_english_macro_equities"
+          },
+          {
+            "name": "pb_current",
+            "type": "string",
+            "description": "Public non-PII field `pb_current` for 06_vietnam_english_macro_equities"
+          },
+          {
+            "name": "roe_pct",
+            "type": "number",
+            "description": "Public non-PII field `roe_pct` for 06_vietnam_english_macro_equities"
+          },
+          {
+            "name": "dividend_yield_pct",
+            "type": "string",
+            "description": "Public non-PII field `dividend_yield_pct` for 06_vietnam_english_macro_equities"
+          },
+          {
+            "name": "foreign_ownership_pct",
+            "type": "number",
+            "description": "Public non-PII field `foreign_ownership_pct` for 06_vietnam_english_macro_equities"
+          },
+          {
+            "name": "foreign_limit_pct",
+            "type": "number",
+            "description": "Public non-PII field `foreign_limit_pct` for 06_vietnam_english_macro_equities"
+          }
+        ]
+      }
+    }
+  ]
+}

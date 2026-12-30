@@ -1,0 +1,114 @@
+{
+  "profile": "tabular-data-package",
+  "name": "07-saas-pricing-diff-tracker",
+  "title": "AutoFactory B2B SaaS Pricing & Diff Monitor Sample (20 Rows)",
+  "description": "Deterministic SHA-256 SaaS pricing page snapshots and billing structure flags (free tier, enterprise custom, AI gating) across 20 vendors. 0% personal PII; refreshed 2026-12-30.",
+  "homepage": "https://af-saas-pricing-diff.pages.dev/",
+  "created": "2026-12-30",
+  "keywords": [
+    "saas",
+    "pricing",
+    "competitive-intelligence",
+    "packaging",
+    "open-data"
+  ],
+  "licenses": [
+    {
+      "name": "other-public-sample",
+      "title": "Free 20-Row Evaluation Sample (Full Nightly Pack via Polar $9/$19)",
+      "path": "https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AutoFactory B2B SaaS Pricing & Diff Monitor Sample (20 Rows)",
+      "path": "https://af-saas-pricing-diff.pages.dev/"
+    },
+    {
+      "title": "GitHub CLI & Action (b2b-saas-pricing-page-tracker)",
+      "path": "https://github.com/01012000hoangan-design/b2b-saas-pricing-page-tracker"
+    },
+    {
+      "title": "Free 5-Row Live CSV Endpoint",
+      "path": "https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=07&mode=free"
+    }
+  ],
+  "privacy": {
+    "pii_status": "0% PII",
+    "pii_audit_hits": 0
+  },
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "07_saas_pricing_diff_tracker_sample_20_rows",
+      "path": "sample_20_rows.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "record_type",
+            "type": "string",
+            "description": "Public non-PII field `record_type` for 07_saas_pricing_diff_tracker"
+          },
+          {
+            "name": "run_date",
+            "type": "string",
+            "description": "Public non-PII field `run_date` for 07_saas_pricing_diff_tracker"
+          },
+          {
+            "name": "vendor",
+            "type": "string",
+            "description": "Public non-PII field `vendor` for 07_saas_pricing_diff_tracker"
+          },
+          {
+            "name": "domain",
+            "type": "string",
+            "description": "Public non-PII field `domain` for 07_saas_pricing_diff_tracker"
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Public non-PII field `category` for 07_saas_pricing_diff_tracker"
+          },
+          {
+            "name": "price_count",
+            "type": "integer",
+            "description": "Public non-PII field `price_count` for 07_saas_pricing_diff_tracker"
+          },
+          {
+            "name": "free_tier",
+            "type": "boolean",
+            "description": "Public non-PII field `free_tier` for 07_saas_pricing_diff_tracker"
+          },
+          {
+            "name": "enterprise_custom",
+            "type": "boolean",
+            "description": "Public non-PII field `enterprise_custom` for 07_saas_pricing_diff_tracker"
+          },
+          {
+            "name": "ai_gated",
+            "type": "boolean",
+            "description": "Public non-PII field `ai_gated` for 07_saas_pricing_diff_tracker"
+          },
+          {
+            "name": "severity_or_status",
+            "type": "string",
+            "description": "Public non-PII field `severity_or_status` for 07_saas_pricing_diff_tracker"
+          },
+          {
+            "name": "summary",
+            "type": "string",
+            "description": "Public non-PII field `summary` for 07_saas_pricing_diff_tracker"
+          },
+          {
+            "name": "pricing_url",
+            "type": "string",
+            "description": "Public non-PII field `pricing_url` for 07_saas_pricing_diff_tracker"
+          }
+        ]
+      }
+    }
+  ]
+}

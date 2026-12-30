@@ -1,0 +1,105 @@
+{
+  "profile": "tabular-data-package",
+  "name": "09-global-tenders-us-recompetes",
+  "title": "AutoFactory Global Tenders & US Federal Recompetes Sample (20 Rows)",
+  "description": "Combined 20-row sample of expiring USASpending federal contract recompetes and World Bank public procurement notices. 0% personal PII; refreshed 2026-12-30.",
+  "homepage": "https://af-global-tenders.pages.dev/",
+  "created": "2026-12-30",
+  "keywords": [
+    "procurement",
+    "tenders",
+    "world-bank",
+    "usaspending",
+    "government-contracts",
+    "open-data"
+  ],
+  "licenses": [
+    {
+      "name": "other-public-sample",
+      "title": "Free 20-Row Evaluation Sample (Full Nightly Pack via Polar $9/$19)",
+      "path": "https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AutoFactory Global Tenders & US Federal Recompetes Sample (20 Rows)",
+      "path": "https://af-global-tenders.pages.dev/"
+    },
+    {
+      "title": "GitHub CLI & Action (us-federal-contract-recompetes-feed)",
+      "path": "https://github.com/01012000hoangan-design/us-federal-contract-recompetes-feed"
+    },
+    {
+      "title": "Free 5-Row Live CSV Endpoint",
+      "path": "https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=09&mode=free"
+    }
+  ],
+  "privacy": {
+    "pii_status": "0% PII",
+    "pii_audit_hits": 0
+  },
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "09_global_tenders_us_recompetes_sample_20_rows",
+      "path": "sample_20_rows.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "source",
+            "type": "string",
+            "description": "Public non-PII field `source` for 09_global_tenders_us_recompetes"
+          },
+          {
+            "name": "record_id",
+            "type": "string",
+            "description": "Public non-PII field `record_id` for 09_global_tenders_us_recompetes"
+          },
+          {
+            "name": "date",
+            "type": "string",
+            "description": "Public non-PII field `date` for 09_global_tenders_us_recompetes"
+          },
+          {
+            "name": "deadline_or_end",
+            "type": "string",
+            "description": "Public non-PII field `deadline_or_end` for 09_global_tenders_us_recompetes"
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "Public non-PII field `sector` for 09_global_tenders_us_recompetes"
+          },
+          {
+            "name": "agency_or_country",
+            "type": "string",
+            "description": "Public non-PII field `agency_or_country` for 09_global_tenders_us_recompetes"
+          },
+          {
+            "name": "entity_or_type",
+            "type": "string",
+            "description": "Public non-PII field `entity_or_type` for 09_global_tenders_us_recompetes"
+          },
+          {
+            "name": "amount_usd",
+            "type": "number",
+            "description": "Public non-PII field `amount_usd` for 09_global_tenders_us_recompetes"
+          },
+          {
+            "name": "title_or_desc",
+            "type": "string",
+            "description": "Public non-PII field `title_or_desc` for 09_global_tenders_us_recompetes"
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "description": "Public non-PII field `url` for 09_global_tenders_us_recompetes"
+          }
+        ]
+      }
+    }
+  ]
+}

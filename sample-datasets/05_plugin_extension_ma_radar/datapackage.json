@@ -1,0 +1,125 @@
+{
+  "profile": "tabular-data-package",
+  "name": "05-plugin-extension-ma-radar",
+  "title": "AutoFactory Plugin & Extension M&A Velocity Radar Sample (20 Rows)",
+  "description": "Public marketplace telemetry for 20 high-install WordPress, VS Code, and Open VSX plugins/extensions flagged by staleness and M&A score. 0% personal PII; refreshed 2026-12-30.",
+  "homepage": "https://af-plugin-ma-radar.pages.dev/",
+  "created": "2026-12-30",
+  "keywords": [
+    "wordpress",
+    "vscode",
+    "openvsx",
+    "micro-saas",
+    "plugins",
+    "telemetry"
+  ],
+  "licenses": [
+    {
+      "name": "other-public-sample",
+      "title": "Free 20-Row Evaluation Sample (Full Nightly Pack via Polar $9/$19)",
+      "path": "https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AutoFactory Plugin & Extension M&A Velocity Radar Sample (20 Rows)",
+      "path": "https://af-plugin-ma-radar.pages.dev/"
+    },
+    {
+      "title": "GitHub CLI & Action (abandoned-plugin-ma-radar)",
+      "path": "https://github.com/01012000hoangan-design/abandoned-plugin-ma-radar"
+    },
+    {
+      "title": "Free 5-Row Live CSV Endpoint",
+      "path": "https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=05&mode=free"
+    }
+  ],
+  "privacy": {
+    "pii_status": "0% PII",
+    "pii_audit_hits": 0
+  },
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "05_plugin_extension_ma_radar_sample_20_rows",
+      "path": "sample_20_rows.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ecosystem",
+            "type": "string",
+            "description": "Public non-PII field `ecosystem` for 05_plugin_extension_ma_radar"
+          },
+          {
+            "name": "slug",
+            "type": "string",
+            "description": "Public non-PII field `slug` for 05_plugin_extension_ma_radar"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Public non-PII field `name` for 05_plugin_extension_ma_radar"
+          },
+          {
+            "name": "publisher_org",
+            "type": "string",
+            "description": "Public non-PII field `publisher_org` for 05_plugin_extension_ma_radar"
+          },
+          {
+            "name": "version",
+            "type": "string",
+            "description": "Public non-PII field `version` for 05_plugin_extension_ma_radar"
+          },
+          {
+            "name": "active_installs",
+            "type": "integer",
+            "description": "Public non-PII field `active_installs` for 05_plugin_extension_ma_radar"
+          },
+          {
+            "name": "rating_5",
+            "type": "number",
+            "description": "Public non-PII field `rating_5` for 05_plugin_extension_ma_radar"
+          },
+          {
+            "name": "rating_count",
+            "type": "integer",
+            "description": "Public non-PII field `rating_count` for 05_plugin_extension_ma_radar"
+          },
+          {
+            "name": "last_updated",
+            "type": "string",
+            "description": "Public non-PII field `last_updated` for 05_plugin_extension_ma_radar"
+          },
+          {
+            "name": "days_since_update",
+            "type": "integer",
+            "description": "Public non-PII field `days_since_update` for 05_plugin_extension_ma_radar"
+          },
+          {
+            "name": "ma_acquisition_score",
+            "type": "number",
+            "description": "Public non-PII field `ma_acquisition_score` for 05_plugin_extension_ma_radar"
+          },
+          {
+            "name": "ma_tier",
+            "type": "string",
+            "description": "Public non-PII field `ma_tier` for 05_plugin_extension_ma_radar"
+          },
+          {
+            "name": "last_snapshot_date",
+            "type": "string",
+            "description": "Public non-PII field `last_snapshot_date` for 05_plugin_extension_ma_radar"
+          },
+          {
+            "name": "marketplace_url",
+            "type": "string",
+            "description": "Public non-PII field `marketplace_url` for 05_plugin_extension_ma_radar"
+          }
+        ]
+      }
+    }
+  ]
+}
