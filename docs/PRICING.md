@@ -9,8 +9,8 @@
 | Plan | Price | Billing | Best For | Instant Checkout |
 | :--- | :---: | :--- | :--- | :--- |
 | **Free Instant Preview** | **`$0`** | No signup / no card | Testing data quality, 3s scorecards, 5-row Excel `.CSV` samples, 3-domain DNS batch checks, MCP discovery | Open any portal below |
-| **Starter Pass (One-Time)** | **`$9`** | **One-time charge (no auto-renew)** | First-time buyers who want all 10 full Excel/CSV packs & a working `AFPRO-...` key with zero recurring billing risk | **[Buy $9 One-Time Pass →](https://buy.polar.sh/polar_cl_rQImyPeaS9CceFjGwR7A2sxceInkj5x5bl31o0mfstM)** |
-| **Pro All-Access** | **`$19/month`** | Monthly subscription (cancel anytime) | Agencies, SDR teams, IT MSPs & automation builders needing nightly-refreshed full CSV packs + bulk API/MCP limits | **[Subscribe $19/mo Pro →](https://buy.polar.sh/polar_cl_nyWuV41GgVujCiKq6FncxJXaJaLvDRM8f29p51y6Lli)** |
+| **Starter Pass (7-Day, 50 Uses)** | **`$9`** | **One-time charge (expires after 7 days or 50 Pro uses; no auto-renew)** | First-time buyers testing all 10 full Excel/CSV packs with zero recurring billing risk (`AF7D-...`) | **[Buy $9 7-Day Pass →](https://buy.polar.sh/polar_cl_rQImyPeaS9CceFjGwR7A2sxceInkj5x5bl31o0mfstM)** |
+| **Pro All-Access** | **`$19/month`** | Monthly subscription (cancel anytime) | Agencies, SDR teams, IT MSPs & automation builders needing unlimited nightly-refreshed full CSV packs + bulk API/MCP (`AFPRO-...`) | **[Subscribe $19/mo Pro →](https://buy.polar.sh/polar_cl_nyWuV41GgVujCiKq6FncxJXaJaLvDRM8f29p51y6Lli)** |
 
 *Prefer usage-based scraping inside Apify? All 15 Actors are also available on [Apify Store (`tnha2902`)](https://apify.com/tnha2902).*
 
