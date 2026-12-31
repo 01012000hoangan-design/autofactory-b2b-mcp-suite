@@ -7,7 +7,7 @@ import urllib.parse
 import urllib.request
 from typing import Any, Dict, List, Optional
 
-__version__ = "1.1.0"
+__version__ = "1.2.1"
 
 ENDPOINTS: Dict[str, str] = {
     "email_dns": "https://email-deliverability-dns-mcp.autofactory-radar.workers.dev",

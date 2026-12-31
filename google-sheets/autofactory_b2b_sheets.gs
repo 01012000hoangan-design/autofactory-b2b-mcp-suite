@@ -16,6 +16,7 @@ const AF_URLS = {
   recallScreen: 'https://global-product-recall-gpsr-mcp.autofactory-radar.workers.dev/v1/recalls/screen',
   cveCheck: 'https://devsecops-kev-osv-mcp.autofactory-radar.workers.dev/v1/cve/',
   vnProvince: 'https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/public/demo',
+  exportsCsv: 'https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv',
   apifyBase: 'https://api.apify.com/v2/acts/tnha2902~'
 };
 
@@ -310,5 +311,83 @@ function AUTOFACTORY_APIFY_BATCH(actorSlug, inputJson, apifyToken) {
     return 'OK (' + items.length + ' items) | #1: ' + previewKeys;
   } catch (_) {
     return 'ERROR: Could not parse Apify JSON dataset output';
+  }
+}
+
+/**
+ * Fetch a full nightly Pro Excel/CSV dataset pack directly into Google Sheets cells.
+ * Reads license key from cell arg OR Script Properties ("AUTOFACTORY_LICENSE_KEY" / "AF_LICENSE_KEY").
+ * IMPORTANT: Paid responses are never cached in ScriptCache, and license keys are never echoed in errors.
+ *
+ * @param {string} siteKey Pack key from "01" to "10" (also accepts "#01".."#10").
+ * @param {string=} licenseKey Optional Polar license key (AF7D-... or AFPRO-...). Prefer Script Properties.
+ * @return {Array<Array<string>>} 2D table ready to spill into Google Sheets rows and columns.
+ * @customfunction
+ */
+function AUTOFACTORY_PRO_CSV(siteKey, licenseKey) {
+  var digits = String(siteKey || '').replace(/[^0-9]/g, '');
+  if (digits.length === 1) digits = '0' + digits;
+  var num = Number(digits);
+  if (!digits || digits.length !== 2 || num < 1 || num > 10) {
+    return [['ERROR: siteKey must be 01..10 (e.g., "01", "02", ..., "10")']];
+  }
+
+  var key = String(licenseKey || '').trim();
+  if (!key) {
+    try {
+      var props = PropertiesService.getScriptProperties();
+      key = String(props.getProperty('AUTOFACTORY_LICENSE_KEY') || props.getProperty('AF_LICENSE_KEY') || '').trim();
+    } catch (_) {
+      key = '';
+    }
+  }
+  if (!key) {
+    return [['ERROR: Missing license key. Pass arg or set Script Property AUTOFACTORY_LICENSE_KEY ($9 AF7D / $19/mo AFPRO at buy.polar.sh).']];
+  }
+
+  var url = AF_URLS.exportsCsv +
+    '?site=' + encodeURIComponent(digits) +
+    '&mode=pro&license_key=' + encodeURIComponent(key);
+
+  var resp;
+  try {
+    resp = UrlFetchApp.fetch(url, {
+      method: 'get',
+      muteHttpExceptions: true,
+      followRedirects: true,
+      headers: {
+        Accept: 'text/csv',
+        'User-Agent': 'AutoFactory-GoogleSheets/1.2'
+      }
+    });
+  } catch (_) {
+    // Never include exception message in case URL contains license_key
+    return [['ERROR: Pro CSV request failed (network/timeout).']];
+  }
+
+  var status = resp.getResponseCode();
+  if (status === 401 || status === 402) {
+    return [['ERROR: HTTP ' + status + ' — License key invalid, expired, or quota exhausted. Get $9 7-Day Pass (AF7D) or $19/mo Pro (AFPRO).']];
+  }
+  if (status === 429) {
+    return [['ERROR: HTTP 429 — Daily anti-sharing limit reached for this license key.']];
+  }
+  if (status < 200 || status >= 300) {
+    return [['ERROR: Pro CSV HTTP ' + status + ' — Please retry shortly.']];
+  }
+
+  var csvText = String(resp.getContentText() || '').replace(/^\uFEFF/, '');
+  if (!csvText.trim()) {
+    return [['ERROR: Empty CSV returned for pack #' + digits]];
+  }
+
+  try {
+    var rows = Utilities.parseCsv(csvText);
+    if (!Array.isArray(rows) || rows.length === 0) {
+      return [['ERROR: Parsed 0 rows for pack #' + digits]];
+    }
+    return rows;
+  } catch (_) {
+    return [['ERROR: Could not parse CSV payload for pack #' + digits]];
   }
 }

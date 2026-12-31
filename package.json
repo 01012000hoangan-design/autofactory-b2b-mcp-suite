@@ -1,6 +1,6 @@
 {
   "name": "autofactory-b2b-mcp-suite",
-  "version": "1.1.0",
+  "version": "1.2.1",
   "description": "Lightweight stdio-to-HTTP MCP bridge and CLI for AutoFactory public B2B compliance, cybersecurity, procurement, and financial data APIs.",
   "type": "module",
   "license": "MIT",

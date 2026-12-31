@@ -66,7 +66,7 @@ function buildMcpConfig(mode = "http") {
 function printHelp() {
   console.log(
     [
-      "autofactory-b2b-mcp v1.1.0 — Zero-AI B2B MCP Suite CLI",
+      "autofactory-b2b-mcp v1.2.1 — Zero-AI B2B MCP Suite CLI",
       "",
       "Usage:",
       "  autofactory-b2b-mcp --print-config [--stdio]   Print mcpServers JSON for Claude/Cursor/Windsurf",
