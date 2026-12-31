@@ -1,21 +1,21 @@
 symbol,exchange,isin,company_name_en,icb_sector_en,is_vn100,trading_date,close_vnd,close_usd,change_pct,market_cap_usd,pe_ttm,pb_current,roe_pct,dividend_yield_pct,foreign_ownership_pct,foreign_limit_pct
-PIV,UPCOM,VN000000PIV1,PIV Joint Stock Company,Financials,0,2026-12-30,4400.0,0.1683,0.0,,,,152.65,,0.01,49.0
-AMS,UPCOM,VN000000AMS1,AMECC Mechanical Construction Joint Stock Company,Industrials,0,2026-12-30,9300.0,0.3558,6.9,,,,16.59,,35.89,49.0
-NJC,UPCOM,VN000000NJC4,Nam Dinh Garment Joint Stock Company,Consumer Goods,0,2026-12-30,11500.0,0.4399,0.0,,,,,,0.02,50.0
-YTC,UPCOM,VN000000YTC0,Ho Chi Minh City Medial Import Export Joint Stock Company,Health Care,0,2026-12-30,27000.0,1.0329,0.0,,,,,,,
-ATA,UPCOM,VN000000ATA4,Ntaco Corporation,Consumer Goods,0,2026-12-30,300.0,0.0115,0.0,,,,,,49.0,49.0
-HSP,UPCOM,VN000000HSP9,Hanoi Synthetic Paint Joint Stock Company,Industrials,0,2026-12-30,17000.0,0.6503,0.59,,,,24.95,,2.95,49.0
-TA6,UPCOM,VN000000TA68,"Thanh An 665 Construction, Installation and Investment JSC",Industrials,0,2026-12-30,6400.0,0.2448,0.0,,,,,,49.0,49.0
-SD4,UPCOM,VN000000SD41,Song Da 4 JSC,Industrials,0,2026-12-30,2000.0,0.0765,0.0,,,,,,0.38,49.0
-HLT,UPCOM,VN000000HLT6,Hoang Thi Loan Textile & Garment Joint Stock Company,Consumer Goods,0,2026-12-30,12000.0,0.4591,0.0,,,,,,,
-KTT,UPCOM,VN000000KTT3,KTT Investment Group Joint Stock Company,Industrials,0,2026-12-30,2300.0,0.088,0.0,,,,,,,
-UPH,UPCOM,VN000000UPH5,No.25 Central Pharmaceutical joint stock company,Health Care,0,2026-12-30,3700.0,0.1415,0.0,,,,2.93,,,
-FHN,UPCOM,VN000000FHN1,Hanoi Food Import - Export Joint Stock Company,Consumer Services,0,2026-12-30,7900.0,0.3022,0.0,,,,,,100.0,100.0
-VMG,UPCOM,VN000000VMG2,Vung Tau Petroleum Trading and Service JSC,Utilities,0,2026-12-30,3100.0,0.1186,0.0,,,,,,0.71,51.0
-VLG,UPCOM,VN000000VLG4,VIMC Logistics JSC,Industrials,0,2026-12-30,5700.0,0.2181,-3.39,,,,4.2,,49.17,49.17
-HMG,UPCOM,VN000000HMG1,Vnsteel - Hanoi Steel Corporation,Industrials,0,2026-12-30,15000.0,0.5738,0.0,,,,,,49.0,49.0
-HLO,UPCOM,VN000000HLO7,Ha Lo Technologies Joint Stock Company,Industrials,0,2026-12-30,16000.0,0.6121,0.0,,,,,,21.99,82.65
-FTM,UPCOM,VN000000FTM8,Duc Quan Investment and Development Joint Stock Company,Consumer Goods,0,2026-12-30,300.0,0.0115,0.0,,,,,,0.37,49.0
-TDS,UPCOM,VN000000TDS0,Thu Duc Steel JSC,Basic Materials,0,2026-12-30,8000.0,0.306,0.0,,,,6.8,,,
-SGS,UPCOM,VN000000SGS5,Saigon Shipping Joint Stock Company,Industrials,0,2026-12-30,12000.0,0.4591,0.0,,,,0.12,,49.0,49.0
-BSA,UPCOM,VN000000BSA4,Buon Don Hydropower Joint Stock Company,Utilities,0,2026-12-30,19000.0,0.7269,0.0,,,,11.23,,,
+NUE,UPCOM,VN000000NUE7,Nha Trang Urban Environmental Joint Stock Company,Industrials,0,2026-12-31,9300.0,0.355,0.0,,,,,,,
+GER,UPCOM,VN000000GER7,Geru Star Sport Joint Stock Company,Industrials,0,2026-12-31,11500.0,0.4389,0.0,,,,,,0.0,49.0
+GGG,UPCOM,VN000000GGG5,GiaiPhong Motor JSC,Industrials,0,2026-12-31,2100.0,0.0802,0.0,,,,,,0.0,29.16
+NQB,UPCOM,VN000000NQB1,QUANG BINH WATER SUPPLY JOINT STOCK COMPANY,Utilities,0,2026-12-31,9000.0,0.3435,0.0,,,,10.53,,0.01,50.0
+PMJ,UPCOM,VN000000PMJ8,P&T Material Supply Joint-Stock Company,Technology,0,2026-12-31,8000.0,0.3053,-5.88,,,,,,28.82,28.82
+PIS,UPCOM,VN000000PIS7,Pisico Binh Dinh Corporation - Joint Stock Company,Basic Materials,0,2026-12-31,10000.0,0.3817,0.0,,,,7.28,,,
+HND,UPCOM,VN000000HND6,Hai Phong Thermal Power Joint Stock Company,Utilities,0,2026-12-31,8000.0,0.3053,1.27,,,,8.03,,,
+SJG,UPCOM,VN000000SJG4,Song Da Corporation,Industrials,0,2026-12-31,21800.0,0.8321,0.0,,,,20.7,,,
+TH1,UPCOM,VN000000TH12,The Vietnam National General Export - Import Joint Stock Company No.1,Consumer Goods,0,2026-12-31,9000.0,0.3435,12.5,,,,88.16,,49.0,49.0
+NAU,UPCOM,VN000000NAU5,Nghe An Urban Works & Environment Joint Stock Company,Industrials,0,2026-12-31,5100.0,0.1947,0.0,,,,,,0.01,49.0
+FOC,UPCOM,VN000000FOC0,FPT ONLINE JOINT STOCK COMPANY,Consumer Services,0,2026-12-31,56800.0,2.1679,1.07,,,,21.06,,2.42,49.14
+BMD,UPCOM,VN000000BMD1,Binh Thuan Environmental Urban Service Joint stock company,Industrials,0,2026-12-31,7500.0,0.2863,0.0,,,,,,,
+GDH,UPCOM,VN000000GDH0,GDC group joint stock company,Industrials,0,2026-12-31,8100.0,0.3092,-4.71,,,,34.78,,,
+HNM,UPCOM,VN000000HNM7,Hanoimilk JSC,Consumer Goods,0,2026-12-31,8000.0,0.3053,1.27,,,,3.69,,,
+VLW,UPCOM,VN000000VLW1,Vinh Long Water Supply Joint Stock Company,Utilities,0,2026-12-31,27000.0,1.0305,0.0,,,,19.84,,0.18,50.0
+CNC,UPCOM,VN000000CNC9,Traphaco High Tech JSC.,Basic Materials,0,2026-12-31,31800.0,1.2137,7.43,,,,,,,
+HU6,UPCOM,VN000000HU68,HUD6 city and housing development investment joint stock company,Financials,0,2026-12-31,3400.0,0.1298,0.0,,,,,,0.14,50.0
+QNS,UPCOM,VN000000QNS5,Quang Ngai Sugar Joint Stock Company,Consumer Goods,0,2026-12-31,49900.0,1.9046,0.2,,,,18.97,,8.81,50.0
+VTG,UPCOM,VN000000VTG7,Ba Ria - Vung Tau Tourist Joint Stock Company,Consumer Services,0,2026-12-31,4000.0,0.1527,0.0,,,,1.71,,,
+QHW,UPCOM,VN000000QHW9,Quang Ninh Mineral Water Corporation,Consumer Goods,0,2026-12-31,23200.0,0.8855,-0.85,,,,,,0.27,50.13

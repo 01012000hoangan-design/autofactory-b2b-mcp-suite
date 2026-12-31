@@ -17,7 +17,7 @@ task_categories:
 
 # AutoFactory Email Deliverability & DNS Auth Audit Sample (20 Rows)
 
-> **Snapshot date:** `2026-12-30` | **Sample size:** `20 rows` (`.csv` & `.jsonl`) | **Runtime:** `0% AI` deterministic public registry aggregation | **Privacy:** `0% PII` (public corporate/registry records only)
+> **Snapshot date:** `2026-12-31` | **Sample size:** `20 rows` (`.csv` & `.jsonl`) | **Runtime:** `0% AI` deterministic public registry aggregation | **Privacy:** `0% PII` (public corporate/registry records only)
 
 ## Summary
 

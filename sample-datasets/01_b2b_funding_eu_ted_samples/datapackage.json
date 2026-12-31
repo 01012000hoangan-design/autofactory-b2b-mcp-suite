@@ -2,9 +2,9 @@
   "profile": "tabular-data-package",
   "name": "01-b2b-funding-eu-ted-samples",
   "title": "AutoFactory B2B SEC Form D & EU TED Tenders Sample (20 Rows)",
-  "description": "Non-PII corporate SEC EDGAR Form D funding filings and EU TED public procurement tender notices (20-row sample). 0% personal PII; refreshed 2026-12-30.",
+  "description": "Non-PII corporate SEC EDGAR Form D funding filings and EU TED public procurement tender notices (20-row sample). 0% personal PII; refreshed 2026-12-31.",
   "homepage": "https://af-b2b-funding-tenders-geo.pages.dev/",
-  "created": "2026-12-30",
+  "created": "2026-12-31",
   "keywords": [
     "b2b",
     "sec-form-d",
