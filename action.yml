@@ -1,5 +1,5 @@
 name: "AutoFactory CISA KEV & OSV Security Gate"
-description: "Zero-AI dependency scanner checking package.json & requirements.txt against CISA KEV, FIRST EPSS, OSV.dev & SPDX license flags."
+description: "Zero-AI scanner checking package.json & requirements.txt against CISA KEV, FIRST EPSS, OSV.dev & SPDX flags."
 author: "01012000hoangan-design"
 branding:
   icon: "shield"
