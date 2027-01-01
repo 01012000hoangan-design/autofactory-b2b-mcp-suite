@@ -2,9 +2,9 @@
   "profile": "tabular-data-package",
   "name": "03-eu-eaa-wcag22-audits",
   "title": "AutoFactory EU EAA & WCAG 2.2 DOM Screening Sample (20 Rows)",
-  "description": "Automated DOM accessibility risk screening indicators for 20 European domains under WCAG 2.2 / EN 301 549 / EAA. 0% personal PII; refreshed 2026-12-31.",
+  "description": "Automated DOM accessibility risk screening indicators for 20 European domains under WCAG 2.2 / EN 301 549 / EAA. 0% personal PII; refreshed 2027-01-01.",
   "homepage": "https://af-eu-eaa-wcag.pages.dev/",
-  "created": "2026-12-31",
+  "created": "2027-01-01",
   "keywords": [
     "accessibility",
     "wcag",

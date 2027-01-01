@@ -2,9 +2,9 @@
   "profile": "tabular-data-package",
   "name": "02-email-deliverability-dns-auth",
   "title": "AutoFactory Email Deliverability & DNS Auth Audit Sample (20 Rows)",
-  "description": "Public DNS authentication posture snapshots (SPF lookups, DMARC policy, MTA-STS mode, BIMI, bulk-sender status) across 20 corporate domains. 0% personal PII; refreshed 2026-12-31.",
+  "description": "Public DNS authentication posture snapshots (SPF lookups, DMARC policy, MTA-STS mode, BIMI, bulk-sender status) across 20 corporate domains. 0% personal PII; refreshed 2027-01-01.",
   "homepage": "https://af-email-deliverability.pages.dev/",
-  "created": "2026-12-31",
+  "created": "2027-01-01",
   "keywords": [
     "email-deliverability",
     "dns",

@@ -2,9 +2,9 @@
   "profile": "tabular-data-package",
   "name": "09-global-tenders-us-recompetes",
   "title": "AutoFactory Global Tenders & US Federal Recompetes Sample (20 Rows)",
-  "description": "Combined 20-row sample of expiring USASpending federal contract recompetes and World Bank public procurement notices. 0% personal PII; refreshed 2026-12-31.",
+  "description": "Combined 20-row sample of expiring USASpending federal contract recompetes and World Bank public procurement notices. 0% personal PII; refreshed 2027-01-01.",
   "homepage": "https://af-global-tenders.pages.dev/",
-  "created": "2026-12-31",
+  "created": "2027-01-01",
   "keywords": [
     "procurement",
     "tenders",

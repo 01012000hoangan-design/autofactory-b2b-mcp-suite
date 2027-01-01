@@ -2,9 +2,9 @@
   "profile": "tabular-data-package",
   "name": "06-vietnam-english-macro-equities",
   "title": "AutoFactory Vietnam English Equities & Province Merger Sample (20 Rows)",
-  "description": "English-standardized Vietnam equity snapshots (price USD/VND, market cap, valuation, foreign ownership room) and post-merger context (20-row sample). 0% personal PII; refreshed 2026-12-31.",
+  "description": "English-standardized Vietnam equity snapshots (price USD/VND, market cap, valuation, foreign ownership room) and post-merger context (20-row sample). 0% personal PII; refreshed 2027-01-01.",
   "homepage": "https://af-vn-english-finance.pages.dev/",
-  "created": "2026-12-31",
+  "created": "2027-01-01",
   "keywords": [
     "vietnam",
     "finance",
@@ -100,17 +100,17 @@
           },
           {
             "name": "market_cap_usd",
-            "type": "string",
+            "type": "number",
             "description": "Public non-PII field `market_cap_usd` for 06_vietnam_english_macro_equities"
           },
           {
             "name": "pe_ttm",
-            "type": "string",
+            "type": "number",
             "description": "Public non-PII field `pe_ttm` for 06_vietnam_english_macro_equities"
           },
           {
             "name": "pb_current",
-            "type": "string",
+            "type": "number",
             "description": "Public non-PII field `pb_current` for 06_vietnam_english_macro_equities"
           },
           {
@@ -120,7 +120,7 @@
           },
           {
             "name": "dividend_yield_pct",
-            "type": "string",
+            "type": "number",
             "description": "Public non-PII field `dividend_yield_pct` for 06_vietnam_english_macro_equities"
           },
           {

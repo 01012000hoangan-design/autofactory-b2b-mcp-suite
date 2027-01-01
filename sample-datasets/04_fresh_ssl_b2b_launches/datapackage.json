@@ -2,9 +2,9 @@
   "profile": "tabular-data-package",
   "name": "04-fresh-ssl-b2b-launches",
   "title": "AutoFactory Fresh SSL B2B Tech Launches Sample (20 Rows)",
-  "description": "Newly observed B2B domains from public Certificate Transparency logs with CMS/platform, SSL issuer, intent score, and missing growth signals (zero PII). 0% personal PII; refreshed 2026-12-31.",
+  "description": "Newly observed B2B domains from public Certificate Transparency logs with CMS/platform, SSL issuer, intent score, and missing growth signals (zero PII). 0% personal PII; refreshed 2027-01-01.",
   "homepage": "https://af-b2b-newsite-feed.pages.dev/",
-  "created": "2026-12-31",
+  "created": "2027-01-01",
   "keywords": [
     "b2b",
     "ssl",
