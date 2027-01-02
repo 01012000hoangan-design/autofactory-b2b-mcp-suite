@@ -1,6 +1,6 @@
-# AutoFactory B2B Compliance & DNS X-Ray (Manifest V3)
+# AveraField B2B Compliance & DNS X-Ray (Manifest V3)
 
-Zero-AI, read-only Chrome & Microsoft Edge extension that audits any website's public email authentication and TLS posture directly against the **AutoFactory #02 Cloudflare Edge API** (`https://email-deliverability-dns-mcp.autofactory-radar.workers.dev/v1/audit`).
+Zero-AI, read-only Chrome & Microsoft Edge extension by **AveraField (Founded by An Thai)** that audits any website's public email authentication and TLS posture directly against the **AveraField #02 Cloudflare Edge API** (`https://email-deliverability-dns-mcp.autofactory-radar.workers.dev/v1/audit`).
 
 ## What It Checks
 - **RFC 7208 SPF 10-Lookup Limit** (including multiple SPF, deprecated `ptr`, and include cycles)
@@ -21,7 +21,7 @@ Zero-AI, read-only Chrome & Microsoft Edge extension that audits any website's p
 2. Open `chrome://extensions` (or `edge://extensions`).
 3. Enable **Developer mode**.
 4. Click **Load unpacked** and select the extracted folder containing `manifest.json`.
-5. Pin **AutoFactory B2B Compliance & DNS X-Ray** to your toolbar and click it on any website.
+5. Pin **AveraField B2B Compliance & DNS X-Ray** to your toolbar and click it on any website.
 
 ## Microsoft Edge Add-ons Submission (`0đ` Developer Account)
 Microsoft Edge Partner Center developer registration is free (`$0`):
@@ -33,7 +33,7 @@ Microsoft Edge Partner Center developer registration is free (`$0`):
 ## Links
 - Live `/changes` Feed: https://af-email-deliverability.pages.dev/changes
 - Apify Storefront: https://apify.com/tnha2902
-- Docs & Pricing: https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing
+- Docs & Pricing (`$9` 7-Day Pass / `$19/mo` All-Access): https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing
 
 ## Disclaimer
 Automated public DNS & TLS technical posture screening only; not a legal or regulatory compliance certification.

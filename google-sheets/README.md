@@ -1,6 +1,6 @@
-# Google Sheets No-Code Custom Functions (AutoFactory B2B)
+# Google Sheets No-Code Custom Functions (AveraField B2B)
 
-Zero-dependency Google Apps Script ([`autofactory_b2b_sheets.gs`](./autofactory_b2b_sheets.gs)) that brings AutoFactory's Cloudflare Edge compliance APIs, **Pro nightly full CSV datasets**, and Apify Store Pay-Per-Event Actors directly into Google Sheets cells.
+Zero-dependency Google Apps Script ([`autofactory_b2b_sheets.gs`](./autofactory_b2b_sheets.gs)) by **AveraField (Founded by An Thai)** that brings AveraField's Cloudflare Edge compliance APIs, **Pro nightly full CSV datasets**, and Apify Store Pay-Per-Event Actors directly into Google Sheets cells.
 
 ## Setup (60 Seconds)
 
@@ -18,7 +18,7 @@ Zero-dependency Google Apps Script ([`autofactory_b2b_sheets.gs`](./autofactory_
 | `=AUTOFACTORY_RECALL_SCREEN("battery")` | `#10` Edge API (Free, 6h cache) | Screening status + top 3 EU GPSR / US CPSC / openFDA recall hits |
 | `=AUTOFACTORY_CVE_CHECK("CVE-2021-44228")` | `#08` Edge API (Free, 6h cache) | CISA KEV flag, priority tier, FIRST EPSS score & percentile |
 | `=AUTOFACTORY_VN_PROVINCE_2025("Binh Duong")` | `#06` Public Demo Endpoint (Free, 6h cache) | Post-July-2025 34-province mapping (Resolution 202/2025/QH15) |
-| `=AUTOFACTORY_PRO_CSV("01")` *(or pass 2nd arg key)* | `#01`–`#10` Pro CSV API (`?mode=pro&license_key=...`, **uncached**) | Full nightly verified table (4,409 total rows across 10 packs) spilling directly into cells |
+| `=AUTOFACTORY_PRO_CSV("01")` *(or pass 2nd arg key)* | `#01`–`#10` Pro CSV API (`?mode=pro&license_key=...`, **uncached**) | Full nightly verified table (4,505+ total rows across 10 packs) spilling directly into cells |
 | `=AUTOFACTORY_APIFY_BATCH("cisa-kev-epss-osv-risk-mcp", "{""cveIds"":[""CVE-2021-44228""]}")` | Apify Store Pay-Per-Event (`tnha2902`) | Triggers `run-sync-get-dataset-items` using Script Property `APIFY_TOKEN` |
 
 ## Get a License Key (All 10 Nightly Packs Included)

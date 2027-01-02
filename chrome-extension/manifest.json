@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "AutoFactory B2B Compliance & DNS X-Ray",
-  "version": "1.1.0",
-  "description": "Zero-AI, read-only public DNS & Email Deliverability X-Ray (SPF 10-lookup, DKIM, DMARC, MTA-STS, BIMI, Bulk-Sender 2025).",
+  "name": "AveraField B2B Compliance & DNS X-Ray",
+  "version": "1.2.0",
+  "description": "Zero-AI, read-only public DNS & Email Deliverability X-Ray by AveraField (SPF 10-lookup, DKIM, DMARC, MTA-STS, BIMI).",
   "permissions": ["activeTab", "storage"],
   "host_permissions": ["https://*.autofactory-radar.workers.dev/*"],
   "content_security_policy": {
@@ -14,7 +14,7 @@
     "128": "icons/icon128.png"
   },
   "action": {
-    "default_title": "AutoFactory B2B DNS X-Ray",
+    "default_title": "AveraField B2B DNS X-Ray",
     "default_popup": "popup.html",
     "default_icon": {
       "16": "icons/icon16.png",

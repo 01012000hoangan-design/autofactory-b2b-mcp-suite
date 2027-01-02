@@ -1,12 +1,12 @@
-# AutoFactory B2B MCP & Data Suite
+# AveraField B2B MCP & Data Suite
 
-> Zero-AI, deterministic public registry B2B data (`4,409` verified records across 10 packs, `0%` personal PII, `0%` AI runtime). Connect via Google Sheets `=AUTOFACTORY_PRO_CSV("01")`, 10 no-code Excel/CSV web workbenches, 5 Cloudflare Edge REST/MCP servers, 10 niche CLI repos, or 15 Apify Store Actors.
+> Founded by An Thai · Zero-AI, deterministic public registry B2B data (`4,505+` verified records across 10 packs, `0%` personal PII, `0%` AI runtime). Connect via Google Sheets `=AUTOFACTORY_PRO_CSV("01")`, 10 no-code Excel/CSV web workbenches, 5 Cloudflare Edge REST/MCP servers, 10 niche CLI repos, or 15 Apify Store Actors.
 
-Updated: 2026-12-31 | Release: v1.2.1 | Runtime: 0% AI deterministic | Privacy: 0% PII
+Updated: 2027-01-02 | Release: v1.2.1 | Runtime: 0% AI deterministic | Privacy: 0% PII
 
 ## Pricing (One Polar Key Works Across All 10 Packs & 5 Edge APIs)
 - [Free Instant Preview ($0)](https://af-email-deliverability.pages.dev/): Live 3-second scorecards, 5-row Excel `.CSV` samples, 3-domain DNS batch checks — no signup.
-- [7-Day Starter Pass ($9 One-Time, AF7D, 50 Uses)](https://buy.polar.sh/polar_cl_rQImyPeaS9CceFjGwR7A2sxceInkj5x5bl31o0mfstM): Unlocks all 10 full nightly packs (`4,409` rows), no auto-renew.
+- [7-Day Starter Pass ($9 One-Time, AF7D, 50 Uses)](https://buy.polar.sh/polar_cl_rQImyPeaS9CceFjGwR7A2sxceInkj5x5bl31o0mfstM): Unlocks all 10 full nightly packs (`4,505+` rows), no auto-renew.
 - [Pro All-Access ($19/mo, AFPRO, Unlimited)](https://buy.polar.sh/polar_cl_nyWuV41GgVujCiKq6FncxJXaJaLvDRM8f29p51y6Lli): Unlimited nightly updates, continuous Google Sheets sync, bulk API/MCP, cancel anytime.
 - [Pricing Matrix](https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/PRICING.md): Full breakdown of all plans, portals, and niche repos.
 

@@ -1,11 +1,11 @@
-# AutoFactory B2B Data & MCP Suite — Pricing
+# AveraField B2B Data & MCP Suite — Pricing
 
-> **Zero-AI, deterministic public registry data (`0%` personal PII · `4,409` verified records across 10 packs).** One Polar license key (`AF7D-...` or `AFPRO-...`) works across all **10 live Excel/CSV web workbenches**, Google Sheets `=AUTOFACTORY_PRO_CSV(...)`, the **200-domain MSP bulk DNS scanner**, and **all 5 Cloudflare Edge APIs & MCP servers**.
+> **Founded by An Thai · Zero-AI, deterministic public registry data (`0%` personal PII · `4,505+` verified records across 10 packs).** One license key (`AF7D-...` or `AFPRO-...`) works across all **10 live Excel/CSV web workbenches**, Google Sheets `=AUTOFACTORY_PRO_CSV(...)`, the **200-domain MSP bulk DNS scanner**, and **all 5 Cloudflare Edge APIs & MCP servers**.
 
 | Plan | Price | Billing | Included | Checkout |
 | :--- | :---: | :--- | :--- | :--- |
 | **Free Instant Preview** | **`$0`** | No signup / no card | 3s scorecards, 5-row Excel `.CSV` samples, 3-domain DNS batch, MCP discovery | Open any portal below |
-| **7-Day Starter Pass (`AF7D-...`)** | **`$9`** | One-time (7 days / 50 Pro exports or scans, no auto-renew) | All 10 nightly full CSV packs (`4,409` rows) + Sheets/API/bulk scanner | **[Buy $9 7-Day Pass →](https://buy.polar.sh/polar_cl_rQImyPeaS9CceFjGwR7A2sxceInkj5x5bl31o0mfstM)** |
+| **7-Day Starter Pass (`AF7D-...`)** | **`$9`** | One-time (7 days / 50 Pro exports or scans, no auto-renew) | All 10 nightly full CSV packs (`4,505+` rows) + Sheets/API/bulk scanner | **[Buy $9 7-Day Pass →](https://buy.polar.sh/polar_cl_rQImyPeaS9CceFjGwR7A2sxceInkj5x5bl31o0mfstM)** |
 | **Pro All-Access (`AFPRO-...`)** | **`$19/mo`** | Monthly subscription (cancel anytime) | Unlimited nightly updates across all 10 packs + continuous Sheets sync + bulk API/MCP | **[Subscribe $19/mo Pro →](https://buy.polar.sh/polar_cl_nyWuV41GgVujCiKq6FncxJXaJaLvDRM8f29p51y6Lli)** |
 
 ## All 10 Live Packs & Niche GitHub CLI Repos

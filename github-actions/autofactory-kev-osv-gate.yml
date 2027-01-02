@@ -1,9 +1,9 @@
-# AutoFactory DevSecOps Gate: CISA KEV + FIRST EPSS + OSV.dev + SPDX License Check
+# AveraField DevSecOps Gate: CISA KEV + FIRST EPSS + OSV.dev + SPDX License Check
 #
 # Place in your repository at: .github/workflows/autofactory-kev-osv-gate.yml
 #
 # Mode 1 (Default / Free, Zero Secrets):
-#   Queries AutoFactory #08 Cloudflare Edge API:
+#   Queries AveraField #08 Cloudflare Edge API:
 #   https://devsecops-kev-osv-mcp.autofactory-radar.workers.dev/v1/audit/packages
 #
 # Mode 2 (Optional Paid / Full Batch via Apify Store):
@@ -14,7 +14,7 @@
 #   FAIL_ON_CRITICAL: "true" (default) | "false"
 #   FAIL_ON_COPYLEFT: "false" (default) | "true"
 
-name: AutoFactory KEV & OSV Security Gate
+name: AveraField KEV & OSV Security Gate
 
 on:
   pull_request:
@@ -145,7 +145,7 @@ jobs:
                       fh.write(text + "\n")
 
           if not packages:
-              write_summary("### AutoFactory KEV/OSV Gate\nNo dependencies found in `package.json`, `requirements.txt`, or `go.mod`.")
+              write_summary("### AveraField KEV/OSV Gate\nNo dependencies found in `package.json`, `requirements.txt`, or `go.mod`.")
               sys.exit(0)
 
           packages = packages[:MAX_PACKAGES]
@@ -193,11 +193,11 @@ jobs:
                       data = json.loads(resp.read().decode("utf-8", errors="replace"))
                       results = data.get("results", []) if isinstance(data, dict) else []
               except urllib.error.HTTPError as exc:
-                  write_summary(f"### AutoFactory KEV/OSV Gate\nAPI returned HTTP {exc.code}.")
+                  write_summary(f"### AveraField KEV/OSV Gate\nAPI returned HTTP {exc.code}.")
                   sys.exit(1)
 
           lines = [
-              "### AutoFactory DevSecOps Gate (CISA KEV + EPSS + OSV.dev + SPDX)",
+              "### AveraField DevSecOps Gate (CISA KEV + EPSS + OSV.dev + SPDX)",
               f"- **Mode**: `{mode}` | **Packages scanned**: `{len(packages)}` | **Results**: `{len(results)}`",
               "",
               "| Ecosystem | Package | Latest | Severity | Vulns | License Risk | Copyleft | Fixed Hints |",

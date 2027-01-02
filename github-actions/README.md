@@ -1,4 +1,4 @@
-# GitHub Actions CI/CD Security Gate (`#08` KEV / EPSS / OSV / License)
+# AveraField GitHub Actions CI/CD Security Gate (`#08` KEV / EPSS / OSV / License)
 
 Copy [`autofactory-kev-osv-gate.yml`](./autofactory-kev-osv-gate.yml) into your repository at:
 
@@ -15,3 +15,6 @@ Copy [`autofactory-kev-osv-gate.yml`](./autofactory-kev-osv-gate.yml) into your 
 - **Policy toggles** (GitHub Repository Variables):
   - `FAIL_ON_CRITICAL` (default: `true`)
   - `FAIL_ON_COPYLEFT` (default: `false`)
+
+## Screening Disclaimer
+Automated technical triage & screening signal only (powered by AveraField, founded by An Thai) — joins official public vulnerability feeds (`CISA KEV`, `FIRST.org EPSS`, `OSV.dev`). **Not a formal security certification, penetration test, or legal/compliance advice.** Always verify findings against your runtime environment and vendor advisories.

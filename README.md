@@ -1,4 +1,4 @@
-# AutoFactory B2B MCP & Automation Suite (Public Connector)
+# AveraField B2B MCP & Automation Suite (Public Connector)
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/01012000hoangan-design/autofactory-b2b-mcp-suite) [![AutoFactory B2B MCP Suite on Glama](https://glama.ai/mcp/connectors/io.github.01012000hoangan-design/autofactory-b2b-mcp-suite/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.01012000hoangan-design/autofactory-b2b-mcp-suite)
 
@@ -12,7 +12,7 @@ This repository contains **only** the lightweight public MCP bridge (`src/index.
 
 ## 📥 No-Code Self-Serve B2B Excel / CSV Downloads (10 Live Portals — Free Sample, $9 Pass & $19/mo Pro)
 
-No Apify account, CLI, or coding required — open any portal below to download a **free 5-row Excel-ready `.CSV` sample** (UTF-8 BOM) or filter and export the **full nightly Excel/CSV dataset (`4,409` total rows across 10 packs)** directly in your browser or Google Sheets (`=AUTOFACTORY_PRO_CSV("01")`).
+No Apify account, CLI, or coding required — open any portal below to download a **free 5-row Excel-ready `.CSV` sample** (UTF-8 BOM) or filter and export the **full nightly Excel/CSV dataset (`4,505+` total rows across 10 packs)** directly in your browser or Google Sheets (`=AUTOFACTORY_PRO_CSV("01")`).
 
 > **Unlock All 10 Nightly Full Excel/CSV Packs + Bulk API & MCP Limits:**  
 > **[⚡ Try $9 One-Time Starter Pass (7 Days, 50 Uses, No Auto-Renew) →](https://buy.polar.sh/polar_cl_rQImyPeaS9CceFjGwR7A2sxceInkj5x5bl31o0mfstM)** · **[💳 Subscribe $19/mo Pro All-Access (Unlimited) →](https://buy.polar.sh/polar_cl_nyWuV41GgVujCiKq6FncxJXaJaLvDRM8f29p51y6Lli)** · [Full Pricing Table](./PRICING.md)  
@@ -41,7 +41,7 @@ No Apify account, CLI, or coding required — open any portal below to download 
 | `#09` | World Bank Tenders & USASpending Recompete Radar | [`/health`](https://global-tenders-recompete-mcp.autofactory-radar.workers.dev/health) | [`/docs`](https://global-tenders-recompete-mcp.autofactory-radar.workers.dev/docs) | `.../mcp` | [`/openapi.json`](https://global-tenders-recompete-mcp.autofactory-radar.workers.dev/openapi.json) |
 | `#10` | EU GPSR, US CPSC & openFDA Product Recall Screener | [`/health`](https://global-product-recall-gpsr-mcp.autofactory-radar.workers.dev/health) | [`/docs`](https://global-product-recall-gpsr-mcp.autofactory-radar.workers.dev/docs) | `.../mcp` | [`/openapi.json`](https://global-product-recall-gpsr-mcp.autofactory-radar.workers.dev/openapi.json) |
 
-See [`RAPIDAPI_5_APIS_SETUP.md`](./RAPIDAPI_5_APIS_SETUP.md) for 1-click RapidAPI Hub OpenAPI import URLs, categories, SEO copy, and pricing tiers (`Basic $0`, `Pro $19`, `Ultra $49`, `Mega $149`).
+Compare plans, OpenAPI 3.1.0 specs, and live playgrounds on the [AveraField Pricing & Docs Hub](https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing).
 
 ## Live Embeddable Compliance & Risk SVG Badges (Free Public Residue)
 
@@ -61,7 +61,7 @@ Embed live, zero-AI, zero-PII status badges in READMEs, trust pages, wikis, or c
 | :--- | :--- | :--- | :--- |
 | **DIY Scrapers** | `6+ hrs/wk` maintenance when layouts/schemas change | Days to build & normalize | Easy to collect PII accidentally |
 | **Enterprise Suites** | `$1,500+/mo` annual contracts & seat locks | Sales calls + multi-week onboarding | Often mixes personal emails / opaque scoring |
-| **AutoFactory Zero-AI** | **`$0` Free Preview** · **`$9` 7-Day Pass (`AF7D`, 50 uses)** · **`$19/mo` Pro Unlimited (`AFPRO`)** · `$3–$15/1k` Apify PPE | **< 2 minutes** (no signup for Edge APIs) | **100% Official Public Registries · 0% Personal PII · Deterministic OpenAPI 3.1** |
+| **AveraField Zero-AI** | **`$0` Free Preview** · **`$9` 7-Day Pass (`AF7D`, 50 uses)** · **`$19/mo` Pro Unlimited (`AFPRO`)** · `$3–$15/1k` Apify PPE | **< 2 minutes** (no signup for Edge APIs) | **100% Official Public Registries · 0% Personal PII · Deterministic OpenAPI 3.1** |
 
 **4 Included Zero-Effort Integration Bonuses (Free):**
 1. **Google Sheets Functions** — [`google-sheets/autofactory_b2b_sheets.gs`](./google-sheets/autofactory_b2b_sheets.gs) (**6 formulas**, incl. `AUTOFACTORY_PRO_CSV(siteKey, licenseKey)`).
@@ -119,7 +119,7 @@ Embed live, zero-AI, zero-PII status badges in READMEs, trust pages, wikis, or c
 | **GitHub Actions CI/CD Security Gate** | [`github-actions/autofactory-kev-osv-gate.yml`](./github-actions/autofactory-kev-osv-gate.yml) ([docs](./github-actions/README.md)) | Scans `package.json`, `requirements.txt`, and `go.mod` on PRs via `#08` Edge API (or paid Apify Actor with `APIFY_TOKEN`), prints Markdown summary table, optional fail on `CRITICAL` / `GPL` copyleft. |
 | **Python Quickstart (stdlib)** | [`examples/quickstart_python.py`](./examples/quickstart_python.py) | Zero-dependency `urllib.request` demo covering `#02, #08, #09, #10` (+ `#06` health check), `POST /mcp` (`tools/list`), and optional `APIFY_TOKEN` run. |
 | **Node.js Quickstart (native fetch)** | [`examples/quickstart_node.mjs`](./examples/quickstart_node.mjs) | Zero-dependency Node 18+ `fetch` demo covering `#02, #08, #09, #10` (+ `#06` health check), `POST /mcp` (`tools/list`), and optional `APIFY_TOKEN` run. |
-| **RapidAPI 5-API Import Kit** | [`RAPIDAPI_5_APIS_SETUP.md`](./RAPIDAPI_5_APIS_SETUP.md) | 1-click OpenAPI 3.1.0 URLs, categories, SEO descriptions, `/docs`, `/.well-known/mcp.json`, and 4-tier pricing setup. |
+| **Docs & Pricing Hub** | [`docs/PRICING.md`](./docs/PRICING.md) | Complete comparison of `$0` Free Preview, `$9` 7-Day Starter Pass (`AF7D`, one-time, zero auto-renew), and `$19/mo` Unlimited All-Access (`AFPRO`). |
 
 ### Run SDK Quickstarts Locally
 ```bash

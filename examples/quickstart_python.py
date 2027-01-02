@@ -1,4 +1,4 @@
-"""AutoFactory B2B Python Quickstart (stdlib urllib.request, zero dependencies).
+"""AveraField B2B Python Quickstart (stdlib urllib.request, zero dependencies).
 
 Demonstrates:
 1. Calling free Cloudflare Edge REST endpoints (#02, #08, #09, #10; plus #06 health/demo check).

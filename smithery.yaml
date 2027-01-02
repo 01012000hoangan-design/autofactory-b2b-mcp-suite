@@ -6,7 +6,7 @@ startCommand:
       mcpTargetUrl:
         type: string
         title: Target MCP HTTP Endpoint
-        description: Choose any AutoFactory public Cloudflare Edge /mcp endpoint.
+        description: Choose any AveraField public Cloudflare Edge /mcp endpoint.
         default: https://email-deliverability-dns-mcp.autofactory-radar.workers.dev/mcp
   commandFunction: |-
     (config) => ({

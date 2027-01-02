@@ -1,6 +1,6 @@
-# AutoFactory B2B Data & MCP Suite — Pricing
+# AveraField B2B Data & MCP Suite — Pricing
 
-> **Zero-AI, deterministic public registry data (`0%` personal PII · `4,409` verified records across 10 packs).** One license key (`AF7D-...` or `AFPRO-...`) works across all **10 live Excel/CSV web workbenches**, Google Sheets `=AUTOFACTORY_PRO_CSV(...)`, the **200-domain MSP bulk DNS scanner**, and **all 5 Cloudflare Edge APIs & MCP servers**.
+> **Founded by An Thai · Zero-AI, deterministic public registry data (`0%` personal PII · `4,505+` verified records across 10 packs).** One license key (`AF7D-...` or `AFPRO-...`) works across all **10 live Excel/CSV web workbenches**, Google Sheets `=AUTOFACTORY_PRO_CSV(...)`, the **200-domain MSP bulk DNS scanner**, and **all 5 Cloudflare Edge APIs & MCP servers**.
 
 ---
 

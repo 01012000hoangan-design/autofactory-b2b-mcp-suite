@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.01012000hoangan-design/autofactory-b2b-mcp-suite",
-  "title": "AutoFactory B2B MCP Suite",
-  "description": "Zero-AI B2B compliance, DNS, KEV/OSV, global tenders, GPSR recalls & VN finance MCP servers.",
+  "title": "AveraField B2B MCP Suite",
+  "description": "Zero-AI B2B compliance, DNS, KEV/OSV, global tenders, GPSR recalls & VN finance MCP servers (Founded by An Thai).",
   "version": "1.2.1",
   "repository": {
     "url": "https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite",

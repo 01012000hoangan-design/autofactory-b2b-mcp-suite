@@ -14,6 +14,28 @@
   var licenseStatus = document.getElementById("license-status");
   var saveLicenseBtn = document.getElementById("save-license-btn");
   var clearLicenseBtn = document.getElementById("clear-license-btn");
+  var themeToggleBtn = document.getElementById("theme-toggle");
+
+  function applyTheme(t) {
+    var mode = t === "dark" ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", mode);
+    if (themeToggleBtn) themeToggleBtn.textContent = mode === "dark" ? "Light" : "Dark";
+  }
+
+  try {
+    applyTheme(localStorage.getItem("af_v3_theme") || "light");
+  } catch (e) {
+    applyTheme("light");
+  }
+
+  if (themeToggleBtn) {
+    themeToggleBtn.addEventListener("click", function () {
+      var cur = document.documentElement.getAttribute("data-theme") || "light";
+      var next = cur === "dark" ? "light" : "dark";
+      applyTheme(next);
+      try { localStorage.setItem("af_v3_theme", next); } catch (e) {}
+    });
+  }
 
   var currentLicenseKey = "";
 
