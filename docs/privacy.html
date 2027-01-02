@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — AveraField B2B MCP Suite &amp; B2B X-Ray Extension</title>
+  <meta name="description" content="Plain-language zero-PII privacy policy for AveraField public B2B compliance portals, MCP servers, and the AveraField B2B X-Ray browser extension (0% tracking, 0 cookies)." />
+  <link rel="canonical" href="https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/privacy.html" />
+  <style>
+    :root { --bg: #070b14; --elev: #0f172a; --border: #1e2d4a; --ink: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8; --ok: #10b981; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 36px 20px 64px; }
+    .badge { display: inline-block; font-size: 12px; font-weight: 600; color: #6ee7b7; background: rgba(16,185,129,0.14); border: 1px solid rgba(16,185,129,0.35); border-radius: 999px; padding: 4px 12px; margin-bottom: 14px; }
+    h1 { font-size: 32px; line-height: 1.2; margin: 0 0 12px; letter-spacing: -0.02em; }
+    h2 { font-size: 19px; margin: 0 0 10px; color: #f8fafc; }
+    p, li { color: #cbd5e1; font-size: 15px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .card { background: var(--elev); border: 1px solid var(--border); border-radius: 12px; padding: 20px 22px; margin: 16px 0; }
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 22px 0; }
+    .kpi { background: var(--elev); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+    .kpi-k { font-size: 12px; color: var(--muted); }
+    .kpi-v { font-size: 20px; font-weight: 800; color: #f8fafc; margin-top: 2px; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; background: #111c33; border: 1px solid var(--border); border-radius: 5px; padding: 1px 6px; color: #e2e8f0; }
+    footer { margin-top: 32px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="badge">Zero-PII Architecture · Last Updated 2027-01-02</div>
+    <h1>Privacy Policy — AveraField</h1>
+    <p>
+      AveraField (founded by <strong>An Thai</strong>) operates 10 zero-AI-runtime public B2B registry portals,
+      Model Context Protocol (MCP) endpoints, and the <strong>AveraField B2B X-Ray</strong> browser extension for
+      Microsoft Edge, Mozilla Firefox, and Chromium browsers. This document explains in plain English exactly what
+      data we process — and what we never collect.
+    </p>
+
+    <div class="kpis">
+      <div class="kpi"><div class="kpi-k">Cookies &amp; Ad Trackers</div><div class="kpi-v">0</div></div>
+      <div class="kpi"><div class="kpi-k">Personal Profiles Sold</div><div class="kpi-v">0%</div></div>
+      <div class="kpi"><div class="kpi-k">Browsing History Logged</div><div class="kpi-v">None</div></div>
+      <div class="kpi"><div class="kpi-k">Payment Card Storage</div><div class="kpi-v">Polar.sh Only</div></div>
+    </div>
+
+    <section class="card">
+      <h2>1. Quick Summary</h2>
+      <ul>
+        <li><strong>What we publish:</strong> Public B2B company, domain, tender, security-advisory, software-registry, and product-recall datasets scrubbed of personal emails, personal phone numbers, and residential addresses.</li>
+        <li><strong>What our browser extension collects:</strong> <strong>None.</strong> No browsing history, no page content, no keystrokes, no background telemetry, and no account sign-in required.</li>
+        <li><strong>Who handles payments:</strong> Optional paid plans ($9 7-day Starter Pass and $19/month Pro All-Access) are processed solely by <strong>Polar.sh</strong> as Merchant of Record.</li>
+        <li><strong>Contact &amp; removal requests:</strong> Open an issue at <a href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a> or message <a href="https://www.linkedin.com/in/an-thai-10608145a/" target="_blank" rel="noopener noreferrer">An Thai on LinkedIn</a>.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>2. AveraField B2B X-Ray Browser Extension</h2>
+      <p>Our browser extension (Microsoft Edge, Mozilla Firefox, Chromium) is a strictly read-only, user-initiated diagnostic tool with <code>data_collection_permissions: ["none"]</code>:</p>
+      <ul>
+        <li><strong>Zero background activity:</strong> No background service worker, no injected content scripts, and no passive monitoring of pages you visit.</li>
+        <li><strong><code>activeTab</code> permission:</strong> Used locally inside the popup strictly to pre-fill the domain name box (path, query string, fragment, <code>localhost</code>, and private IP addresses are stripped). <strong>No network request is sent until you explicitly click <code>Scan</code>.</strong></li>
+        <li><strong>Stateless HTTPS lookups:</strong> When you click <code>Scan</code>, only the public domain name you chose is transmitted over HTTPS to <code>*.autofactory-radar.workers.dev</code> to inspect public DNS records (<code>SPF</code>, <code>DKIM</code>, <code>DMARC</code>, <code>MTA-STS</code>, <code>BIMI</code>) or public HTTP metadata (<code>robots.txt</code>, <code>llms.txt</code>, <code>security.txt</code>, visible CMS tags). No emails are sent and no personal identity is logged or stored.</li>
+        <li><strong>Optional <code>storage.local</code> permission:</strong> Used solely on your own device if you choose to save an optional Pro <code>X-License-Key</code>, sent only in the <code>X-License-Key</code> HTTP header to verify paid quota, and erasable immediately with the <strong>Clear</strong> button.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Public Registry Datasets, Portals &amp; MCP APIs</h2>
+      <p>AveraField portals and MCP endpoints aggregate publicly available government and technical registries (SEC EDGAR Form D XML, EU TED, CISA KEV, FIRST EPSS, OSV.dev, SAM.gov, World Bank, EU Safety Gate, US CPSC, openFDA, WordPress.org/VS Code registries, and RFC 6962 Certificate Transparency logs).</p>
+      <ul>
+        <li><strong>Automated PII scrubbing:</strong> Personal email domains, personal phone patterns, and related-person fields are excluded before public publication.</li>
+        <li><strong>Theme preference:</strong> The Light / Cinema toggle uses device-local <code>localStorage</code> (<code>af_v3_theme</code>) with zero tracking cookies.</li>
+        <li><strong>Anonymous operational telemetry:</strong> Edge APIs record strictly aggregate event counts without storing visitor IP addresses, browser fingerprints, or personal identifiers. Standard network edge logs are processed by Cloudflare under its privacy and security policies.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Third-Party Services, Payments &amp; Data Transfers</h2>
+      <ul>
+        <li><strong>Cloudflare:</strong> Global static hosting, edge DNS, D1/KV read-only catalogs, and stateless HTTPS workers.</li>
+        <li><strong>Polar.sh (Merchant of Record):</strong> Handles checkout, VAT/tax compliance, and subscription billing for optional paid plans. AveraField never receives or stores payment card details.</li>
+        <li><strong>Apify Store &amp; GitHub:</strong> Optional third-party distribution platforms governed by their own privacy policies.</li>
+        <li><strong>No sale of personal data:</strong> AveraField does not sell, rent, or broker personal information.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. Your Privacy Rights &amp; Transparency Notice</h2>
+      <p>Under EU/UK GDPR, California CCPA/CPRA, and Vietnam Decree 13/2023/ND-CP (PDPD), you may request information, correction, or removal of any inadvertent personal data or organization domain listing via <a href="https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a> (typically reviewed within 5 business days). This service is not directed at individuals under 16.</p>
+      <p>This document describes technical data handling for transparency and informational purposes only and is not formal legal advice. [LEGAL REVIEW NOTE: Enterprise customers requiring custom DPAs should obtain qualified counsel review.]</p>
+    </section>
+
+    <footer>
+      <span>AveraField · Founded by An Thai · 0% AI runtime · Zero-PII</span>
+      <span><a href="https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/">Docs</a> · <a href="https://af-email-deliverability.pages.dev/privacy">Live Portal Privacy</a></span>
+    </footer>
+  </main>
+</body>
+</html>
