@@ -1,0 +1,6 @@
+ecosystem,slug,name,publisher_org,version,active_installs,rating_5,rating_count,last_updated,days_since_update,ma_acquisition_score,ma_tier,last_snapshot_date,marketplace_url
+vscode,mhutchie.git-graph,Git Graph,mhutchie,1.30.0,15985215,4.93,682,2021-04-05T03:44:22.233Z,2097,99.63,PRIME_MA_TARGET,2027-01-01,https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph
+vscode,njpwerner.autodocstring,autoDocstring - Python Docstring Generator,Nils Werner,0.6.1,18149276,4.91,68,2022-02-15T16:02:27.243Z,1781,99.52,PRIME_MA_TARGET,2027-01-01,https://marketplace.visualstudio.com/items?itemName=njpwerner.autodocstring
+vscode,donjayamanne.githistory,Git History,Don Jayamanne,0.6.20,17717750,4.44,179,2023-03-05T09:33:58.38Z,1398,97.01,PRIME_MA_TARGET,2027-01-01,https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory
+vscode,ms-toolsai.vscode-jupyter-slideshow,Jupyter Slide Show,Microsoft,0.1.6,72628352,5.0,2,2024-04-03T01:45:59.51Z,1003,96.74,PRIME_MA_TARGET,2027-01-01,https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-jupyter-slideshow
+vscode,akamud.vscode-theme-onelight,Atom One Light Theme,Mahmoud Ali,2.3.0,1471018,4.92,36,2022-10-08T14:12:49.043Z,1546,96.56,PRIME_MA_TARGET,2027-01-01,https://marketplace.visualstudio.com/items?itemName=akamud.vscode-theme-onelight

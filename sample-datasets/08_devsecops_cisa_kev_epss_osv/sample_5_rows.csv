@@ -1,0 +1,6 @@
+cve_id,vendor_project,product,vulnerability_name,date_added,due_date,known_ransomware_use,cwes,epss_score,epss_percentile,score_date
+CVE-2026-160777,Halo Service Solutions,HaloPSA,Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability,2026-12-31,2027-01-03,Unknown,CWE-288,0.08548,0.95366,2027-01-01
+CVE-2026-149566,Broadcom,VMware vCenter,Broadcom VMware vCenter OS Command Injection Vulnerability,2026-12-30,2027-01-02,Unknown,CWE-78,0.04528,0.92083,2027-01-01
+CVE-2026-160619,PaperCut,MF,PaperCut MF Deserialization of Untrusted Data Vulnerability,2026-12-30,2027-01-02,Unknown,CWE-502,0.03891,0.90886,2027-01-01
+CVE-2026-13403,Trellix,Trellix HX Console,Trellix HX Console Server-Side Request Forgery Vulnerability,2026-12-30,2027-01-02,Unknown,CWE-918,0.03171,0.88833,2027-01-01
+CVE-2026-94182,PaperCut,PaperCut NG/MF,PaperCut NG/MF Weak Authentication Vulnerability,2026-12-30,2027-01-02,Unknown,CWE-1390,0.01693,0.78607,2027-01-01

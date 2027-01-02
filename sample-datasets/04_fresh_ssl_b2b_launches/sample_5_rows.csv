@@ -1,0 +1,6 @@
+domain,cert_not_before_utc,niche_bucket,sub_industry,intent_score,cms_or_platform,missing_signals,tech_stack,country_hint,currency_hint,ssl_issuer,ttfb_ms,has_meta_description,has_h1,has_json_ld
+uidapearsonnam.online,2027-01-01T17:34:54Z,general_b2b,Commercial SMB Website,75,GoDaddy Builder,Missing SEO Meta Description | Missing Chat/Booking Widget | Missing JSON-LD Schema,GoDaddy Builder | GA4,US,USD,GoDaddy.com,117,False,True,False
+soderblomconsulting.com,2027-01-01T17:31:27Z,ecom_launch,Cleaning / Facility Services,90,WordPress,Missing Meta/TikTok/GTM Pixel | Missing Klaviyo/Email Capture,WordPress | GoDaddy Builder,US,USD,GoDaddy.com,1228,True,True,True
+ignitepossibilities.com,2027-01-01T17:31:26Z,general_b2b,Home / Lifestyle / Pet E-com,75,WordPress,Missing SEO Meta Description | Missing Chat/Booking Widget,WordPress | GA4,US,USD,GoDaddy.com,137,False,False,True
+christkeyentertainment.com,2027-01-01T17:28:42Z,ecom_launch,Real Estate / Accounting,100,Next.js,Missing Meta/TikTok/GTM Pixel | Missing Klaviyo/Email Capture | Missing Product JSON-LD Schema,Next.js,US,USD,GoDaddy.com,599,True,True,False
+ozarktrailcanopyreplacementparts.com,2027-01-01T17:25:10Z,ecom_launch,Home / Lifestyle / Pet E-com,80,Custom HTML/JS,Missing Meta/TikTok/GTM Pixel | Missing Klaviyo/Email Capture,,CA,CAD,SSL Corporation,544,True,True,True

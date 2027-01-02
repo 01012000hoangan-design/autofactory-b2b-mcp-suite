@@ -1,8 +1,8 @@
 {
   "profile": "tabular-data-package",
   "name": "07-saas-pricing-diff-tracker",
-  "title": "AveraField B2B SaaS Pricing & Diff Monitor Sample (20 Rows)",
-  "description": "Deterministic SHA-256 SaaS pricing page snapshots and billing structure flags (free tier, enterprise custom, AI gating) across 20 vendors. 0% personal PII; refreshed 2027-01-02.",
+  "title": "AveraField B2B SaaS Pricing & Diff Monitor Sample (5 Rows)",
+  "description": "Deterministic SHA-256 SaaS pricing page snapshots and billing structure flags (free tier, enterprise custom, AI gating) across 5 vendors. 0% personal PII; refreshed 2027-01-02.",
   "homepage": "https://af-saas-pricing-diff.pages.dev/",
   "created": "2027-01-02",
   "keywords": [
@@ -15,13 +15,13 @@
   "licenses": [
     {
       "name": "other-public-sample",
-      "title": "Free 20-Row Evaluation Sample (Full Nightly Pack via Polar $9/$19)",
+      "title": "Free 5-Row Evaluation Sample (Full Nightly Pack via Polar $9/$19)",
       "path": "https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing"
     }
   ],
   "sources": [
     {
-      "title": "AveraField B2B SaaS Pricing & Diff Monitor Sample (20 Rows)",
+      "title": "AveraField B2B SaaS Pricing & Diff Monitor Sample (5 Rows)",
       "path": "https://af-saas-pricing-diff.pages.dev/"
     },
     {
@@ -40,8 +40,8 @@
   "resources": [
     {
       "profile": "tabular-data-resource",
-      "name": "07_saas_pricing_diff_tracker_sample_20_rows",
-      "path": "sample_20_rows.csv",
+      "name": "07_saas_pricing_diff_tracker_sample_5_rows",
+      "path": "sample_5_rows.csv",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
@@ -74,22 +74,22 @@
           },
           {
             "name": "price_count",
-            "type": "integer",
+            "type": "string",
             "description": "Public non-PII field `price_count` for 07_saas_pricing_diff_tracker"
           },
           {
             "name": "free_tier",
-            "type": "boolean",
+            "type": "string",
             "description": "Public non-PII field `free_tier` for 07_saas_pricing_diff_tracker"
           },
           {
             "name": "enterprise_custom",
-            "type": "boolean",
+            "type": "string",
             "description": "Public non-PII field `enterprise_custom` for 07_saas_pricing_diff_tracker"
           },
           {
             "name": "ai_gated",
-            "type": "boolean",
+            "type": "string",
             "description": "Public non-PII field `ai_gated` for 07_saas_pricing_diff_tracker"
           },
           {

@@ -1,13 +1,13 @@
 {
-  "title": "AveraField Email Deliverability & DNS Auth Audit Sample (20 Rows)",
+  "title": "AveraField Email Deliverability & DNS Auth Audit Sample (5 Rows)",
   "id": "YOUR_KAGGLE_USERNAME/02-email-deliverability-dns-auth",
   "licenses": [
     {
       "name": "other"
     }
   ],
-  "subtitle": "PII-scrubbed 20-row factual sample (email-deliverability / open data)",
-  "description": "Public DNS authentication posture snapshots (SPF lookups, DMARC policy, MTA-STS mode, BIMI, bulk-sender status) across 20 corporate domains.\n\nFull automated dataset & Pro API pricing: https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing\nApify Storefront: https://apify.com/tnha2902\nLive Portal: https://af-email-deliverability.pages.dev/\n\nDisclaimer: Automated technical screening & public registry aggregation only (0% AI runtime; zero legal, medical, financial, or security certification advice). Always verify critical records directly on the authoritative source portal. No personal emails, phone numbers, or individual profile links are included.",
+  "subtitle": "PII-scrubbed 5-row factual sample (email-deliverability / open data)",
+  "description": "Public DNS authentication posture snapshots (SPF lookups, DMARC policy, MTA-STS mode, BIMI, bulk-sender status) across 5 corporate domains.\n\nFull automated dataset & Pro API pricing: https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing\nApify Storefront: https://apify.com/tnha2902\nLive Portal: https://af-email-deliverability.pages.dev/\n\nDisclaimer: Automated technical screening & public registry aggregation only (0% AI runtime; zero legal, medical, financial, or security certification advice). Always verify critical records directly on the authoritative source portal. No personal emails, phone numbers, or individual profile links are included.",
   "keywords": [
     "email-deliverability",
     "dns",
@@ -19,12 +19,12 @@
   ],
   "resources": [
     {
-      "path": "sample_20_rows.csv",
-      "description": "20-row PII-scrubbed CSV sample"
+      "path": "sample_5_rows.csv",
+      "description": "5-row PII-scrubbed CSV sample"
     },
     {
-      "path": "sample_20_rows.jsonl",
-      "description": "20-row PII-scrubbed JSONL sample"
+      "path": "sample_5_rows.jsonl",
+      "description": "5-row PII-scrubbed JSONL sample"
     }
   ]
 }

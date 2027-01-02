@@ -1,13 +1,13 @@
 {
-  "title": "AveraField Vietnam English Equities & Province Merger Sample (20 Rows)",
+  "title": "AveraField Vietnam English Equities & Province Merger Sample (5 Rows)",
   "id": "YOUR_KAGGLE_USERNAME/06-vietnam-english-macro-equities",
   "licenses": [
     {
       "name": "other"
     }
   ],
-  "subtitle": "PII-scrubbed 20-row factual sample (vietnam / open data)",
-  "description": "English-standardized Vietnam equity snapshots (price USD/VND, market cap, valuation, foreign ownership room) and post-merger context (20-row sample).\n\nFull automated dataset & Pro API pricing: https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing\nApify Storefront: https://apify.com/tnha2902\nLive Portal: https://af-vn-english-finance.pages.dev/\n\nDisclaimer: Automated technical screening & public registry aggregation only (0% AI runtime; zero legal, medical, financial, or security certification advice). Always verify critical records directly on the authoritative source portal. No personal emails, phone numbers, or individual profile links are included.",
+  "subtitle": "PII-scrubbed 5-row factual sample (vietnam / open data)",
+  "description": "English-standardized Vietnam equity snapshots (price USD/VND, market cap, valuation, foreign ownership room) and post-merger context (5-row free sample).\n\nFull automated dataset & Pro API pricing: https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing\nApify Storefront: https://apify.com/tnha2902\nLive Portal: https://af-vn-english-finance.pages.dev/\n\nDisclaimer: Automated technical screening & public registry aggregation only (0% AI runtime; zero legal, medical, financial, or security certification advice). Always verify critical records directly on the authoritative source portal. No personal emails, phone numbers, or individual profile links are included.",
   "keywords": [
     "vietnam",
     "finance",
@@ -18,12 +18,12 @@
   ],
   "resources": [
     {
-      "path": "sample_20_rows.csv",
-      "description": "20-row PII-scrubbed CSV sample"
+      "path": "sample_5_rows.csv",
+      "description": "5-row PII-scrubbed CSV sample"
     },
     {
-      "path": "sample_20_rows.jsonl",
-      "description": "20-row PII-scrubbed JSONL sample"
+      "path": "sample_5_rows.jsonl",
+      "description": "5-row PII-scrubbed JSONL sample"
     }
   ]
 }

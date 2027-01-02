@@ -1,0 +1,6 @@
+symbol,exchange,isin,company_name_en,icb_sector_en,is_vn100,trading_date,close_vnd,close_usd,change_pct,market_cap_usd,pe_ttm,pb_current,roe_pct,dividend_yield_pct,foreign_ownership_pct,foreign_limit_pct
+VIC,HOSE,VN000000VIC9,VINGROUP Joint Stock Company,Financials,1,2026-12-31,246800.0,9.4198,0.73,73118611095.0,44.54,9.92,24.03,0.0,2.74,48.02
+VHM,HOSE,VN000000VHM0,Vinhomes Joint Stock Company,Financials,1,2026-12-31,48600.0,1.855,0.0,15238184992.0,4.04,1.39,36.64,6.11,6.26,50.0
+VCB,HOSE,VN000000VCB4,Joint Stock Commercial Bank For Foreign Trade of Viet Nam,Financials,1,2026-12-31,45250.0,1.7271,2.03,14431080076.0,9.07,1.49,17.61,1.99,19.57,30.0
+CTG,HOSE,VN000000CTG7,Viet Nam Joint Stock Commercial Bank for Industry and Trade,Financials,1,2026-12-31,27750.0,1.0592,0.0,8226439453.0,5.06,1.05,22.5,2.74,24.68,30.0
+BID,HOSE,VN000000BID9,Joint Stock Commercial Bank for Investment and Development of Vietnam,Financials,1,2026-12-31,23150.0,0.8836,0.43,8107341620.0,6.13,1.08,18.54,3.03,17.12,30.0

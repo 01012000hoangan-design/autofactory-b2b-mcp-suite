@@ -1,8 +1,8 @@
 {
   "profile": "tabular-data-package",
   "name": "03-eu-eaa-wcag22-audits",
-  "title": "AveraField EU EAA & WCAG 2.2 DOM Screening Sample (20 Rows)",
-  "description": "Automated DOM accessibility risk screening indicators for 20 European domains under WCAG 2.2 / EN 301 549 / EAA. 0% personal PII; refreshed 2027-01-02.",
+  "title": "AveraField EU EAA & WCAG 2.2 DOM Screening Sample (5 Rows)",
+  "description": "Automated DOM accessibility risk screening indicators for 5 European domains under WCAG 2.2 / EN 301 549 / EAA. 0% personal PII; refreshed 2027-01-02.",
   "homepage": "https://af-eu-eaa-wcag.pages.dev/",
   "created": "2027-01-02",
   "keywords": [
@@ -16,13 +16,13 @@
   "licenses": [
     {
       "name": "other-public-sample",
-      "title": "Free 20-Row Evaluation Sample (Full Nightly Pack via Polar $9/$19)",
+      "title": "Free 5-Row Evaluation Sample (Full Nightly Pack via Polar $9/$19)",
       "path": "https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing"
     }
   ],
   "sources": [
     {
-      "title": "AveraField EU EAA & WCAG 2.2 DOM Screening Sample (20 Rows)",
+      "title": "AveraField EU EAA & WCAG 2.2 DOM Screening Sample (5 Rows)",
       "path": "https://af-eu-eaa-wcag.pages.dev/"
     },
     {
@@ -41,8 +41,8 @@
   "resources": [
     {
       "profile": "tabular-data-resource",
-      "name": "03_eu_eaa_wcag22_audits_sample_20_rows",
-      "path": "sample_20_rows.csv",
+      "name": "03_eu_eaa_wcag22_audits_sample_5_rows",
+      "path": "sample_5_rows.csv",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",

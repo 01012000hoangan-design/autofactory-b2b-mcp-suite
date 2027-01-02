@@ -1,8 +1,8 @@
 {
   "profile": "tabular-data-package",
   "name": "05-plugin-extension-ma-radar",
-  "title": "AveraField Plugin & Extension M&A Velocity Radar Sample (20 Rows)",
-  "description": "Public marketplace telemetry for 20 high-install WordPress, VS Code, and Open VSX plugins/extensions flagged by staleness and M&A score. 0% personal PII; refreshed 2027-01-02.",
+  "title": "AveraField Plugin & Extension M&A Velocity Radar Sample (5 Rows)",
+  "description": "Public marketplace telemetry for 5 high-install WordPress, VS Code, and Open VSX plugins/extensions flagged by staleness and M&A score. 0% personal PII; refreshed 2027-01-02.",
   "homepage": "https://af-plugin-ma-radar.pages.dev/",
   "created": "2027-01-02",
   "keywords": [
@@ -16,13 +16,13 @@
   "licenses": [
     {
       "name": "other-public-sample",
-      "title": "Free 20-Row Evaluation Sample (Full Nightly Pack via Polar $9/$19)",
+      "title": "Free 5-Row Evaluation Sample (Full Nightly Pack via Polar $9/$19)",
       "path": "https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing"
     }
   ],
   "sources": [
     {
-      "title": "AveraField Plugin & Extension M&A Velocity Radar Sample (20 Rows)",
+      "title": "AveraField Plugin & Extension M&A Velocity Radar Sample (5 Rows)",
       "path": "https://af-plugin-ma-radar.pages.dev/"
     },
     {
@@ -41,8 +41,8 @@
   "resources": [
     {
       "profile": "tabular-data-resource",
-      "name": "05_plugin_extension_ma_radar_sample_20_rows",
-      "path": "sample_20_rows.csv",
+      "name": "05_plugin_extension_ma_radar_sample_5_rows",
+      "path": "sample_5_rows.csv",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",

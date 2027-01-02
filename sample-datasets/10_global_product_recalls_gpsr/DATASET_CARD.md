@@ -1,6 +1,6 @@
 ---
 license: other
-pretty_name: "AveraField Global Product Recalls (CPSC / FDA / EU GPSR) Sample (20 Rows)"
+pretty_name: "AveraField Global Product Recalls (CPSC / FDA / EU GPSR) Sample (5 Rows)"
 tags:
 - product-safety
 - recalls
@@ -14,20 +14,20 @@ task_categories:
 - tabular-classification
 ---
 
-# AveraField Global Product Recalls (CPSC / FDA / EU GPSR) Sample (20 Rows)
+# AveraField Global Product Recalls (CPSC / FDA / EU GPSR) Sample (5 Rows)
 
-> **Snapshot date:** `2027-01-02` | **Sample size:** `20 rows` (`.csv` & `.jsonl`) | **Runtime:** `0% AI` deterministic public registry aggregation | **Privacy:** `0% PII` (public corporate/registry records only)
+> **Snapshot date:** `2027-01-02` | **Sample size:** `5 rows` (`.csv` & `.jsonl`, full dataset unlocked via Polar `$9`/`$19`) | **Runtime:** `0% AI` deterministic public registry aggregation | **Privacy:** `0% PII` (public corporate/registry records only)
 
 ## Summary
 
-Normalized Critical/High product recall records across US CPSC, EU Safety Gate (GPSR), and openFDA (20-row sample).
+Normalized Critical/High product recall records across US CPSC, EU Safety Gate (GPSR), and openFDA (5-row free sample).
 
-This mirror contains a strictly **PII-scrubbed 20-row public sample** suitable for schema evaluation, data-pipeline testing, and AI agent integration demos. Zero personal emails, phone numbers, or individual social profile links are included.
+This mirror contains a strictly **PII-scrubbed 5-row public sample** suitable for schema evaluation, data-pipeline testing, and AI agent integration demos. Zero personal emails, phone numbers, or individual social profile links are included.
 
 ## Files
 
-- `sample_20_rows.csv` — UTF-8 CSV (header + 20 rows)
-- `sample_20_rows.jsonl` — UTF-8 JSON Lines (20 objects)
+- `sample_5_rows.csv` — UTF-8 CSV (header + 5 rows)
+- `sample_5_rows.jsonl` — UTF-8 JSON Lines (5 objects)
 - `DATASET_CARD.md` — Hugging Face / Kaggle compatible dataset card
 - `datapackage.json` — Frictionless Data Tabular Data Package descriptor
 - `dataset-metadata.json` — Ready-to-upload Kaggle dataset metadata template

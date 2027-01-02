@@ -1,8 +1,8 @@
 {
   "profile": "tabular-data-package",
   "name": "04-fresh-ssl-b2b-launches",
-  "title": "AveraField Fresh SSL B2B Tech Launches Sample (20 Rows)",
-  "description": "Newly observed B2B domains from public Certificate Transparency logs with CMS/platform, SSL issuer, intent score, and missing growth signals (zero PII). 0% personal PII; refreshed 2027-01-02.",
+  "title": "AveraField Fresh SSL B2B Tech Launches Sample (5 Rows)",
+  "description": "Newly observed B2B domains from public Certificate Transparency logs with CMS/platform, SSL issuer, intent score, and missing growth signals (5-row free sample, zero PII). 0% personal PII; refreshed 2027-01-02.",
   "homepage": "https://af-b2b-newsite-feed.pages.dev/",
   "created": "2027-01-02",
   "keywords": [
@@ -16,13 +16,13 @@
   "licenses": [
     {
       "name": "other-public-sample",
-      "title": "Free 20-Row Evaluation Sample (Full Nightly Pack via Polar $9/$19)",
+      "title": "Free 5-Row Evaluation Sample (Full Nightly Pack via Polar $9/$19)",
       "path": "https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/#pricing"
     }
   ],
   "sources": [
     {
-      "title": "AveraField Fresh SSL B2B Tech Launches Sample (20 Rows)",
+      "title": "AveraField Fresh SSL B2B Tech Launches Sample (5 Rows)",
       "path": "https://af-b2b-newsite-feed.pages.dev/"
     },
     {
@@ -41,8 +41,8 @@
   "resources": [
     {
       "profile": "tabular-data-resource",
-      "name": "04_fresh_ssl_b2b_launches_sample_20_rows",
-      "path": "sample_20_rows.csv",
+      "name": "04_fresh_ssl_b2b_launches_sample_5_rows",
+      "path": "sample_5_rows.csv",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
