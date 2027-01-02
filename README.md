@@ -10,6 +10,13 @@ This repository contains **only** the lightweight public MCP bridge (`src/index.
 **Docs & Discovery Hub:** https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/  
 **Quick Clone:** `git clone https://github.com/01012000hoangan-design/autofactory-b2b-mcp-suite.git`
 
+## Live Spearhead Preview Cards (Click Any Card for the Free 3-Second Web Scanner)
+
+| `#01` AveraField · Capital (SEC Form D) | `#02` AveraField · MailAuth (SPF/DMARC/TLS) | `#04` AveraField · LaunchRadar (Fresh SSL B2B) |
+| :---: | :---: | :---: |
+| [![AveraField Capital — Free 3s Domain Check](https://af-b2b-funding-tenders-geo.pages.dev/social-card.png)](https://af-b2b-funding-tenders-geo.pages.dev/) | [![AveraField MailAuth — Free 3s DNS Check](https://af-email-deliverability.pages.dev/social-card.png)](https://af-email-deliverability.pages.dev/) | [![AveraField LaunchRadar — Free 3s Tech Check](https://af-b2b-newsite-feed.pages.dev/social-card.png)](https://af-b2b-newsite-feed.pages.dev/) |
+| [Open 3s Scanner & 5-Row Sheet →](https://af-b2b-funding-tenders-geo.pages.dev/) | [Open 3s DNS Check & 5-Row Sheet →](https://af-email-deliverability.pages.dev/) | [Open 3s Tech Check & 5-Row Sheet →](https://af-b2b-newsite-feed.pages.dev/) |
+
 ## 📥 No-Code Self-Serve B2B Excel / CSV Downloads (10 Live Portals — Free Sample, $9 Pass & $19/mo Pro)
 
 No Apify account, CLI, or coding required — open any portal below to download a **free 5-row Excel-ready `.CSV` sample** (UTF-8 BOM) or filter and export the **full nightly Excel/CSV dataset (`4,505+` total rows across 10 packs)** directly in your browser or Google Sheets (`=AUTOFACTORY_PRO_CSV("01")`).
