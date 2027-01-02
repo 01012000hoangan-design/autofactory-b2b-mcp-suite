@@ -1,5 +1,5 @@
 /**
- * AutoFactory B2B Node.js Quickstart (native fetch, zero dependencies, Node 18+).
+ * AveraField B2B Node.js Quickstart (native fetch, zero dependencies, Node 18+).
  *
  * Demonstrates:
  * 1. Calling free Cloudflare Edge REST endpoints (#02, #08, #09, #10; plus #06 health/demo check).
@@ -12,7 +12,7 @@
  *   node examples/quickstart_node.mjs
  */
 
-const USER_AGENT = 'AutoFactory-Quickstart-Node/1.2';
+const USER_AGENT = 'AveraField-Quickstart-Node/1.2';
 const EXPORT_BASE = 'https://vn-english-api-mcp.autofactory-radar.workers.dev';
 const POLAR_STARTER_URL = 'https://buy.polar.sh/polar_cl_rQImyPeaS9CceFjGwR7A2sxceInkj5x5bl31o0mfstM';
 const POLAR_PRO_URL = 'https://buy.polar.sh/polar_cl_nyWuV41GgVujCiKq6FncxJXaJaLvDRM8f29p51y6Lli';

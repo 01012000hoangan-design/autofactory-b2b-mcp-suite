@@ -163,7 +163,7 @@ jobs:
                   headers={
                       "Content-Type": "application/json",
                       "Authorization": f"Bearer {apify_token}",
-                      "User-Agent": "AutoFactory-GH-Actions/1.0",
+                      "User-Agent": "AveraField-GH-Actions/1.0",
                   },
                   method="POST",
               )
@@ -184,7 +184,7 @@ jobs:
                   data=json.dumps({"packages": packages}).encode("utf-8"),
                   headers={
                       "Content-Type": "application/json",
-                      "User-Agent": "AutoFactory-GH-Actions/1.0",
+                      "User-Agent": "AveraField-GH-Actions/1.0",
                   },
                   method="POST",
               )

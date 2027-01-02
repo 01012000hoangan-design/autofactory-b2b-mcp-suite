@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * AutoFactory B2B MCP Suite CLI (zero external dependencies, Node 18+).
+ * AveraField B2B MCP Suite CLI (zero external dependencies, Node 18+).
  */
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";

@@ -1,4 +1,4 @@
-"""CLI entrypoint for the zero-dependency AutoFactory B2B Python SDK."""
+"""CLI entrypoint for the zero-dependency AveraField B2B Python SDK."""
 
 from __future__ import annotations
 
@@ -26,7 +26,7 @@ def build_mcp_config() -> dict:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         prog="autofactory-b2b",
-        description=f"AutoFactory B2B MCP Suite Python CLI v{__version__} (zero-dep, 0% AI)",
+        description=f"AveraField B2B MCP Suite Python CLI v{__version__} (zero-dep, 0% AI)",
     )
     parser.add_argument("--smoke-test", action="store_true", help="Verify /health on all 5 Edge MCP APIs")
     parser.add_argument("--print-config", action="store_true", help="Print remote Streamable HTTP mcpServers JSON")

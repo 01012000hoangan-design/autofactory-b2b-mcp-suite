@@ -2,7 +2,7 @@
 /**
  * Minimal zero-dependency stdio-to-HTTP JSON-RPC 2.0 MCP forwarder.
  * Contains zero backend scraping or scoring logic; forwards strictly to
- * public allowlisted AutoFactory MCP endpoints.
+ * public allowlisted AveraField MCP endpoints.
  */
 import readline from "node:readline";
 

@@ -130,12 +130,12 @@ runs:
 
         if not packages:
             set_output("flagged_count", "0")
-            write_summary("### AutoFactory KEV/OSV Gate\nNo dependencies found in `package.json` or `requirements.txt`.")
+            write_summary("### AveraField KEV/OSV Gate\nNo dependencies found in `package.json` or `requirements.txt`.")
             sys.exit(0)
 
         headers = {
             "Content-Type": "application/json",
-            "User-Agent": "AutoFactory-Marketplace-Action/1.1.0",
+            "User-Agent": "AveraField-Marketplace-Action/1.1.0",
         }
         if license_key:
             headers["X-License-Key"] = license_key
@@ -151,13 +151,13 @@ runs:
                 payload = json.loads(resp.read().decode("utf-8", errors="replace"))
         except urllib.error.HTTPError as exc:
             set_output("flagged_count", "0")
-            write_summary(f"### AutoFactory KEV/OSV Gate\nAPI returned HTTP {exc.code}.")
+            write_summary(f"### AveraField KEV/OSV Gate\nAPI returned HTTP {exc.code}.")
             sys.exit(1)
 
         results = payload.get("results", []) if isinstance(payload, dict) else []
         flagged = []
         lines = [
-            "### AutoFactory DevSecOps Gate (CISA KEV + FIRST EPSS + OSV.dev + SPDX)",
+            "### AveraField DevSecOps Gate (CISA KEV + FIRST EPSS + OSV.dev + SPDX)",
             f"- **Packages scanned**: `{len(packages)}` | **Results**: `{len(results)}`",
             "",
             "| Ecosystem | Package | Latest | Severity | Vulns | License Risk | Fixed Hints |",

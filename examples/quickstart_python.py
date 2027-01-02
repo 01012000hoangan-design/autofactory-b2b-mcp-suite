@@ -19,7 +19,7 @@ import urllib.parse
 import urllib.request
 from typing import Any
 
-USER_AGENT = "AutoFactory-Quickstart-Python/1.2"
+USER_AGENT = "AveraField-Quickstart-Python/1.2"
 TIMEOUT_SEC = 15
 
 EXPORT_BASE = "https://vn-english-api-mcp.autofactory-radar.workers.dev"

@@ -1,4 +1,4 @@
-"""Zero-dependency Python SDK for AutoFactory B2B MCP & Cloudflare Edge APIs."""
+"""Zero-dependency Python SDK for AveraField B2B MCP & Cloudflare Edge APIs."""
 
 from __future__ import annotations
 
@@ -62,7 +62,7 @@ def audit_packages(
 
 
 def health_check(timeout: int = 15) -> Dict[str, bool]:
-    """Check /health across all 5 AutoFactory Cloudflare Edge MCP services."""
+    """Check /health across all 5 AveraField Cloudflare Edge MCP services."""
     status: Dict[str, bool] = {}
     for key, base in ENDPOINTS.items():
         try:

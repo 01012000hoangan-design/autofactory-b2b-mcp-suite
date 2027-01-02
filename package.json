@@ -1,7 +1,7 @@
 {
   "name": "autofactory-b2b-mcp-suite",
   "version": "1.2.1",
-  "description": "Lightweight stdio-to-HTTP MCP bridge and CLI for AutoFactory public B2B compliance, cybersecurity, procurement, and financial data APIs.",
+  "description": "Lightweight stdio-to-HTTP MCP bridge and CLI for AveraField public B2B compliance, cybersecurity, procurement, and financial data APIs.",
   "type": "module",
   "license": "MIT",
   "homepage": "https://01012000hoangan-design.github.io/autofactory-b2b-mcp-suite/",

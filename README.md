@@ -1,6 +1,6 @@
 # AveraField B2B MCP & Automation Suite (Public Connector)
 
-[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/01012000hoangan-design/autofactory-b2b-mcp-suite) [![AutoFactory B2B MCP Suite on Glama](https://glama.ai/mcp/connectors/io.github.01012000hoangan-design/autofactory-b2b-mcp-suite/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.01012000hoangan-design/autofactory-b2b-mcp-suite)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/01012000hoangan-design/autofactory-b2b-mcp-suite) [![AveraField B2B MCP Suite on Glama](https://glama.ai/mcp/connectors/io.github.01012000hoangan-design/autofactory-b2b-mcp-suite/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.01012000hoangan-design/autofactory-b2b-mcp-suite)
 
 > Zero-AI, deterministic, publicly sourced B2B compliance, cybersecurity, procurement, and financial data **MCP servers**, **15 Apify Store Actors** (`12` Core + `3` High-Ticket Bundles), **10 live interactive web portals**, **12 n8n workflow templates**, **Google Sheets custom functions**, **GitHub Actions CI/CD gate**, and **Python/Node.js quickstarts** — published by [`tnha2902`](https://apify.com/tnha2902).
 
@@ -20,6 +20,10 @@ This repository contains **only** the lightweight public MCP bridge (`src/index.
 ## 📥 No-Code Self-Serve B2B Excel / CSV Downloads (10 Live Portals — Free Sample, $9 Pass & $19/mo Pro)
 
 No Apify account, CLI, or coding required — open any portal below to download a **free 5-row Excel-ready `.CSV` sample** (UTF-8 BOM) or filter and export the **full nightly Excel/CSV dataset (`4,505+` total rows across 10 packs)** directly in your browser or Google Sheets (`=AUTOFACTORY_PRO_CSV("01")`).
+
+```excel
+=IMPORTDATA("https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=01&mode=free")
+```
 
 > **Unlock All 10 Nightly Full Excel/CSV Packs + Bulk API & MCP Limits:**  
 > **[⚡ Try $9 One-Time Starter Pass (7 Days, 50 Uses, No Auto-Renew) →](https://buy.polar.sh/polar_cl_rQImyPeaS9CceFjGwR7A2sxceInkj5x5bl31o0mfstM)** · **[💳 Subscribe $19/mo Pro All-Access (Unlimited) →](https://buy.polar.sh/polar_cl_nyWuV41GgVujCiKq6FncxJXaJaLvDRM8f29p51y6Lli)** · [Full Pricing Table](./PRICING.md)  
