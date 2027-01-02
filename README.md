@@ -1,5 +1,7 @@
 # AutoFactory B2B MCP & Automation Suite (Public Connector)
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/01012000hoangan-design/autofactory-b2b-mcp-suite) [![AutoFactory B2B MCP Suite on Glama](https://glama.ai/mcp/connectors/io.github.01012000hoangan-design/autofactory-b2b-mcp-suite/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.01012000hoangan-design/autofactory-b2b-mcp-suite)
+
 > Zero-AI, deterministic, publicly sourced B2B compliance, cybersecurity, procurement, and financial data **MCP servers**, **15 Apify Store Actors** (`12` Core + `3` High-Ticket Bundles), **10 live interactive web portals**, **12 n8n workflow templates**, **Google Sheets custom functions**, **GitHub Actions CI/CD gate**, and **Python/Node.js quickstarts** — published by [`tnha2902`](https://apify.com/tnha2902).
 
 This repository contains **only** the lightweight public MCP bridge (`src/index.mjs`), directory metadata (`glama.json`, `smithery.yaml`, `server.json`), importable automation kits, and OpenAPI 3.1.0 specs. All data processing runs server-side on Cloudflare Workers and Apify Store.
