@@ -1,10 +1,10 @@
 {
   "profile": "tabular-data-package",
   "name": "06-vietnam-english-macro-equities",
-  "title": "AutoFactory Vietnam English Equities & Province Merger Sample (20 Rows)",
-  "description": "English-standardized Vietnam equity snapshots (price USD/VND, market cap, valuation, foreign ownership room) and post-merger context (20-row sample). 0% personal PII; refreshed 2027-01-01.",
+  "title": "AveraField Vietnam English Equities & Province Merger Sample (20 Rows)",
+  "description": "English-standardized Vietnam equity snapshots (price USD/VND, market cap, valuation, foreign ownership room) and post-merger context (20-row sample). 0% personal PII; refreshed 2027-01-02.",
   "homepage": "https://af-vn-english-finance.pages.dev/",
-  "created": "2027-01-01",
+  "created": "2027-01-02",
   "keywords": [
     "vietnam",
     "finance",
@@ -22,7 +22,7 @@
   ],
   "sources": [
     {
-      "title": "AutoFactory Vietnam English Equities & Province Merger Sample (20 Rows)",
+      "title": "AveraField Vietnam English Equities & Province Merger Sample (20 Rows)",
       "path": "https://af-vn-english-finance.pages.dev/"
     },
     {

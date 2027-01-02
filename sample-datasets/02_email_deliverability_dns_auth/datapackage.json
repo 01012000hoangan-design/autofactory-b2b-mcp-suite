@@ -1,10 +1,10 @@
 {
   "profile": "tabular-data-package",
   "name": "02-email-deliverability-dns-auth",
-  "title": "AutoFactory Email Deliverability & DNS Auth Audit Sample (20 Rows)",
-  "description": "Public DNS authentication posture snapshots (SPF lookups, DMARC policy, MTA-STS mode, BIMI, bulk-sender status) across 20 corporate domains. 0% personal PII; refreshed 2027-01-01.",
+  "title": "AveraField Email Deliverability & DNS Auth Audit Sample (20 Rows)",
+  "description": "Public DNS authentication posture snapshots (SPF lookups, DMARC policy, MTA-STS mode, BIMI, bulk-sender status) across 20 corporate domains. 0% personal PII; refreshed 2027-01-02.",
   "homepage": "https://af-email-deliverability.pages.dev/",
-  "created": "2027-01-01",
+  "created": "2027-01-02",
   "keywords": [
     "email-deliverability",
     "dns",
@@ -23,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "AutoFactory Email Deliverability & DNS Auth Audit Sample (20 Rows)",
+      "title": "AveraField Email Deliverability & DNS Auth Audit Sample (20 Rows)",
       "path": "https://af-email-deliverability.pages.dev/"
     },
     {

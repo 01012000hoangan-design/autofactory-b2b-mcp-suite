@@ -1,6 +1,6 @@
 ---
 license: other
-pretty_name: "AutoFactory Global Product Recalls (CPSC / FDA / EU GPSR) Sample (20 Rows)"
+pretty_name: "AveraField Global Product Recalls (CPSC / FDA / EU GPSR) Sample (20 Rows)"
 tags:
 - product-safety
 - recalls
@@ -14,9 +14,9 @@ task_categories:
 - tabular-classification
 ---
 
-# AutoFactory Global Product Recalls (CPSC / FDA / EU GPSR) Sample (20 Rows)
+# AveraField Global Product Recalls (CPSC / FDA / EU GPSR) Sample (20 Rows)
 
-> **Snapshot date:** `2027-01-01` | **Sample size:** `20 rows` (`.csv` & `.jsonl`) | **Runtime:** `0% AI` deterministic public registry aggregation | **Privacy:** `0% PII` (public corporate/registry records only)
+> **Snapshot date:** `2027-01-02` | **Sample size:** `20 rows` (`.csv` & `.jsonl`) | **Runtime:** `0% AI` deterministic public registry aggregation | **Privacy:** `0% PII` (public corporate/registry records only)
 
 ## Summary
 

@@ -1,10 +1,10 @@
 {
   "profile": "tabular-data-package",
   "name": "07-saas-pricing-diff-tracker",
-  "title": "AutoFactory B2B SaaS Pricing & Diff Monitor Sample (20 Rows)",
-  "description": "Deterministic SHA-256 SaaS pricing page snapshots and billing structure flags (free tier, enterprise custom, AI gating) across 20 vendors. 0% personal PII; refreshed 2027-01-01.",
+  "title": "AveraField B2B SaaS Pricing & Diff Monitor Sample (20 Rows)",
+  "description": "Deterministic SHA-256 SaaS pricing page snapshots and billing structure flags (free tier, enterprise custom, AI gating) across 20 vendors. 0% personal PII; refreshed 2027-01-02.",
   "homepage": "https://af-saas-pricing-diff.pages.dev/",
-  "created": "2027-01-01",
+  "created": "2027-01-02",
   "keywords": [
     "saas",
     "pricing",
@@ -21,7 +21,7 @@
   ],
   "sources": [
     {
-      "title": "AutoFactory B2B SaaS Pricing & Diff Monitor Sample (20 Rows)",
+      "title": "AveraField B2B SaaS Pricing & Diff Monitor Sample (20 Rows)",
       "path": "https://af-saas-pricing-diff.pages.dev/"
     },
     {

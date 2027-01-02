@@ -1,10 +1,10 @@
 {
   "profile": "tabular-data-package",
   "name": "05-plugin-extension-ma-radar",
-  "title": "AutoFactory Plugin & Extension M&A Velocity Radar Sample (20 Rows)",
-  "description": "Public marketplace telemetry for 20 high-install WordPress, VS Code, and Open VSX plugins/extensions flagged by staleness and M&A score. 0% personal PII; refreshed 2027-01-01.",
+  "title": "AveraField Plugin & Extension M&A Velocity Radar Sample (20 Rows)",
+  "description": "Public marketplace telemetry for 20 high-install WordPress, VS Code, and Open VSX plugins/extensions flagged by staleness and M&A score. 0% personal PII; refreshed 2027-01-02.",
   "homepage": "https://af-plugin-ma-radar.pages.dev/",
-  "created": "2027-01-01",
+  "created": "2027-01-02",
   "keywords": [
     "wordpress",
     "vscode",
@@ -22,7 +22,7 @@
   ],
   "sources": [
     {
-      "title": "AutoFactory Plugin & Extension M&A Velocity Radar Sample (20 Rows)",
+      "title": "AveraField Plugin & Extension M&A Velocity Radar Sample (20 Rows)",
       "path": "https://af-plugin-ma-radar.pages.dev/"
     },
     {

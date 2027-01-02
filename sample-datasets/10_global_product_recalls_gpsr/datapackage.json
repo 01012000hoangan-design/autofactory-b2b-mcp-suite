@@ -1,10 +1,10 @@
 {
   "profile": "tabular-data-package",
   "name": "10-global-product-recalls-gpsr",
-  "title": "AutoFactory Global Product Recalls (CPSC / FDA / EU GPSR) Sample (20 Rows)",
-  "description": "Normalized Critical/High product recall records across US CPSC, EU Safety Gate (GPSR), and openFDA (20-row sample). 0% personal PII; refreshed 2027-01-01.",
+  "title": "AveraField Global Product Recalls (CPSC / FDA / EU GPSR) Sample (20 Rows)",
+  "description": "Normalized Critical/High product recall records across US CPSC, EU Safety Gate (GPSR), and openFDA (20-row sample). 0% personal PII; refreshed 2027-01-02.",
   "homepage": "https://af-global-recalls-gpsr.pages.dev/",
-  "created": "2027-01-01",
+  "created": "2027-01-02",
   "keywords": [
     "product-safety",
     "recalls",
@@ -22,7 +22,7 @@
   ],
   "sources": [
     {
-      "title": "AutoFactory Global Product Recalls (CPSC / FDA / EU GPSR) Sample (20 Rows)",
+      "title": "AveraField Global Product Recalls (CPSC / FDA / EU GPSR) Sample (20 Rows)",
       "path": "https://af-global-recalls-gpsr.pages.dev/"
     },
     {

@@ -1,6 +1,6 @@
 ---
 license: other
-pretty_name: "AutoFactory Fresh SSL B2B Tech Launches Sample (20 Rows)"
+pretty_name: "AveraField Fresh SSL B2B Tech Launches Sample (20 Rows)"
 tags:
 - b2b
 - ssl
@@ -14,9 +14,9 @@ task_categories:
 - tabular-classification
 ---
 
-# AutoFactory Fresh SSL B2B Tech Launches Sample (20 Rows)
+# AveraField Fresh SSL B2B Tech Launches Sample (20 Rows)
 
-> **Snapshot date:** `2027-01-01` | **Sample size:** `20 rows` (`.csv` & `.jsonl`) | **Runtime:** `0% AI` deterministic public registry aggregation | **Privacy:** `0% PII` (public corporate/registry records only)
+> **Snapshot date:** `2027-01-02` | **Sample size:** `20 rows` (`.csv` & `.jsonl`) | **Runtime:** `0% AI` deterministic public registry aggregation | **Privacy:** `0% PII` (public corporate/registry records only)
 
 ## Summary
 

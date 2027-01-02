@@ -1,10 +1,10 @@
 {
   "profile": "tabular-data-package",
   "name": "09-global-tenders-us-recompetes",
-  "title": "AutoFactory Global Tenders & US Federal Recompetes Sample (20 Rows)",
-  "description": "Combined 20-row sample of expiring USASpending federal contract recompetes and World Bank public procurement notices. 0% personal PII; refreshed 2027-01-01.",
+  "title": "AveraField Global Tenders & US Federal Recompetes Sample (20 Rows)",
+  "description": "Combined 20-row sample of expiring USASpending federal contract recompetes and World Bank public procurement notices. 0% personal PII; refreshed 2027-01-02.",
   "homepage": "https://af-global-tenders.pages.dev/",
-  "created": "2027-01-01",
+  "created": "2027-01-02",
   "keywords": [
     "procurement",
     "tenders",
@@ -22,7 +22,7 @@
   ],
   "sources": [
     {
-      "title": "AutoFactory Global Tenders & US Federal Recompetes Sample (20 Rows)",
+      "title": "AveraField Global Tenders & US Federal Recompetes Sample (20 Rows)",
       "path": "https://af-global-tenders.pages.dev/"
     },
     {

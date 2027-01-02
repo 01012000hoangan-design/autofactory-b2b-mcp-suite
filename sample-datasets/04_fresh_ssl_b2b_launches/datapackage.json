@@ -1,10 +1,10 @@
 {
   "profile": "tabular-data-package",
   "name": "04-fresh-ssl-b2b-launches",
-  "title": "AutoFactory Fresh SSL B2B Tech Launches Sample (20 Rows)",
-  "description": "Newly observed B2B domains from public Certificate Transparency logs with CMS/platform, SSL issuer, intent score, and missing growth signals (zero PII). 0% personal PII; refreshed 2027-01-01.",
+  "title": "AveraField Fresh SSL B2B Tech Launches Sample (20 Rows)",
+  "description": "Newly observed B2B domains from public Certificate Transparency logs with CMS/platform, SSL issuer, intent score, and missing growth signals (zero PII). 0% personal PII; refreshed 2027-01-02.",
   "homepage": "https://af-b2b-newsite-feed.pages.dev/",
-  "created": "2027-01-01",
+  "created": "2027-01-02",
   "keywords": [
     "b2b",
     "ssl",
@@ -22,7 +22,7 @@
   ],
   "sources": [
     {
-      "title": "AutoFactory Fresh SSL B2B Tech Launches Sample (20 Rows)",
+      "title": "AveraField Fresh SSL B2B Tech Launches Sample (20 Rows)",
       "path": "https://af-b2b-newsite-feed.pages.dev/"
     },
     {

@@ -1,10 +1,10 @@
 {
   "profile": "tabular-data-package",
   "name": "08-devsecops-cisa-kev-epss-osv",
-  "title": "AutoFactory DevSecOps CISA KEV + EPSS Risk Sample (20 Rows)",
-  "description": "Top 20 CISA Known Exploited Vulnerabilities joined with FIRST.org EPSS exploitation probabilities and due dates. 0% personal PII; refreshed 2027-01-01.",
+  "title": "AveraField DevSecOps CISA KEV + EPSS Risk Sample (20 Rows)",
+  "description": "Top 20 CISA Known Exploited Vulnerabilities joined with FIRST.org EPSS exploitation probabilities and due dates. 0% personal PII; refreshed 2027-01-02.",
   "homepage": "https://af-devsecops-kev-osv.pages.dev/",
-  "created": "2027-01-01",
+  "created": "2027-01-02",
   "keywords": [
     "cybersecurity",
     "cve",
@@ -22,7 +22,7 @@
   ],
   "sources": [
     {
-      "title": "AutoFactory DevSecOps CISA KEV + EPSS Risk Sample (20 Rows)",
+      "title": "AveraField DevSecOps CISA KEV + EPSS Risk Sample (20 Rows)",
       "path": "https://af-devsecops-kev-osv.pages.dev/"
     },
     {

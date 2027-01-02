@@ -1,6 +1,6 @@
 ---
 license: other
-pretty_name: "AutoFactory B2B SEC Form D & EU TED Tenders Sample (20 Rows)"
+pretty_name: "AveraField B2B SEC Form D & EU TED Tenders Sample (20 Rows)"
 tags:
 - b2b
 - sec-form-d
@@ -14,13 +14,13 @@ task_categories:
 - tabular-classification
 ---
 
-# AutoFactory B2B SEC Form D & EU TED Tenders Sample (20 Rows)
+# AveraField B2B SEC Form D & EU TED Tenders Sample (20 Rows)
 
-> **Snapshot date:** `2027-01-01` | **Sample size:** `20 rows` (`.csv` & `.jsonl`) | **Runtime:** `0% AI` deterministic public registry aggregation | **Privacy:** `0% PII` (public corporate/registry records only)
+> **Snapshot date:** `2027-01-02` | **Sample size:** `20 rows` (`.csv` & `.jsonl`) | **Runtime:** `0% AI` deterministic public registry aggregation | **Privacy:** `0% PII` (public corporate/registry records only)
 
 ## Summary
 
-Non-PII corporate SEC EDGAR Form D funding filings and EU TED public procurement tender notices (20-row sample).
+Non-PII corporate SEC EDGAR Form D funding filings and EU TED public procurement tender notices (20-row sample: 5 unmasked + 15 masked).
 
 This mirror contains a strictly **PII-scrubbed 20-row public sample** suitable for schema evaluation, data-pipeline testing, and AI agent integration demos. Zero personal emails, phone numbers, or individual social profile links are included.
 
