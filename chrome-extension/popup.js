@@ -9,7 +9,7 @@
 
   var PORTAL_LINKS = {
     dns: "https://af-email-deliverability.pages.dev/",
-    tech: "https://af-b2b-website-lead-feed.pages.dev/",
+    tech: "https://af-b2b-newsite-feed.pages.dev/",
     geo: "https://af-b2b-funding-tenders-geo.pages.dev/"
   };
 
